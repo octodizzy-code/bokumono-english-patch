@@ -1,0 +1,47 @@
+=== BLOCK 21 (random one-off scenes with the chief, Buzz, Kaya and Joy, with choices and gift items) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers. Honorifics are dropped. Speakers are guessed from style: the chief ("nou", "ja") is an old man, Buzz is gruff, Joy is a boy, Kaya is a woman. Gift lines say "(You received ...)" and the item names match block 7.
+
+[01] Looking at the flowers@calms my heart...  :%,@do your best to make your flowers bloom too.
+[02] I don't read many books,@but I want to read a fun one for the first time in a while.  :If you have a recommended book,@tell me next time, okay!
+[03] You work hard every day.@Haven't you got a girlfriend yet?@Ahahaha!
+[04] Hey, %...@I think I have a cold...@I came to buy medicine.  :%, you should be careful@with all-night research too...  :Oh, want to drink this?
+[05] (You received Vegetable Juice)
+[06] When I was cleaning my room,@I found a photo from my youth...  :Goodness... what a handsome man...
+[07] Oh, %!@Perfect timing!@I was agonizing over what kind@of new hut to build!
+[08] ^A cool hut&A cute hut
+[09] Right! Cool is better, isn't it!@Thanks for the advice!
+[10] You went there, huh! That's not bad either!  :All right, I've decided! Thanks!
+[11] Hello, %.@Having your tools upgraded?  :By the way...@is there anyone who's caught your eye?@The girls in this village@are cute, like me!
+[12] Hello, %.@Today I'm here to look up@how to grow flowers.@Hey, what's growing them like?
+[13] ^It's hard&It's fun
+[14] Hmm!@As I thought, it isn't@easy...
+[15] Enjoying the growing is@important! I'm learning a lot!
+[16] I've heard there's a legendary gem@deep underground in the mine...  :Apparently only one person found it,@120 years ago.  :...Could it be!@You're thinking of going to dig for it?
+[17] ^Of course!&I won't go!
+[18] No, no, no!@You wouldn't be able to come back...
+[19] Hm. A wise choice.@But adventure is romance.@Ho ho ho!
+[20] Mm, this is a problem...@What should I eat today...
+[21] ^Grilled wasabi&Gratin
+[22] If I ate that,@I'd collapse from the spiciness!
+[23] Right! Gratin it is!@All right, I'll have Kaya@make me gratin today!
+[24] Oh... %.  :Just now...@I looked into this village's history.  :Long ago in this village,@a pink gem was apparently enshrined.@Some kind of ritual, I wonder.
+[25] ^Interesting story!&Joy might know!
+[26] I'm curious...@What on earth was it used for.  :Now I want to look into it more.@Maybe I'll go to the library.
+[27] Oh, Joy knows a lot.@I'll ask him later.
+[28] Hey, %,@I have something to ask you.  :Yesterday I got a puppy,@but I can't decide on a name.@What should it be?
+[29] ^John&Hatake Tagayaasu
+[30] That name is cool!!@I'm going with John!
+[31] What a name...@And it might be a bit too long...  :Since I'm Joy...@I'll name him Mazurka Jorginho!
+[32] Hello, %.@I've been lacking exercise lately.@My body is getting out of shape.  :Oh, that reminds me...@I picked this up on a walk,@please take it.@Ho ho ho!
+[33] (You received an Amethyst)
+[34] Oh, %!@Off to shop now?  :I'm thinking of going fishing!@You should take a break@once in a while too!@Well, see you!
+[35] Hello, %.@Everyone is making a meal@together right now.  :Oh yes, eat this.
+[36] (You received Nimono (Simmered Vegetables))
+[37] Hey, listen!@Last night, when I went for a walk at midnight,@the shooting stars were so beautiful!  :I wanted to show them to you too, %.@Let's go see shooting stars next time!
+[38] (end of block)
+
+NOTES
+- Line 29's second choice, "Hatake Tagayaasu", is a joke name that sounds like a phrase meaning "plow the field" in Japanese. I transliterated it rather than invent an English pun. Joy's reply in line 31 ("What a name... a bit long") is the response to that choice.
+- Line 31's name "Mazurka Jorginho" is Joy's own pick, a pun-like foreign-sounding name that I kept as written.
+- Line 24 says a pink gem was enshrined in the village long ago. That ties in with the rare "Pink Diamond" item from the church wedding in block 15, so it may be a hint.
+- Line 16 mentions a legendary gem deep in the mine that only one person found 120 years ago.

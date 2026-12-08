@@ -1,0 +1,128 @@
+=== BLOCK 22 (Mama's advice about affection, gifts, dates and proposals, plus weather aftermath lines) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = the girl's name. The characters ` (backtick) in line 06 and } (closing brace) in line 07 are placeholders the game fills in with the item she likes and the item she dislikes. The original game used the capital letters L and D for these, which clashed with English text, so the patched game code now uses ` and } instead. Honorifics are dropped.
+
+[01] $ still@only thinks of you@as a customer.  :You need to talk to her more@and get closer.
+[02] Her affection is average.@You and $@are on friendly terms.  :Besides talking,@giving her presents@will make her happy.
+[03] Her affection is fairly high.@$ seems@to be aware of you!  :Oh, you can invite her@on dates now!
+[04] Her affection is very high!@You're like a couple!@Might the proposal day be near?
+[05] Her affection is at its peak!@She only has eyes for you now!  :But be careful with your proposal!@%,@do your best!
+[06] $ seems to like@`.
+[07] $ seems to dislike@}.
+[08] When the heart showing affection@is no longer gray, you can give@presents.  :If you give her something she likes,@her affection will go way up.  :Conversely, if you give her@something she dislikes,@she might like you a little less,@so be careful!  :This is just a rumor, but@there seem to be presents even more effective@than giving something she likes!
+[09] When the heart showing affection@turns blue,@you can ask her on a date.  :Dates can't raise her@affection, but@going on dates@is very important!  :If you go on many dates,@depending on her affection,@a proposal becomes possible!
+[10] When the heart showing affection@turns red, a proposal is near.  :However, to propose,@you must meet the following conditions.  :The first is "Ask the girl you want to propose to@for her birthday, and@have her birthstone."  :The second is "Go on many dates@and deepen your love for each other."  :Even once a proposal becomes possible,@it won't always succeed right away,@so keep going on dates!  :And when her mood@gets better, that's your chance!
+[11] The wild dogs' howling@was so loud yesterday...@I hope the animals are okay...
+[12] A bear came down from the mountain yesterday...@I hope the animals are okay...
+[13] That typhoon yesterday was something.
+[14] That heavy snow yesterday was something.
+[15] @I wonder if the fields are okay?
+[16] There, it's done!@I'll pack this in your rucksack.
+[17] Oh, your rucksack is full?@It won't fit unless you throw something away...
+[18] Oh, what a waste...
+[19] (end of block)
+
+=== BLOCK 23 (village event calendar; each event takes six lines: date, event name, place, three lines of description, with a blank line to fill) ===
+This block is a calendar table. Each line ends with a comma and some lines are just a comma, which I kept exactly. The date is written "Season day" and the comma is part of the data. English wording is longer than the Japanese, so I split the descriptions into short lines. Check that nothing is cut off in the calendar screen.
+
+[01] Spring 1,
+[02] New Year's Party,
+[03] Village Chief's House,
+[04] All gather at the chief's house,
+[05] to celebrate the new year.,
+[06] ,
+[07] Spring 13,
+[08] Cherry Blossom Viewing,
+[09] Square,
+[10] Let's all chat happily and,
+[11] enjoy the cherry blossoms!,
+[12] ,
+[13] Spring 20,
+[14] Spring Thanksgiving Festival,
+[15] Shop,
+[16] Thank those who look after you,
+[17] with your gratitude,
+[18] by giving them sweets!,
+[19] Spring 25,
+[20] Flower Festival,
+[21] Square,
+[22] Everyone brings favorite flowers,
+[23] decorates the square with them.,
+[24] ,
+[25] Summer 5,
+[26] Summer Festival,
+[27] Square,
+[28] We've prepared lots of food,
+[29] so let's all have a lively time!,
+[30] Couples are very welcome too! ,
+[31] Summer 12,
+[32] Barbecue Party,
+[33] Square,
+[34] While chatting happily,
+[35] we'll barbecue outside.,
+[36] Please join us.,
+[37] ,
+[38] ,
+[39] ,
+[40] ,
+[41] ,
+[42] ,
+[43] ,
+[44] ,
+[45] ,
+[46] ,
+[47] ,
+[48] ,
+[49] Autumn 3,
+[50] Music Festival,
+[51] Square,
+[52] Everyone in the village will,
+[53] perform the songs they've,
+[54] practiced until this day.,
+[55] Autumn 24,
+[56] Harvest Festival,
+[57] Square,
+[58] Everyone brings ingredients,
+[59] and makes hot pot.,
+[60] Celebrate this year's harvest!,
+[61] Autumn 25,
+[62] Harvest Prayer,
+[63] Village Chief's House,
+[64] Offer autumn produce to the gods,
+[65] and pray for next year's harvest,
+[66] ,
+[67] ,
+[68] ,
+[69] ,
+[70] ,
+[71] ,
+[72] ,
+[73] Winter 24,
+[74] Winter Thanksgiving Festival,
+[75] Home,
+[76] In return for the spring gifts,
+[77] give a present in return!,
+[78] ,
+[79] Winter 25,
+[80] Year-End Gathering,
+[81] Village Chief's House,
+[82] Everyone in the village gathers,
+[83] to look back on the year and,
+[84] share their goals for next year.,
+[85] ,
+[86] ,
+[87] ,
+[88] ,
+[89] ,
+[90] ,
+[91] ,
+[92] ,
+[93] ,
+[94] ,
+[95] ,
+[96] ,
+[97] (end of block)
+
+NOTES
+- The calendar lists eleven events: Spring 1, 13, 20, 25, Summer 5, 12, Autumn 3, 24, 25, and Winter 24, 25. That's useful for playtesting, because the festival dialogue in block 13 matches these dates.
+- Block 22 line 10 spells out the proposal rules: you need to know her birthday and have her birthstone (garnet for Monica, aquamarine for Prim, emerald for Partie, ruby for Myura, sapphire for Sophia), and the heart has to be red.
+- Block 22 lines 08 to 10 describe how the heart color works: gray means no gifts yet, then gifts unlock, blue unlocks dates, and red means a proposal is close.

@@ -1,0 +1,53 @@
+=== BLOCK 06 (the player's child, from toddler to adult) ===
+Codes kept as in the original: @ = line break. No player-name codes in this block. The child calls the player "Papa" (the player is the father) and mentions Mama (the wife), so this block only applies after marriage. Lines [01] to [03], [10] to [12] and [19] to [27] read as toddler baby talk, [04] to [18] and [28] to [45] as an older child, and [46] to [49] as the grown child taking over the ranch. This grouping is my reading of the tone, not something the file states.
+
+[01] Da da.@Hee hee hee!
+[02] Pa-pa, pa-pa.@Hee hee hee
+[03] Pa-pa you can do it, you can do it
+[04] Good morning!
+[05] Ahaha, Papa, your bedhead is terrible
+[06] Mornin'... zzz, zzz
+[07] Oh, good morning@Good luck at work
+[08] Good morning@Papa, you get up late
+[09] Morning.@Yaaawn, I'm sleepy...
+[10] Pa-pa pa-pa.@Piggyback, piggyback!
+[11] Pa-pa, ma-ma.@Mwah
+[12] Hee hee hee!@Pa-pa I wuv you
+[13] Papa looks like he's having a hard time@Good luck
+[14] Let's go somewhere sometime
+[15] Come home soon, or Mama will get angry
+[16] Is Papa's work@fun?
+[17] Want me to help you later?@Just kidding, I'd only get in the way
+[18] I wish I could grow up fast
+[19] Ah-uu...@Waaaah!!
+[20] Pa-pa, pa-pa
+[21] Ah-boo, ah-boo@Hee hee hee!
+[22] Pa-pa, pway, pway!
+[23] Piggyback!@Piggyback pwease
+[24] ...More pway@...Uu, waaaaah!
+[25] Hee hee, so fun@Pa-pa, so fun
+[26] Pa-pa, I wuv you so much!
+[27] Hee hee, pa-pa.@Over here, over here
+[28] Hee hee@What are we going to play?
+[29] I like looking at the fields@more than playing with Papa
+[30] Papa, shouldn't you be working?
+[31] Hee hee, I want to play with a ball
+[32] Here I come, Papa!@Catch!
+[33] That was fun!
+[34] Papa, that was fun!@Let's play again sometime
+[35] Ahahaha!@Papa is funny
+[36] Papa, what should we@play next?
+[37] Papa,@are you maybe free?
+[38] I'm busy, you know...@Oh well, a break is a break
+[39] When we're done playing,@make sure you get back to work, okay?
+[40] Playing is good too, but@I'd like to work with Papa
+[41] Ahahaha@Papa is so energetic!
+[42] Hee hee, playing with Papa@is pretty fun too!
+[43] Hee hee, Papa@what do we play next?
+[44] Papa, look, look!@Hee hee, it's funny, isn't it?
+[45] I want to be cool@like Papa someday
+[46] Papa, I have something to talk to you about@I've been thinking about it for a while@Would you let me take over the ranch?
+[47] You don't have to answer right now@so please think about it!
+[48] Thank you, Papa! I'll do my best!@Now then! Leave the ranch to me,@and Papa, please take Mama@on the adventure trip that was her dream!
+[49] I'll take over for you and Mama@and make this ranch even bigger!
+[50] (end of block)

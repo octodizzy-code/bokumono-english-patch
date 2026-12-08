@@ -1,0 +1,295 @@
+=== BLOCK 08 (menus, labels and system messages, entries 000 to 277) ===
+This block is the game's interface text, in a fixed order. Keep the numbering and number of entries unchanged when putting it back. Codes kept as in the original: @ = line break, % = player name, \ = a value the game inserts (here the ranch name). "(blank)" means the original entry is empty.
+
+IMPORTANT, READ BEFORE PLAYTESTING
+Many entries are FRAGMENTS that the game joins to a name, number or another entry, in Japanese word order (for example "[name]" + "は@病気が悪化したため..."). English word order is different, so I wrote those fragments to read correctly when joined the same way, but I could not see how the game joins them. They are marked with FRAGMENT in a note after the line. The notes are mine and are not part of the text. These are the entries to check first in the game: 162, 164 to 166, 167, 168, 172, 173, 179, 180, 184, 207, 208, 211, 212, 216, 217, 220, 224 to 227, 229 to 232, 236 to 238, 240, 241, 246, 249, 251, 260 to 262, 274, 275, 276.
+
+SPACE WARNING
+English text is usually longer than Japanese, and menu boxes are narrow. I kept labels as short as I sensibly could, but a few may be cut off or overflow. Line 117 says names are limited to 8 full-width or 16 half-width characters, which for English means 16 letters at most.
+
+[000] Woof! Woof!
+[001] Rustle... Rustle...
+[002] Whoosh... Whoosh...
+[003] Rumble... Rumble...
+[004] Pet
+[005] Brush
+[006] Add to Feed Box
+[007] Harvest
+[008] Give Medicine
+[009] Retire
+[010] Very Hungry
+[011] Hungry
+[012] Normal
+[013] Full
+[014] Very Full
+[015] Your animals were attacked by stray dogs!
+[016] Your fields were ravaged by a bear!
+[017] Your fields were damaged by a typhoon!
+[018] Your fields were damaged by heavy snow!
+[019] Continue
+[020] New Game
+[021] Go Outside
+[022] Go to Village
+[023] Sleep
+[024] Shipping Box
+[025] Status
+[026] Mama's Talk
+[027] Save
+[028] Farm
+[029] Ranch
+[030] Flower Garden
+[031] Mine
+[032] Market
+[033] General Store
+[034] Animal Shop
+[035] Library
+[036] Blacksmith
+[037] Chief's House
+[038] Nap
+[039] Sleep
+[040] Shop
+[041] Talk
+[042] Shop
+[043] Buy Animals
+[044] Put Up for Sale
+[045] Buy Medicine
+[046] Talk
+[047] Yes
+[048] No
+[049] Talk
+[050] Go to the Church
+[051] Talk
+[052] Play
+[053] Save to App
+[054] Save to Server
+[055] Load from App
+[056] Load from Server
+[057] Go to Website
+[058] Talk
+[059] Root Veg Seeds
+[060] Leafy Veg Seeds
+[061] Fruit Veg Seeds
+[062] Herb Seeds
+[063] Medicinal Seeds
+[064] Flower Seeds
+[065] Fertilizer
+[066] Upgrade Tools
+[067] Process Ore
+[068] Talk
+[069] Romance Advice
+[070] Request a Dish
+[071] Asset Data
+[072] Stats
+[073] Contest Results
+[074] Everyone's Feelings
+[075] Likes and Dislikes
+[076] About Gifts
+[077] About Dates
+[078] About Proposals
+[079] Monica
+[080] Prim
+[081] Partie
+[082] Sophia
+[083] Myura
+[084] Randy
+[085] Viola
+[086] Emilio
+[087] Cocotte
+[088] Chrome
+[089] Market
+[090] General Store
+[091] Animal Shop
+[092] Library
+[093] Blacksmith
+[094] Village Chief's House
+[095] Chick
+[096] Calf
+[097] Lamb
+[098] Piglet
+[099] Chicken
+[100] Cow
+[101] Sheep
+[102] Sheep   // the original repeats this name, so I kept it identical
+[103] Pig
+[104] Black Pig
+[105] Platinum Pig
+[106] Herb Pig
+[107] Iberico Pig
+[108] Sp
+[109] Su
+[110] Au
+[111] (blank)
+[112] Wi
+[113] Sun
+[114] Cldy
+[115] Rain
+[116] Snow
+[117] Enter up to 8 full-width (16 half-width)   // read together with 117 and 118
+[118] characters.        
+[119] Hello
+[120] This will close the app@and go to the website.@Is that OK?
+[121] Come again.@Ho ho ho!
+[122] I'm tired out for today...
+[123] Returning to the title screen.
+[124] Is that OK?
+[125] Game saved.
+[126] Finished sending@your save data.
+[127] Failed to send@your save data.
+[128] Give a Gift
+[129] Ask on a Date
+[130] Propose
+[131] Please enter a name.
+[132] Is "%" OK?
+[133] Communicating with the server...
+[134] Player
+[135] Child
+[136] Failed to receive data.
+[137] Processing data...
+[138] Home
+[139] Park
+[140] Church
+[141] Village Office
+[142] Village Square
+[143] Select:
+[144] Adjust: ←→
+[145] Unit Price
+[146] Owned
+[147] Money
+[148] Total
+[149] Fullness:
+[150] Days Raised:
+[151] Feed Box Contents:
+[152] Put Out to Pasture
+[153] Bring into Barn
+[154] Animal Name 
+[155] Type
+[156] Sale Price
+[157] Rucksack
+[158] Shipping Box
+[159] Money:
+[160] Total:
+[161] ,
+[162] 's@   // FRAGMENT: originally の@ (possessive plus line break), joined to a name
+[163]  has@been retired due to@worsening illness.   // FRAGMENT: follows an animal's name
+[164] "   // FRAGMENT: opening quote before an item name
+[165] "
+[166] " acquired!   // FRAGMENT: originally ｣を手に入れた！, so the result reads "Item" acquired!
+[167] Year   // FRAGMENT: originally 年目 after a number ("n年目"); English puts "Year" before the number
+[168] d   // FRAGMENT: originally 日 after a number; may need to go before it
+[169] G
+[170] x
+[171] Equipped:
+[172] Day   // FRAGMENT: originally 日目 after a number ("Day n")
+[173] days' worth   // FRAGMENT: originally 日分 after a number
+[174] ↑↓
+[175] ←
+[176] →
+[177] <
+[178] >
+[179] < Move    // FRAGMENT: comes before a number; reads "< Move 5 >" with the next entry
+[180]  >   // FRAGMENT: originally 個移動 >, comes after the number
+[181] Move All
+[182] Next Generation
+[183] ▼
+[184] 's Name   // FRAGMENT: follows a name
+[185] Not Today
+[186] Get Married
+[187] Type:
+[188] Name:
+[189] Change digit: ←→
+[190] Change amount: ↑↓
+[191] Market Price:
+[192] Listing Price: 
+[193] ▲
+[194] Strength
+[195] Speed
+[196] Stamina
+[197] Kindness
+[198] Years Elapsed
+[199] Total Income
+[200] Total Expenses
+[201] Prev. Day Sales
+[202] Money
+[203] G
+[204] Name
+[205] Ranch Name
+[206]  Ranch   // FRAGMENT: follows the ranch name, so it starts with a space
+[207]     // FRAGMENT: counter after a number (chickens); kept to one space because a longer word overlaps the number
+[208]     // FRAGMENT: counter after a number (larger animals); kept to one space for the same reason
+[209]  Ranch   // FRAGMENT: follows the ranch name, so it starts with a space
+[210] Is "\ Ranch" OK@for the ranch name?
+[211]  was@safely taken in.   // FRAGMENT: follows an animal's name; see the note at the end
+[212]  was@safely taken in.   // FRAGMENT: the original repeats this entry
+[213] That seed won't grow in this season.
+[214] Please plant that seed in the flower garden.
+[215] Please plant that seed on the farm.
+[216] That item   // FRAGMENT: joins to the next entry
+[217] can't be equipped here.   // FRAGMENT
+[218] Retirement has been processed.
+[219] It will retire tomorrow.
+[220] ,   // FRAGMENT: originally は、 (a grammar particle plus comma) after a name
+[221] Your rucksack is full.
+[222] Throw something away?
+[223] GET
+[224] :    // FRAGMENT: originally を (object particle) after an item name; I used a colon so it reads "Item: Equip it?"
+[225] Equip it?   // FRAGMENT: follows the item name and entry 224
+[226] Take it off?   // FRAGMENT
+[227] Eat it?   // FRAGMENT
+[228] Light fills the area.
+[229] Currently    // FRAGMENT: 229 to 232 form one sentence with a floor number
+[230] Underground Level    // FRAGMENT
+[231]    // FRAGMENT: originally " 階" (floor), left as a single space
+[232] .   // FRAGMENT: originally です
+[233] An entry fee of 500G is@required to put one up for sale.@Pay 500G?
+[234] Which pig will you put up for sale?
+[235] We look forward to@your next visit.
+[236] : the@market price is about    // FRAGMENT: follows an animal's name, then a number
+[237] G.@At what price will you list it?   // FRAGMENT: follows the number
+[238] G it is, then.@Bidding will begin shortly.   // FRAGMENT: follows the number
+[239] Bidding...
+[240] Congratulations!@It sold at your asking@price of    // FRAGMENT: followed by a number
+[241] G.   // FRAGMENT: follows the number
+[242] I'm very sorry, but@it seems it didn't sell.
+[243] Please try again.
+[244] Your rucksack is full.
+[245] You already have that item.
+[246]  and@Strong Metal are needed@to upgrade this.   // FRAGMENT: follows an ore name
+[247] Failed to receive@your save data.
+[248] Retrieving data...
+[249]  required   // FRAGMENT: follows an item name
+[250] No contest information is available.
+[251] G earned   // FRAGMENT: follows a number
+[252] Stats
+[253] Income and Expense Report
+[254] Total Ranch Assets
+[255] Tool List
+[256] Contest Results
+[257] Ingredient 1:
+[258] Ingredient 2:
+[259] Ingredient 3:
+[260] With these ingredients,   // FRAGMENT: 260 to 262 form one question with a dish name
+[261]  make "   // FRAGMENT: originally an opening bracket 『
+[262] "?   // FRAGMENT: originally 』を作りますか
+[263] Mama's Cooking
+[264] You don't have enough ingredients to make this.
+[265] Hello!@%.
+[266] Hello!@%.
+[267] Give Cookies
+[268] You aren't strong enough to equip this.
+[269] You aren't strong enough to equip this.
+[270] You have no pigs that can be put up for sale.
+[271] Invite
+[272] Give Chocolate
+[273] Age
+[274] yrs   // FRAGMENT: counter after a number
+[275]  and@Amazing Metal are needed@to upgrade this.   // FRAGMENT: follows an ore name
+[276]  and@Smooth Metal are needed@to upgrade this.   // FRAGMENT: follows an ore name
+[277] (end of block)
+
+NOTES ON JUDGMENT CALLS
+- 023 and 039 are both "Sleep" in the original (寝る and 睡眠), with 038 being a nap. They probably appear in different menus.
+- 044 is literally "put out for sale". Entries 233 to 242 show it is an auction, with a 500G fee and bidding, so "Put Up for Sale" fits.
+- 211 and 212 say an animal "was taken (by someone)". I chose "taken in", but the sense may be closer to "was adopted" or "was taken away safely". It is the sentence that appears after retiring or selling an animal.
+- 265 uses 君 (for a boy) and 266 uses ちゃん (for a girl), and both come out as "%" because I dropped the honorifics.
+- 268 and 269 are identical. Together with 194 they confirm that ちから is the Strength stat.
+- Characters 079 to 088 are the same names as in the shop blocks. Randy, Viola, Emilio, Cocotte and Chrome are my romanizations of katakana names.

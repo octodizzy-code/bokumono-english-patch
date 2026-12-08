@@ -1,0 +1,66 @@
+[01] Welcome!@Take your time and look around!
+[02] Thanks!!@Want anything else?
+[03] Hey!@You don't have enough money!!
+[04] Anything else you need?
+[05] Come back again!!
+[06] Sorry!@We're out of stock right now!!
+[14] If you want,@take this with you!@I'm giving it to you!
+[20] Yo! The name's $!!@Nice to meet you, %!!
+[21] Working every day must be tough!
+[22] I'm hungry...
+[23] Use fertilizer and your crops grow like crazy!
+[24] Take good care of your crops, okay!
+[25] Hey %, did you know?  :Crops are roughly divided into@six types, root vegetables, leafy greens,@fruiting vegetables, herbs,@medicinal herbs and flowers!
+[26] %,@you're working hard again today!  :Don't push yourself too much!
+[27] Being healthy is the most important thing!
+[28] Get your tools upgraded at the blacksmith@and farm work gets way easier!
+[29] Spring is great!@It's nice and warm out!
+[30] Ugh, so hot...@I feel like I'm melting...
+[31] Speaking of autumn, it's the season for big appetites!@Not that I'm not hungry all year round!
+[32] I wonder if snow is edible...@Maybe with some syrup on it...
+[33] %, do you@like kids?  :I love kids!  :Huh...? You think I'm childish?@To me that's a compliment!
+[34] I want to eat my favorite@Eight Treasure Stir-fry until I drop!!
+[35] Next time, let me see@your flower garden, %!  :Well, I'd take food@over flowers any day!!
+[36] When I come by to hang out,@I often see you, %,@hard at work!  :Don't push yourself too hard!
+[37] If you collapse from exhaustion, %,@I'll carry you on my back@to the hospital!!
+[38] Spring makes me feel@kind of sleepy...
+[39] Summer vegetables are@mostly delicious ones, right!
+[40] Autumn appetite!!@I want to stuff myself with tasty food!!
+[41] I can't grow crops in winter,@so business dries up!
+[42] %,@thanks for your hard work every day!  :I gotta put in some effort too!
+[43] If you ever have a problem,@leave it to me!  :I'll help you out!
+[44] Am I too energetic?  :I've got energy to spare!
+[45] I was born in February!@My birthstone is amethyst!@Pretty cool, right!!
+[46] When spring comes,@my body gets itchy to move!!
+[47] It's hot...@If you don't rest properly,@you'll collapse!
+[48] Autumn feels lonely...@It makes me feel sentimental...  :Huh...?@Doesn't suit me?
+[49] In winter I can't do any farm work,@and my body gets out of shape!  :I can't wait for spring!
+[50] I'm a lucky guy,@getting to see your face, %!!
+[51] What kind of food@do you like, %?  :Me?@I'm not picky about anything!
+[52] I'd rather forget work@and go play!!  :Let's go hang out sometime!
+[53] Talking with you, %,@makes me forget about work!!
+[54] %,@I was waiting for you today too!!@Buy lots, okay!
+[55] I'm hungry...@I want to eat your cooking, %...♪
+[56] Seeing a cutie like you, %,@heals my heart!
+[57] I was born in February!@My birthstone is amethyst!@Pretty cool, right!!
+[58] Spring weather feels great!@Wanna go out somewhere together!!@...Just kidding!!
+[59] Speaking of summer,@it's gotta be fireworks!  :Let's set off some fireworks together sometime!!
+[60] It's a lonely season, body and soul...@I wish someone would warm me up...
+[61] Winter means skiing!!@But I can't ski...  :%!@Can you teach me?
+[62] (You gave Randy an "Amethyst" and@proposed!)  :Really!?@I'm so happy!!  :I like you, %!@I'll make sure you're happy!
+[63] Sorry...@I want us to stay friends,@%, like we've always been...  :Well, I'm going back to work.
+[64] I'd like the wedding@you've always dreamed of, %!  :At the wedding, if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :I hope our dream comes true...  :Well then,@I should get back to work!  :%,@I love you♪
+[65] I'd be happy just going to the church,@the two of us, and exchanging rings!  :If I'm with you, %,@that's enough to be happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[66] I'd be satisfied if I could just@report our marriage@to the village chief!  :If I'm with you, %,@I'm happy!  :I should get back to work now!  :%,@I love you♪
+[67] %,@I think the pastor@knows a lot about weddings!  :I'm looking forward to our wedding♪
+[68] %,@you're getting married?  :That's great news!!
+[69] The wedding is finally here!@I'm so glad I met you, %!  :Now, let's begin our wedding!
+[70] A present for me?@I'm so happy!@This is the best!!
+[71] Thanks!@I'll gladly take it!
+[72] Thanks!
+[73] Huh...? Oh, yeah... thanks...
+[74] I'm getting so excited!!
+[75] That was fun!!@Invite me again!!
+[76] That was fun!!@Invite me again!!
+[77] It's already this late!@I still want to date more!@Let's definitely go again!
+[78] What!? It's this late already!!@I want to be with you, %,@forever...

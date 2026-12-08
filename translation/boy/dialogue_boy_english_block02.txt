@@ -1,0 +1,82 @@
+=== BLOCK 02 (animal shop girl, cheerful and teasing, named Partie) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = her own name. The honorific after the player name (kun) is dropped.
+
+[01] Welcome!
+[02] Thank you very much!
+[03] ...Huh?@Looks like you don't have enough money.
+[04] If there's anything you want,@just tell me!
+[05] Leaving already?@Take care♪
+[06] I'm sorry, we're@out of stock right now.
+[07] Thank you!@Give it lots of love!
+[08] Okay♪@I'll take care of it for you♪
+[09] Goodbyes are sad, aren't they...
+[10] Oh dear? There's no room, so@you can't keep any more...@What a shame...
+[11] It isn't in the barn, you know?
+[12] Oh dear? It looks like there's already@an animal with that name!@Give it a different name, okay!
+[13] Give it a cute name,@okay!
+[14] Oh, that's right.@These are leftovers, but@would you like to take some?
+[15] Hmm, it looks like there's no@piggy you can put up for sale.
+[16] [sentence ending: "...it is!"]
+[17] [sentence ending: "...I will!"]
+[18] [sentence ending: "...I will, you know"]
+[19] [sentence ending: "...shall I?"]
+[20] Nice to meet you!@I'm $!  :Introducing myself@feels kind of embarrassing!
+[21] Work is fun, you know!@You have to enjoy everything you do!
+[22] If you don't take a break now and then,@you won't last long at work.
+[23] A ranch with no animals@is lonely.  :With pigs and cows around,@it's lively and fun♪
+[24] You have to give animals@lots of love and affection, okay?
+[25] Taking care of the ranch@every day must be hard, right?@Do your best.
+[26] You know, if you dote on animals,@they become attached to people!@They're so cute♪
+[27] Animals eat every day, so@make sure you feed them every day.
+[28] Hey, I'll tell you something useful!@A pig's brand changes@depending on its feed.
+[29] Don't you think the spring air@is kind of exciting?
+[30] It's hot today!@The animals are thirsty too, poor things!
+[31] Autumn leaves are so pretty, aren't they.@The mountain is completely red, you know?@It's the power of nature.
+[32] Pure white snow is pretty♪@I don't dislike winter.
+[33] You know, animals look@so happy@when you brush them with a high-quality brush!
+[34] Hey, did you come to see me?@Or did you come to see the animals?@Me, of course, right?
+[35] You know, I really love@cassis jam.
+[36] The goods that animals produce@change in quality depending on how you raise them.  :The more love you give,@the better the quality!
+[37] If you feed pigs herbs,@they grow up into fine pigs!
+[38] The animals get@overjoyed when spring comes too!
+[39] Do animals get worn out by summer, I wonder?@Though the amount of feed they eat doesn't change!
+[40] You know, you can make@cheese and butter from milk.@They're essential for cooking!
+[41] Eggs and milk@can be quite a big source of income!
+[42] I was born in May.@My birthstone is emerald.@Nice, right♪
+[43] When it comes to animals,@leave it to me!!@I know everything!
+[44] Hey, do you know about golden wool?@It's super high-quality wool!@It sells for a very high price.
+[45] If you raise chickens with care,@they lay golden eggs!@Amazing, right.
+[46] The snow has melted and it's warm out.@A day like this calls for a date.
+[47] Don't you get worn out@by the summer heat, %?  :Honestly, I'm@a little worn out by it.
+[48] The front of the shop was@full of fallen leaves.@Winter feels close.
+[49] Animals catch colds easily.@Be careful so they don't catch one.
+[50] The way you work so hard,@%,@makes my heart skip.@Is this my maternal instinct being tickled?
+[51] What kind of food@do you like, %?@I'm not good at cooking,@but I'll give it my best♪
+[52] Ah, uh-oh...@my heart is pounding...@Could you stop staring at me so much?
+[53] Hey, %,@what do you think of me?@A friend? Or...  :...Well, never mind.
+[54] I was just thinking about you, %!  :Maybe I...@have psychic powers or something...@How strange...
+[55] I was born in May.@My birthstone is emerald.@Nice, right♪
+[56] Lately I keep dreaming about you...@Do you dream about me, %?  :Of course not, right!
+[57] Kids like me too.@I'm just overflowing with kindness.@Just what you'd expect from $.
+[58] Spring is the perfect season@to start a new life.@Not that I have any plans...
+[59] Summer, huh...@I'd like to go to the beach together...  :Who with? That's a secret.
+[60] Autumn came so fast...@Will winter be here soon, I wonder.
+[61] After all, in winter you want@the person you like to be by your side...@Because it's warmer that way!
+[62] (You gave Partie an "Emerald" and@proposed!)  :Yes!@Let's be together forever!  :I really love you, %♪  :Please make me happy!!
+[63] That's so bold, all of a sudden...@I think marriage is still too soon.@I'm sorry...
+[64] You know, there's a wedding@I've always dreamed of.  :It's a village legend, but@at the wedding, if you offer@eight flowers and an eternally shining stone@at the church altar,@happiness will last forever!  :Hey, %,@will you make that come true for me?  :Oh no!@I have to get back to work!@I love you, %♪
+[65] You know, my dream is for the two of us@to go to the church and exchange rings.@Hey, will you make it come true?  :Oh no!@I have to get back to work!@I love you, %♪
+[66] You know, I'd be satisfied@if I could just report our marriage@to the village chief.  :If I'm with you, %,@I'm happy!  :Oh no!@I have to get back to work!@I love you, %♪
+[67] %,@if it's about marriage,@the pastor knows a lot.  :The pastor is at the village chief's@house right now.
+[68] %,@I heard!@You're getting married, I hear!
+[69] The wedding is finally here!  :I'm so glad@I met you, %!  :Now, let's begin our wedding!
+[70] Wow! This is for me!?@I love this!@Thanks♪
+[71] Is this really okay!?@Wow! Thank you!
+[72] Thank you!
+[73] Oh, thanks...
+[74] Huh, a date with me?@Sure, let me get ready!
+[75] Ahh, that was fun♪@Invite me again!
+[76] Ahh, that was fun♪@Invite me again!
+[77] Time to go home already.@It went by so fast...@I wanted to play more.
+[78] What!? Already time!?@Stay with me forever.  :Phew... can't be helped, I guess...
+[79] (end of block)

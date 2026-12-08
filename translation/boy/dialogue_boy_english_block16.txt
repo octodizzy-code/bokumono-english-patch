@@ -1,0 +1,53 @@
+=== BLOCK 16 (girls and rivals talking about each other, date-planning lines, Mama's rival warnings) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = the girl's name. Honorifics are dropped. Speakers are guessed. The pairings in this block are Randy with Monica, Viola with Prim, Emilio with Partie, Cocotte with Sophia and Chrome with Myura, always in that order, so lines in a run of five follow that order too.
+
+[01] Hey hey! %!  :Randy is really funny♪  :You should@become friends with Randy too!
+[02] Um... Viola is@such a fun person...  :%,@why don't you become friends@with Viola too?
+[03] Hey, listen!@Emilio is really funny!  :%,@aren't you going to be friends with Emilio?
+[04] %, listen.@Cocotte is@a really fun person.  :%,@won't you become friends@with Cocotte too?
+[05] ...Lately,@Chrome keeps coming by...  :Well, it's not something@that concerns you...
+[06] Oh, a customer came!  :Talking with Monica is fun!@I'll come play again!
+[07] Oh! A customer!  :Prim is always so cute!@It's okay if I come again, right?@Well, bye-bye!
+[08] Ah... a customer came, huh...  :Just when things were getting lively,@it kind of fell flat...@Well, I'll come again.
+[09] Oh?@A customer came.@What a shame...  :I'll come again@when there are no customers.
+[10] Hm...?@Someone came.  :Well, see you.
+[11] Hey, %.@I want your advice...  :I made a date with Randy,@but do you know any good places to go?  :I'm kind of looking forward to it!@I'll wear cute clothes♪
+[12] Um... %, there's@something I'd like to ask you...  :Earlier, Viola@invited me on a date, but@where would be a good place to go...  :Oh... I'm sorry...@A question like this is a bother, isn't it...@But I'm... really looking forward to it...
+[13] Oh, perfect timing!@I need your advice, %!  :I promised to go on a date with Emilio,@but@do you know a nice place@to talk slowly?  :Actually, I'm looking forward to it♪
+[14] %, what perfect timing...@Actually, I have a favor to ask...  :I made a date with Cocotte,@but do you know a place@where we can relax?@This is my first time with something like this...
+[15] Perfect timing.@There's something I want to ask you.  :Chrome asked me on a date...@But I don't know@a good place for one.  :It's not like I want to go,@but, well, it would be good@for a change of pace, wouldn't it?
+[16] Hello, %.  :I just got back@from my date with Randy.  :Randy is@kind and really funny!  :The date ran long, but@I'm glad I made it back@in time for the shop opening.
+[17] Hello, %.  :I've just come back@from my date with Viola...  :Viola is...@kind and funny...  :The date was so fun that@I almost was late for the shop.
+[18] Hello, %!  :A while ago,@I had a date with Emilio!@I just got back!  :Emilio is so funny!@Ahh, that was fun.@Now I have to get back to work♪
+[19] Hello, %.  :I just went on a date@with Cocotte earlier.@  :Cocotte is such a lovely person.@Well, I'd better work hard!
+[20] I just went on a date@with Chrome.@I've only just gotten back.  :Well, a date now and then@might be nice.@Now, I have to work.
+[21] Hello, %.  :Lately I've been talking@a lot with Monica at the market,@and she's such a fun person♪  :Well, you, %,@are too busy@with your ranch for that!
+[22] Hello, %.  :Do you know Prim from the general store?@She's really cute, isn't she.  :Oh, sorry, sorry.@That's not a topic@you're interested in, %...
+[23] Hello, %.  :I have a close friend, you know.@Partie from the animal shop.@She talks well and she's cute♪  :Don't you have a close friend, %?
+[24] Hello, %.  :Sophia from the library is@so intelligent and lovely, isn't she.  :Oh... sorry,@I'm talking about this@even though you're busy...
+[25] Hello.  :What are you to Myura, %?@I assume it's nothing, right?@Not that I plan on losing.
+[26] Hello, %.  :We met at the market the other day!@Do you shop there often?@I'm going again today, of course!
+[27] Hello, %.  :We met at the general store the other day!@Were you shopping too?@Of course, I'm going again today@to see Prim.
+[28] Hello, %.  :We met by chance at the animal shop the other day!@All right! I've got to go see Partie@again today♪@With love, pushing forward is the only way, right!
+[29] Hello, %.  :We met at the library@the other day, didn't we?@Were you looking for a book?@Today I plan to talk about@books with Sophia again♪
+[30] Hello.  :What are you to Myura, %?@Don't tell me...@you like her too, right?@Not that I plan on losing.
+[31] Hello, %!  :Hey, listen!@I finally got a date@with Monica!@I'm looking forward to it...
+[32] Hello, %.  :I finally got a date@with Prim...@Man...@Prim was tough.@Now that I've come this far, just one more push♪
+[33] Hello, %.  :Ahh! I finally got a date@with Partie!@I'm really looking forward to it♪  :But,@%,@you'll be working during our date.
+[34] Hello, %.  :I... finally got a date@with Sophia...@I have so much I want to talk about,@so I'm really looking forward to it...!
+[35] Hello.  :I have a date with Myura next@Don't get in the way, okay.
+[36] Randy (unused message)
+[37] Viola (unused message)
+[38] Emilio (unused message)
+[39] Cocotte (unused message)
+[40] Chrome (unused message)
+[41] Welcome back♪  :...What!?@$ was talking about another boy...?  :That's a problem...@That boy might become@your rival in love.  :To keep from losing her to another,@you have to get closer to her!
+[42] Welcome back♪  :...What!?@$ is getting friendly with another boy?  :Going to the shop to see her,@he must be serious too...  :You have to win back $'s@heart quickly,@or your romance will really be over!
+[43] Welcome back.  :It seems your rival asked $@out on a date.  :Whatever you do, don't let her go on that date!  :If you truly like her,@go after her harder!@This is your last chance!
+[44] Welcome back.  :It seems your rival went@on a date with $.  :I'm sorry to say,@it seems she's lost interest in you.  :It's really a pity...@But you'll have to try again!
+[45] (end of block)
+
+NOTES
+- Lines 36 to 40 are labels for unused messages (the Japanese says "[name] unused message"), so I kept them as labels.
+- The five rivals (Randy, Viola, Emilio, Cocotte, Chrome) are the same names as in the menus. In the original, Randy uses "oira" (a boyish, cheerful pronoun), Emilio and Chrome use "ore" (rougher), and Viola and Cocotte use polite "boku". That affects how I voiced them.
+- In lines 41 to 44, Mama is talking to you. The wording "another boy" is my choice for "another child".

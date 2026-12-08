@@ -1,0 +1,80 @@
+[01] Really!? Really!?  :You're asking me on a date, %!  :Then let's go right now!
+[02] A date, just the two of us...  :I'm super happy!  :Mmm! Feels great!!
+[03] ^I'm glad I asked!&Dates are a little embarrassing!
+[04] Girls don't usually@invite me,@so  :I was surprised!  :This is super fun!!
+[05] Hehe♪  :It's embarrassing, but@it's fun♪  :Thanks for inviting me!
+[06] %,@I'll work hard starting tomorrow too!  :Thanks for today!
+[07] I happened to be free!  :Let's go♪ Let's go♪
+[08] A girl working on a ranch@must be tough!  :You always look busy!
+[09] ^I'm not that busy!&You can work hard at what you love!
+[10] No way!@It's hard work even for a big guy!  :You, %, working so hard,@are seriously amazing!
+[11] If you love it, you can do your best...  :That one sentence says it all!
+[12] %,@I'll work hard starting tomorrow too!  :I can't lose either!
+[13] Oh? Right now?  :All right! I've got time,@so let's give it a go!
+[14] %,@what kind of boy do you like?
+[15] ^A fun guy!&A reliable guy!
+[16] Right! Right!@It's no good if it isn't fun!
+[17] Yeah, yeah.@A man's gotta be reliable!  :Like me!
+[18] %,@today was fun too!  :Invite me again!
+[19] Perfect timing!  :I was just thinking@I wanted to go too!
+[20] Are you friendly with@Buzz and Joy, %?
+[21] ^We're all friends!&We're friends, they're good people.
+[22] Right!@Everyone getting along is the best!  :I want to know more@about you, %!  :I want to get even closer!
+[23] Right!  :Buzz is like an older brother,@Joy is like a little brother!  :Everyone in the village@is like family!
+[24] Whoa! It's this late already!  :Time flies when you're having fun!  :Thanks for today!@Let's go again!
+[25] All right, let's go!  :Dating you, %,@is the most fun ever!
+[26] %,@you're busy with the ranch,@was it okay to invite me?
+[27] ^It's fine!&Seeing you gives me strength.
+[28] Whew, that's a relief!@Actually, I was kind of worried!
+[29] When you say that, %,  :my heart pounds...!  :Just seeing you, %,@gets me excited too!
+[30] Dang!@It's this late already!  :I wish the day were longer!  :Come again tomorrow!@Promise!
+[31] Right.@We have time, so let's go!
+[32] A walk now and then isn't bad.@Walking with a girl feels nice♪
+[33] ^The wind feels nice.&The scenery is pretty too.
+[34] I'd like to keep walking@this road with you♪  :...Just kidding♪
+[35] Right.@I'm proud of this village's scenery too!
+[36] %,@let's both do our best tomorrow too!  :Thank you for@inviting me today!
+[37] An invitation from you, %...@I couldn't possibly refuse!  :My break starts right now!
+[38] Yesterday I worked@through the night...  :I've been busy lately.
+[39] ^Don't overdo it!&Take care of your health!
+[40] If I push myself and finish...  :I can go on a date like this@with you, %!  :Then pushing myself isn't bad♪@Hehe♪
+[41] Thank you for worrying!@You're kind, %♪
+[42] %,@it was fun♪  :Let's work hard tomorrow too♪@Thank you for today!
+[43] What a coincidence...@I wanted to go too♪  :Did you maybe read my mind?  :Just kidding♪ Hehe♪
+[44] %,@are you friendly with@the boys in the village?  :You're cute and a good girl,@so you must be popular!
+[45] ^We all get along!&They're all good friends!
+[46] Everyone gets along, huh♪  :I'd like to get@especially close with you, %♪
+[47] Having lots of friends@is a very good thing♪
+[48] Today was really fun♪@Let's work hard tomorrow too!  :Invite me again♪
+[49] Gladly♪  :Dating you, %,@is what I look forward to!
+[50] Your mother, %,@seems kind!  :Do you take after her, %?
+[51] ^She's a reliable mom!&Kind? Ahaha!
+[52] They do say mothers are strong!
+[53] What's that laugh about??@Is she actually scary...?  :Shh...!@Keep that between us!
+[54] %,@let's both do our best tomorrow too!  :Thank you for@inviting me today!
+[55] Of course I'll go♪  :Actually, I was@waiting for you, %♪
+[56] Walking with a girl@is the most fun!  :And with you, %,@it's especially fun!  :Do you take walks often, %?
+[57] ^I walk to change my mood!&It's fun because we're together!
+[58] Great for a change of pace, right!  :I often take walks too,@thinking things over!
+[59] ......Huh?  :Say that again!@Once more!!  :Hehe♪@My heart's starting to pound♪  :I'm having fun with you, %, too!
+[60] It's this late already!?@It went by so fast...  :Happy time passes quickly!  :I hate to say it,@but that's all for today...  :Come see me again tomorrow!@Promise!
+[61] A date?  :Let's go! Let's go!!
+[62] Do you go to the village chief's house often, %?  :I go too when I have time!  :Everyone there is fun!
+[63] ^I go often!&When I'm not busy at work.
+[64] Then we might run into each other@at the chief's house♪  :If I can see you, %,@I might go every day♪  :Just kidding♪@Hehe♪
+[65] If work is busy,@I'll help you out!  :...Huh? My shop?@Just close it, close it!  :...Wait... no good.@Of course not...
+[66] %,@let's both do our best tomorrow too!  :Thanks for inviting me today!
+[67] If it's with you, %,  :I'll go on a walk or a trip!@Heh heh♪
+[68] Are you taking good care of your animals?@Looking after animals is soothing!  :Though being with you@is even more soothing♪
+[69] ^Of course!&I don't have any right now.
+[70] They're my alter egos!@Think of them as me and love them!
+[71] If you're getting animals,@please buy them at my shop♪  :I'll even come along right now!  :...Huh? Not needed?@...Aww...
+[72] %,@let's work hard tomorrow too!  :Thanks for inviting me today!
+[73] Let's go now!@Right away!!@Right this second!!!
+[74] %,@what's the most fun@thing about ranch work?
+[75] ^Feeding the animals!&Digging in the mine!!
+[76] I like feeding the animals@best too!  :%,@instead of the animals,  :feed me♪@Say aah...♪
+[77] The mine!?@How manly...  :You put the boys to shame!@I can't lose either...  :As a man!!
+[78] %,@today was fun!  :Let's both do our best tomorrow too!  :Thanks for inviting me!
+[79] Of course!!@I want to get even closer!!
+[80] %.@I'm worried about work right now...  :Our chickens@won't lay eggs...  :I wonder what's wrong...

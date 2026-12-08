@@ -1,0 +1,6 @@
+lz4
+bsdiff4
+UnityPy
+pefile
+dnfile
+dncil

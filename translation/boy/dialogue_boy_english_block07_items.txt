@@ -1,0 +1,563 @@
+=== BLOCK 07 (item and name table, 558 entries, index 000 to 557) ===
+This block is not dialogue. It is the game's list of item names, in a fixed order, so the numbering matters: keep the order and the number of entries unchanged when putting the English names back. "(Spare)" marks unused slots (the Japanese is 予備, meaning reserve).
+
+Naming choices to review against the GBA version: 良い = Good, 凄い = Great, 高級 = Premium, Seeds for the 種 entries, Fruit for the 実 entries (stat-boosting items). The four stat words are my reading of ちから / すばやさ / たいりょく / やさしさ as Strength / Speed / Stamina / Kindness. Some Japanese-only crops (Mitsuba, Shungiku, Udo, Rakkyo, Senburi, Ketsumeishi, Irogonomi) are kept as romanized names because there is no common English word. The flowers and herbs with invented names are translated literally and may differ from official English names.
+
+[000] None
+[001] Hoe
+[002] Good Hoe
+[003] Great Hoe
+[004] Sickle
+[005] Good Sickle
+[006] Great Sickle
+[007] Hammer
+[008] Good Hammer
+[009] Great Hammer
+[010] Axe
+[011] Good Axe
+[012] Great Axe
+[013] Watering Can
+[014] Good Watering Can
+[015] Great Watering Can
+[016] Pickaxe
+[017] Good Pickaxe
+[018] Great Pickaxe
+[019] Brush
+[020] Premium Brush
+[021] Wool Shears
+[022] Torch
+[023] Medium Rucksack
+[024] Large Rucksack
+[025] Extra-Large Rucksack
+[026] Milker
+[027] (Spare)
+[028] (Spare)
+[029] (Spare)
+[030] (Spare)
+[031] (Spare)
+[032] (Spare)
+[033] (Spare)
+[034] (Spare)
+[035] (Spare)
+[036] (Spare)
+[037] (Spare)
+[038] (Spare)
+[039] (Spare)
+[040] (Spare)
+[041] (Spare)
+[042] (Spare)
+[043] (Spare)
+[044] Butter
+[045] Cheese
+[046] Yogurt
+[047] Mayonnaise
+[048] Ice Cream
+[049] Tapioca Tea
+[050] Kinpira Burdock
+[051] Onion Salad
+[052] Ginger Drink
+[053] Daikon Salad
+[054] Grilled Shallot
+[055] Bamboo Shoot Rice
+[056] Carrot Drink
+[057] Carrot Cake
+[058] Garlic Toast
+[059] Mashed Potatoes
+[060] Buttered Potato
+[061] Potato Salad
+[062] Meat and Potatoes
+[063] Simmered Taro
+[064] Yamato Croquette
+[065] Konjac Jelly
+[066] Grated Yam Rice
+[067] Sweet Potato Dessert
+[068] Roasted Sweet Potato
+[069] Candied Sweet Potato
+[070] Yacon Salad
+[071] Pickled Rakkyo
+[072] Lotus Root Steak
+[073] Buttered Asparagus
+[074] Boiled Broccoli
+[075] Boiled Cauliflower
+[076] Parsley Pasta
+[077] Egg Salad
+[078] Green Salad
+[079] Cabbage Rolls
+[080] Okonomiyaki
+[081] Eight Treasure Stir-fry
+[082] Vegetable Juice
+[083] Garlic Chives and Egg
+[084] Ohitashi (Blanched Greens)
+[085] Milk Bok Choy
+[086] Komatsuna Cake
+[087] Sesame-Dressed Shungiku
+[088] Celery Sticks
+[089] Kinpira Udo
+[090] Radish Sprout Salad
+[091] Shiso Drink
+[092] Mizuna Salad
+[093] Grilled Green Onion
+[094] Nimono (Simmered Vegetables)
+[095] Tempura Set
+[096] Strawberry Jam
+[097] Strawberry Milk
+[098] Strawberry Yogurt
+[099] Strawberry Shortcake
+[100] Fruit Punch
+[101] Watermelon Juice
+[102] Pumpkin Soup
+[103] Goya Chanpuru
+[104] Melon Soda
+[105] Mixed Juice
+[106] Pineapple Juice
+[107] Health Salad
+[108] Blueberry Jam
+[109] Blueberry Yogurt
+[110] Blueberry Tart
+[111] Cassis Jam
+[112] Cassis Sherbet
+[113] Mixed Berries
+[114] Salt-Boiled Edamame
+[115] Ratatouille
+[116] Tomato Salad
+[117] Ketchup
+[118] Tomato Juice
+[119] Mapo Eggplant
+[120] Pickles Set
+[121] Sunomono (Vinegared Dish)
+[122] Grilled Corn
+[123] Corn Soup
+[124] Cream Stew
+[125] Stir-Fried Green Peppers
+[126] Dangerous Juice
+[127] Kimchi
+[128] Okra with Grated Yam
+[129] Curry Rice
+[130] Curry Bread
+[131] Bread
+[132] Pudding
+[133] Cinnamon Pie
+[134] Cinnamon Tea
+[135] Aloe Yogurt
+[136] Herbal Medicine Tea
+[137] Veggie Sticks
+[138] Energy Drink
+[139] Vigor Drink
+[140] Omelet
+[141] Gratin
+[142] Cheesecake
+[143] Oden
+[144] Turnip Seeds
+[145] Cassava Seeds
+[146] Burdock Root Seeds
+[147] Onion Seeds
+[148] Ginger Seeds
+[149] Daikon Radish Seeds
+[150] Shallot Seeds
+[151] Bamboo Shoot Seeds
+[152] Carrot Seeds
+[153] Garlic Seeds
+[154] Potato Seeds
+[155] Taro Seeds
+[156] Yamato Yam Seeds
+[157] Konjac Yam Seeds
+[158] Nagaimo Yam Seeds
+[159] Sweet Potato Seeds
+[160] Yacon Seeds
+[161] Rakkyo Seeds
+[162] Lotus Root Seeds
+[163] Wasabi Seeds
+[164] Asparagus Seeds
+[165] Broccoli Seeds
+[166] Cauliflower Seeds
+[167] Parsley Seeds
+[168] Mitsuba Seeds
+[169] Lettuce Seeds
+[170] Cabbage Seeds
+[171] Napa Cabbage Seeds
+[172] Sangchu Seeds
+[173] Molokhia Seeds
+[174] Garlic Chives Seeds
+[175] Spinach Seeds
+[176] Bok Choy Seeds
+[177] Komatsuna Seeds
+[178] Shungiku Seeds
+[179] Celery Seeds
+[180] Udo Seeds
+[181] Radish Sprouts Seeds
+[182] Shiso Seeds
+[183] Mizuna Seeds
+[184] Green Onion Seeds
+[185] Butterbur Seeds
+[186] Butterbur Bud Seeds
+[187] Strawberry Seeds
+[188] Watermelon Seeds
+[189] Pumpkin Seeds
+[190] Bitter Melon Seeds
+[191] Melon Seeds
+[192] Pineapple Seeds
+[193] Paprika Seeds
+[194] Blueberry Seeds
+[195] Cassis Seeds
+[196] Raspberry Seeds
+[197] Edamame Seeds
+[198] Peas Seeds
+[199] Green Beans Seeds
+[200] Fava Beans Seeds
+[201] Zucchini Seeds
+[202] Cherry Tomato Seeds
+[203] Tomato Seeds
+[204] Eggplant Seeds
+[205] Cucumber Seeds
+[206] Corn Seeds
+[207] Green Pepper Seeds
+[208] Chili Pepper Seeds
+[209] Okra Seeds
+[210] Shishito Pepper Seeds
+[211] Mint Seeds
+[212] Rosemary Seeds
+[213] Chamomile Seeds
+[214] Curry Herb Seeds
+[215] Sage Seeds
+[216] Nutmeg Seeds
+[217] Oregano Seeds
+[218] Lemon Balm Seeds
+[219] Basil Seeds
+[220] Marjoram Seeds
+[221] Senburi Seeds
+[222] Barley Seeds
+[223] Ketsumeishi Seeds
+[224] Licorice Seeds
+[225] Gardenia Seeds
+[226] Aloe Seeds
+[227] Turmeric Seeds
+[228] Cinnamon Seeds
+[229] Peony Seeds
+[230] Jujube Seeds
+[231] Charm Bell Seeds
+[232] Mist Moon Seeds
+[233] Magic Red Seeds
+[234] Moon Drop Seeds
+[235] Goddess Drop Seeds
+[236] Pink Cat Seeds
+[237] Toy Flower Seeds
+[238] Trick Blue Seeds
+[239] Fragrance Herb Seeds
+[240] Cool Cocktail Seeds
+[241] Purple Night Seeds
+[242] Irogonomi Seeds
+[243] Strength Seeds
+[244] Speed Seeds
+[245] Stamina Seeds
+[246] Kindness Seeds
+[247] Glowing Flower Seeds
+[248] Organic Fertilizer
+[249] Inorganic Fertilizer
+[250] Chemical Fertilizer
+[251] (Spare)
+[252] (Spare)
+[253] (Spare)
+[254] (Spare)
+[255] (Spare)
+[256] (Spare)
+[257] (Spare)
+[258] (Spare)
+[259] Turnip
+[260] Premium Turnip
+[261] Cassava
+[262] Premium Cassava
+[263] Burdock Root
+[264] Premium Burdock Root
+[265] Onion
+[266] Premium Onion
+[267] Ginger
+[268] Premium Ginger
+[269] Daikon Radish
+[270] Premium Daikon Radish
+[271] Shallot
+[272] Premium Shallot
+[273] Bamboo Shoot
+[274] Premium Bamboo Shoot
+[275] Carrot
+[276] Premium Carrot
+[277] Garlic
+[278] Premium Garlic
+[279] Potato
+[280] Premium Potato
+[281] Taro
+[282] Premium Taro
+[283] Yamato Yam
+[284] Premium Yamato Yam
+[285] Konjac Yam
+[286] Premium Konjac Yam
+[287] Nagaimo Yam
+[288] Premium Nagaimo Yam
+[289] Sweet Potato
+[290] Premium Sweet Potato
+[291] Yacon
+[292] Premium Yacon
+[293] Rakkyo
+[294] Premium Rakkyo
+[295] Lotus Root
+[296] Premium Lotus Root
+[297] Wasabi
+[298] Premium Wasabi
+[299] Asparagus
+[300] Premium Asparagus
+[301] Broccoli
+[302] Premium Broccoli
+[303] Cauliflower
+[304] Premium Cauliflower
+[305] Parsley
+[306] Premium Parsley
+[307] Mitsuba
+[308] Premium Mitsuba
+[309] Lettuce
+[310] Premium Lettuce
+[311] Cabbage
+[312] Premium Cabbage
+[313] Napa Cabbage
+[314] Premium Napa Cabbage
+[315] Sangchu
+[316] Premium Sangchu
+[317] Molokhia
+[318] Premium Molokhia
+[319] Garlic Chives
+[320] Premium Garlic Chives
+[321] Spinach
+[322] Premium Spinach
+[323] Bok Choy
+[324] Premium Bok Choy
+[325] Komatsuna
+[326] Premium Komatsuna
+[327] Shungiku
+[328] Premium Shungiku
+[329] Celery
+[330] Premium Celery
+[331] Udo
+[332] Premium Udo
+[333] Radish Sprouts
+[334] Premium Radish Sprouts
+[335] Shiso
+[336] Premium Shiso
+[337] Mizuna
+[338] Premium Mizuna
+[339] Green Onion
+[340] Premium Green Onion
+[341] Butterbur
+[342] Premium Butterbur
+[343] Butterbur Bud
+[344] Premium Butterbur Bud
+[345] Strawberry
+[346] Premium Strawberry
+[347] Watermelon
+[348] Premium Watermelon
+[349] Pumpkin
+[350] Premium Pumpkin
+[351] Bitter Melon
+[352] Premium Bitter Melon
+[353] Melon
+[354] Premium Melon
+[355] Pineapple
+[356] Premium Pineapple
+[357] Paprika
+[358] Premium Paprika
+[359] Blueberry
+[360] Premium Blueberry
+[361] Cassis
+[362] Premium Cassis
+[363] Raspberry
+[364] Premium Raspberry
+[365] Edamame
+[366] Premium Edamame
+[367] Peas
+[368] Premium Peas
+[369] Green Beans
+[370] Premium Green Beans
+[371] Fava Beans
+[372] Premium Fava Beans
+[373] Zucchini
+[374] Premium Zucchini
+[375] Cherry Tomato
+[376] Premium Cherry Tomato
+[377] Tomato
+[378] Premium Tomato
+[379] Eggplant
+[380] Premium Eggplant
+[381] Cucumber
+[382] Premium Cucumber
+[383] Corn
+[384] Premium Corn
+[385] Green Pepper
+[386] Premium Green Pepper
+[387] Chili Pepper
+[388] Premium Chili Pepper
+[389] Okra
+[390] Premium Okra
+[391] Shishito Pepper
+[392] Premium Shishito Pepper
+[393] Mint
+[394] Premium Mint
+[395] Rosemary
+[396] Premium Rosemary
+[397] Chamomile
+[398] Premium Chamomile
+[399] Curry Herb
+[400] Premium Curry Herb
+[401] Sage
+[402] Premium Sage
+[403] Nutmeg
+[404] Premium Nutmeg
+[405] Oregano
+[406] Premium Oregano
+[407] Lemon Balm
+[408] Premium Lemon Balm
+[409] Basil
+[410] Premium Basil
+[411] Marjoram
+[412] Premium Marjoram
+[413] Senburi
+[414] Premium Senburi
+[415] Barley
+[416] Premium Barley
+[417] Ketsumeishi
+[418] Premium Ketsumeishi
+[419] Licorice
+[420] Premium Licorice
+[421] Gardenia
+[422] Premium Gardenia
+[423] Aloe
+[424] Premium Aloe
+[425] Turmeric
+[426] Premium Turmeric
+[427] Cinnamon
+[428] Premium Cinnamon
+[429] Peony
+[430] Premium Peony
+[431] Jujube
+[432] Premium Jujube
+[433] Charm Bell
+[434] Premium Charm Bell
+[435] Mist Moon
+[436] Premium Mist Moon
+[437] Magic Red
+[438] Premium Magic Red
+[439] Moon Drop
+[440] Premium Moon Drop
+[441] Goddess Drop
+[442] Premium Goddess Drop
+[443] Pink Cat
+[444] Premium Pink Cat
+[445] Toy Flower
+[446] Premium Toy Flower
+[447] Trick Blue
+[448] Premium Trick Blue
+[449] Fragrance Herb
+[450] Premium Fragrance Herb
+[451] Cool Cocktail
+[452] Premium Cool Cocktail
+[453] Purple Night
+[454] Premium Purple Night
+[455] Irogonomi
+[456] Premium Irogonomi
+[457] Glowing Flower
+[458] Egg (S)
+[459] Egg (M)
+[460] Egg (L)
+[461] Golden Egg
+[462] Milk (S)
+[463] Milk (M)
+[464] Milk (L)
+[465] Golden Milk
+[466] Wool (S)
+[467] Wool (M)
+[468] Wool (L)
+[469] Golden Wool
+[470] Strength Fruit
+[471] Speed Fruit
+[472] Stamina Fruit
+[473] Kindness Fruit
+[474] (Spare)
+[475] (Spare)
+[476] (Spare)
+[477] (Spare)
+[478] (Spare)
+[479] (Spare)
+[480] (Spare)
+[481] (Spare)
+[482] (Spare)
+[483] (Spare)
+[484] (Spare)
+[485] (Spare)
+[486] (Spare)
+[487] (Spare)
+[488] Chicken Feed
+[489] Cow Feed
+[490] Sheep Feed
+[491] Pig Feed
+[492] Herb
+[493] Acorn
+[494] Animal Medicine
+[495] Chick
+[496] Calf
+[497] Lamb
+[498] Piglet
+[499] Chicken
+[500] Cow
+[501] Sheep
+[502] Pig
+[503] Black Grass
+[504] White Grass
+[505] Scrap Ore
+[506] Iron
+[507] Copper
+[508] Silver
+[509] Gold
+[510] Platinum
+[511] Mithril
+[512] Adamantite
+[513] Orichalcum
+[514] Strong Metal
+[515] Smooth Metal
+[516] Amazing Metal
+[517] Strength Stone
+[518] Speed Stone
+[519] Stamina Stone
+[520] Kindness Stone
+[521] Out-of-Place Artifact
+[522] Garnet
+[523] Amethyst
+[524] Aquamarine
+[525] Diamond
+[526] Emerald
+[527] Moonstone
+[528] Ruby
+[529] Sardonyx
+[530] Sapphire
+[531] Opal
+[532] Topaz
+[533] Lapis Lazuli
+[534] Pink Diamond
+[535] (Spare)
+[536] (Spare)
+[537] (Spare)
+[538] (Spare)
+[539] (Spare)
+[540] (Spare)
+[541] (Spare)
+[542] (Spare)
+[543] (Spare)
+[544] (Spare)
+[545] (Spare)
+[546] (Spare)
+[547] (Spare)
+[548] Stylish Ring
+[549] Lovely Ring
+[550] Pretty Ring
+[551] Bracelet
+[552] Necklace
+[553] Earrings
+[554] Brooch
+[555] Pendant
+[556] Crown
+[557] Tiara

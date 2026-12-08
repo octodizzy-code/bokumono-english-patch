@@ -1,0 +1,531 @@
+=== ITEM REFERENCE (names from block 7 with descriptions from block 24, for reading only; not for putting back into the game) ===
+Each line is: [item number] Name: description. A slash stands for a line break. Spare slots are left out. Use it to look up what any item does while playtesting.
+
+[000] None: None
+[001] Hoe: Tills the soil. / Uses a lot of stamina.
+[002] Good Hoe: Uses less stamina. / Usable at Strength 30 or higher.
+[003] Great Hoe: Uses very little stamina. / Usable at Strength 60 or higher.
+[004] Sickle: Cuts down weeds. / Uses a lot of stamina.
+[005] Good Sickle: Uses less stamina. / Usable at Strength 30 or higher.
+[006] Great Sickle: Uses very little stamina. / Usable at Strength 60 or higher.
+[007] Hammer: Breaks stones. Can't break / large stones or boulders. Uses a lot of stamina.
+[008] Good Hammer: Breaks stones, large stones (2 swings) / and boulders (5 swings). Needs Strength 30; low stamina use.
+[009] Great Hammer: Breaks stones, large stones and / boulders (3 swings). Needs Strength 60; very low stamina use.
+[010] Axe: Breaks logs. Can't break stumps. / Uses a lot of stamina.
+[011] Good Axe: Breaks logs and stumps (2 swings). / Needs Strength 30; low stamina use.
+[012] Great Axe: Breaks logs and stumps. / Needs Strength 60; very low stamina use.
+[013] Watering Can: Waters crops. Range is only the tile in front. / Uses a lot of stamina.
+[014] Good Watering Can: Waters crops. Range is 3 tiles in a row. / Needs Strength 30; low stamina use.
+[015] Great Watering Can: Waters crops. Range is 3 by 3 tiles. / Needs Strength 60; very low stamina use.
+[016] Pickaxe: Digs in the mine. / Uses a lot of stamina.
+[017] Good Pickaxe: Uses less stamina. / Usable at Strength 30 or higher.
+[018] Great Pickaxe: Uses very little stamina. / Usable at Strength 60 or higher.
+[019] Brush: Brushes animals. / Uses a lot of stamina.
+[020] Premium Brush: Brushes animals. / Uses less stamina.
+[021] Wool Shears: Shears wool from sheep.
+[022] Torch: Lights up the inside of the mine.
+[023] Medium Rucksack: Holds more items / than the starting rucksack.
+[024] Large Rucksack: Holds more items / than the medium rucksack.
+[025] Extra-Large Rucksack: Holds more items / than the large rucksack.
+[026] Milker: Milks cows.
+[044] Butter: Restores stamina when eaten.
+[045] Cheese: Restores stamina when eaten.
+[046] Yogurt: Restores stamina when eaten.
+[047] Mayonnaise: Restores stamina when eaten.
+[048] Ice Cream: Restores stamina when eaten.
+[049] Tapioca Tea: Restores stamina when eaten.
+[050] Kinpira Burdock: Restores stamina when eaten.
+[051] Onion Salad: Restores stamina when eaten.
+[052] Ginger Drink: Restores stamina when eaten.
+[053] Daikon Salad: Restores stamina when eaten.
+[054] Grilled Shallot: Restores stamina when eaten.
+[055] Bamboo Shoot Rice: Restores stamina when eaten.
+[056] Carrot Drink: Restores stamina when eaten.
+[057] Carrot Cake: Restores stamina when eaten.
+[058] Garlic Toast: Restores stamina when eaten.
+[059] Mashed Potatoes: Restores stamina when eaten.
+[060] Buttered Potato: Restores stamina when eaten.
+[061] Potato Salad: Restores stamina when eaten.
+[062] Meat and Potatoes: Restores stamina when eaten.
+[063] Simmered Taro: Restores stamina when eaten.
+[064] Yamato Croquette: Restores stamina when eaten.
+[065] Konjac Jelly: Restores stamina when eaten.
+[066] Grated Yam Rice: Restores stamina when eaten.
+[067] Sweet Potato Dessert: Restores stamina when eaten.
+[068] Roasted Sweet Potato: Restores stamina when eaten.
+[069] Candied Sweet Potato: Restores stamina when eaten.
+[070] Yacon Salad: Restores stamina when eaten.
+[071] Pickled Rakkyo: Restores stamina when eaten.
+[072] Lotus Root Steak: Restores stamina when eaten.
+[073] Buttered Asparagus: Restores stamina when eaten.
+[074] Boiled Broccoli: Restores stamina when eaten.
+[075] Boiled Cauliflower: Restores stamina when eaten.
+[076] Parsley Pasta: Restores stamina when eaten.
+[077] Egg Salad: Restores stamina when eaten.
+[078] Green Salad: Restores stamina when eaten.
+[079] Cabbage Rolls: Restores stamina when eaten.
+[080] Okonomiyaki: Restores stamina when eaten.
+[081] Eight Treasure Stir-fry: Restores stamina when eaten.
+[082] Vegetable Juice: Restores stamina when eaten.
+[083] Garlic Chives and Egg: Restores stamina when eaten.
+[084] Ohitashi (Blanched Greens): Restores stamina when eaten.
+[085] Milk Bok Choy: Restores stamina when eaten.
+[086] Komatsuna Cake: Restores stamina when eaten.
+[087] Sesame-Dressed Shungiku: Restores stamina when eaten.
+[088] Celery Sticks: Restores stamina when eaten.
+[089] Kinpira Udo: Restores stamina when eaten.
+[090] Radish Sprout Salad: Restores stamina when eaten.
+[091] Shiso Drink: Restores stamina when eaten.
+[092] Mizuna Salad: Restores stamina when eaten.
+[093] Grilled Green Onion: Restores stamina when eaten.
+[094] Nimono (Simmered Vegetables): Restores stamina when eaten.
+[095] Tempura Set: Restores stamina when eaten.
+[096] Strawberry Jam: Restores stamina when eaten.
+[097] Strawberry Milk: Restores stamina when eaten.
+[098] Strawberry Yogurt: Restores stamina when eaten.
+[099] Strawberry Shortcake: Restores stamina when eaten.
+[100] Fruit Punch: Restores stamina when eaten.
+[101] Watermelon Juice: Restores stamina when eaten.
+[102] Pumpkin Soup: Restores stamina when eaten.
+[103] Goya Chanpuru: Restores stamina when eaten.
+[104] Melon Soda: Restores stamina when eaten.
+[105] Mixed Juice: Restores stamina when eaten.
+[106] Pineapple Juice: Restores stamina when eaten.
+[107] Health Salad: Restores stamina when eaten.
+[108] Blueberry Jam: Restores stamina when eaten.
+[109] Blueberry Yogurt: Restores stamina when eaten.
+[110] Blueberry Tart: Restores stamina when eaten.
+[111] Cassis Jam: Restores stamina when eaten.
+[112] Cassis Sherbet: Restores stamina when eaten.
+[113] Mixed Berries: Restores stamina when eaten.
+[114] Salt-Boiled Edamame: Restores stamina when eaten.
+[115] Ratatouille: Restores stamina when eaten.
+[116] Tomato Salad: Restores stamina when eaten.
+[117] Ketchup: Restores stamina when eaten.
+[118] Tomato Juice: Restores stamina when eaten.
+[119] Mapo Eggplant: Restores stamina when eaten.
+[120] Pickles Set: Restores stamina when eaten.
+[121] Sunomono (Vinegared Dish): Restores stamina when eaten.
+[122] Grilled Corn: Restores stamina when eaten.
+[123] Corn Soup: Restores stamina when eaten.
+[124] Cream Stew: Restores stamina when eaten.
+[125] Stir-Fried Green Peppers: Restores stamina when eaten.
+[126] Dangerous Juice: Restores stamina when eaten.
+[127] Kimchi: Restores stamina when eaten.
+[128] Okra with Grated Yam: Restores stamina when eaten.
+[129] Curry Rice: Restores stamina when eaten.
+[130] Curry Bread: Restores stamina when eaten.
+[131] Bread: Restores stamina when eaten.
+[132] Pudding: Restores stamina when eaten.
+[133] Cinnamon Pie: Restores stamina when eaten.
+[134] Cinnamon Tea: Restores stamina when eaten.
+[135] Aloe Yogurt: Restores stamina when eaten.
+[136] Herbal Medicine Tea: Restores stamina when eaten.
+[137] Veggie Sticks: Restores stamina when eaten.
+[138] Energy Drink: Restores stamina when eaten.
+[139] Vigor Drink: Restores stamina when eaten.
+[140] Omelet: Restores stamina when eaten.
+[141] Gratin: Restores stamina when eaten.
+[142] Cheesecake: Restores stamina when eaten.
+[143] Oden: Restores stamina when eaten.
+[144] Turnip Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[145] Cassava Seeds: Grows in: Spring Summer / In season: Summer
+[146] Burdock Root Seeds: Grows in: Spring Summer Autumn Winter / In season: Autumn
+[147] Onion Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer
+[148] Ginger Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Winter
+[149] Daikon Radish Seeds: Grows in: Spring Summer Autumn Winter / In season: Autumn Winter
+[150] Shallot Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer
+[151] Bamboo Shoot Seeds: Grows in: Spring / In season: Spring
+[152] Carrot Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer Autumn Winter
+[153] Garlic Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring
+[154] Potato Seeds: Grows in: Summer Autumn / In season: Summer Autumn
+[155] Taro Seeds: Grows in: Autumn Winter / In season: Autumn
+[156] Yamato Yam Seeds: Grows in: Autumn Winter / In season: Winter
+[157] Konjac Yam Seeds: Grows in: Autumn / In season: None
+[158] Nagaimo Yam Seeds: Grows in: Autumn Winter / In season: Winter
+[159] Sweet Potato Seeds: Grows in: Summer Autumn / In season: Autumn
+[160] Yacon Seeds: Grows in: Winter / In season: Winter
+[161] Rakkyo Seeds: Grows in: Spring Summer / In season: Summer
+[162] Lotus Root Seeds: Grows in: Autumn Winter / In season: Winter
+[163] Wasabi Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[164] Asparagus Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[165] Broccoli Seeds: Grows in: Spring Winter / In season: Winter
+[166] Cauliflower Seeds: Grows in: Spring Winter / In season: Winter
+[167] Parsley Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[168] Mitsuba Seeds: Grows in: Spring / In season: Spring
+[169] Lettuce Seeds: Grows in: Summer Autumn / In season: Summer Autumn
+[170] Cabbage Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring
+[171] Napa Cabbage Seeds: Grows in: Spring Summer Autumn Winter / In season: Winter
+[172] Sangchu Seeds: Grows in: Autumn Winter / In season: Winter
+[173] Molokhia Seeds: Grows in: Summer Autumn / In season: Summer
+[174] Garlic Chives Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring
+[175] Spinach Seeds: Grows in: Spring Winter / In season: Spring Winter
+[176] Bok Choy Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer
+[177] Komatsuna Seeds: Grows in: Spring Autumn Winter / In season: Winter
+[178] Shungiku Seeds: Grows in: Spring Summer Autumn Winter / In season: Winter
+[179] Celery Seeds: Grows in: Autumn Winter / In season: Autumn Winter
+[180] Udo Seeds: Grows in: Spring Winter / In season: Spring Winter
+[181] Radish Sprouts Seeds: Grows in: Summer Autumn / In season: Summer Autumn
+[182] Shiso Seeds: Grows in: Summer / In season: Summer
+[183] Mizuna Seeds: Grows in: Spring / In season: Spring
+[184] Green Onion Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer Autumn Winter
+[185] Butterbur Seeds: Grows in: Spring Summer / In season: Spring
+[186] Butterbur Bud Seeds: Grows in: Spring / In season: Spring
+[187] Strawberry Seeds: Grows in: Spring / In season: Spring
+[188] Watermelon Seeds: Grows in: Summer / In season: Summer
+[189] Pumpkin Seeds: Grows in: Summer Autumn / In season: Summer
+[190] Bitter Melon Seeds: Grows in: Summer / In season: Summer
+[191] Melon Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[192] Pineapple Seeds: Grows in: Summer / In season: Summer
+[193] Paprika Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[194] Blueberry Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[195] Cassis Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[196] Raspberry Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[197] Edamame Seeds: Grows in: Spring Summer / In season: Summer
+[198] Peas Seeds: Grows in: Spring Winter / In season: Spring
+[199] Green Beans Seeds: Grows in: Spring Summer / In season: Summer
+[200] Fava Beans Seeds: Grows in: Spring Winter / In season: Spring
+[201] Zucchini Seeds: Grows in: Spring Summer / In season: Summer
+[202] Cherry Tomato Seeds: Grows in: Spring Summer / In season: Summer
+[203] Tomato Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[204] Eggplant Seeds: Grows in: Summer Autumn / In season: Summer Autumn
+[205] Cucumber Seeds: Grows in: Spring Summer / In season: Summer
+[206] Corn Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[207] Green Pepper Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[208] Chili Pepper Seeds: Grows in: Summer Autumn / In season: Summer Autumn
+[209] Okra Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[210] Shishito Pepper Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[211] Mint Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[212] Rosemary Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[213] Chamomile Seeds: Grows in: Spring Summer Autumn Winter / In season: Winter
+[214] Curry Herb Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[215] Sage Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[216] Nutmeg Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[217] Oregano Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[218] Lemon Balm Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[219] Basil Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[220] Marjoram Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[221] Senburi Seeds: Grows in: Spring Summer Autumn Winter / In season: Autumn
+[222] Barley Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring Summer
+[223] Ketsumeishi Seeds: Grows in: Spring Summer Autumn Winter / In season: Autumn
+[224] Licorice Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[225] Gardenia Seeds: Grows in: Spring Summer Autumn Winter / In season: Autumn
+[226] Aloe Seeds: Grows in: Spring Summer Autumn / In season: Summer
+[227] Turmeric Seeds: Grows in: Spring Summer Autumn / In season: Autumn
+[228] Cinnamon Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[229] Peony Seeds: Grows in: Spring Summer Autumn Winter / In season: Spring
+[230] Jujube Seeds: Grows in: Spring Summer Autumn Winter / In season: Summer
+[231] Charm Bell Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[232] Mist Moon Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[233] Magic Red Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[234] Moon Drop Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[235] Goddess Drop Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[236] Pink Cat Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[237] Toy Flower Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[238] Trick Blue Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[239] Fragrance Herb Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[240] Cool Cocktail Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[241] Purple Night Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[242] Irogonomi Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[243] Strength Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[244] Speed Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[245] Stamina Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[246] Kindness Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[247] Glowing Flower Seeds: Grows in: Spring Summer Autumn Winter / In season: None
+[248] Organic Fertilizer: Speeds up plant growth. / Lasts 25 days. Moderate effect.
+[249] Inorganic Fertilizer: Speeds up plant growth. / Lasts 10 days. Excellent effect.
+[250] Chemical Fertilizer: Speeds up plant growth. / Lasts 10 days. Moderate effect.
+[251] (Spare): (blank)
+[252] (Spare): (blank)
+[253] (Spare): (blank)
+[254] (Spare): (blank)
+[255] (Spare): (blank)
+[256] (Spare): (blank)
+[257] (Spare): (blank)
+[258] (Spare): (blank)
+[259] Turnip: Restores stamina when eaten. / Can also be shipped.
+[260] Premium Turnip: Restores stamina when eaten. / Can also be shipped.
+[261] Cassava: Restores stamina when eaten. / Can also be shipped.
+[262] Premium Cassava: Restores stamina when eaten. / Can also be shipped.
+[263] Burdock Root: Restores stamina when eaten. / Can also be shipped.
+[264] Premium Burdock Root: Restores stamina when eaten. / Can also be shipped.
+[265] Onion: Restores stamina when eaten. / Can also be shipped.
+[266] Premium Onion: Restores stamina when eaten. / Can also be shipped.
+[267] Ginger: Restores stamina when eaten. / Can also be shipped.
+[268] Premium Ginger: Restores stamina when eaten. / Can also be shipped.
+[269] Daikon Radish: Restores stamina when eaten. / Can also be shipped.
+[270] Premium Daikon Radish: Restores stamina when eaten. / Can also be shipped.
+[271] Shallot: Restores stamina when eaten. / Can also be shipped.
+[272] Premium Shallot: Restores stamina when eaten. / Can also be shipped.
+[273] Bamboo Shoot: Restores stamina when eaten. / Can also be shipped.
+[274] Premium Bamboo Shoot: Restores stamina when eaten. / Can also be shipped.
+[275] Carrot: Restores stamina when eaten. / Can also be shipped.
+[276] Premium Carrot: Restores stamina when eaten. / Can also be shipped.
+[277] Garlic: Restores stamina when eaten. / Can also be shipped.
+[278] Premium Garlic: Restores stamina when eaten. / Can also be shipped.
+[279] Potato: Restores stamina when eaten. / Can also be shipped.
+[280] Premium Potato: Restores stamina when eaten. / Can also be shipped.
+[281] Taro: Restores stamina when eaten. / Can also be shipped.
+[282] Premium Taro: Restores stamina when eaten. / Can also be shipped.
+[283] Yamato Yam: Restores stamina when eaten. / Can also be shipped.
+[284] Premium Yamato Yam: Restores stamina when eaten. / Can also be shipped.
+[285] Konjac Yam: Restores stamina when eaten. / Can also be shipped.
+[286] Premium Konjac Yam: Restores stamina when eaten. / Can also be shipped.
+[287] Nagaimo Yam: Restores stamina when eaten. / Can also be shipped.
+[288] Premium Nagaimo Yam: Restores stamina when eaten. / Can also be shipped.
+[289] Sweet Potato: Restores stamina when eaten. / Can also be shipped.
+[290] Premium Sweet Potato: Restores stamina when eaten. / Can also be shipped.
+[291] Yacon: Restores stamina when eaten. / Can also be shipped.
+[292] Premium Yacon: Restores stamina when eaten. / Can also be shipped.
+[293] Rakkyo: Restores stamina when eaten. / Can also be shipped.
+[294] Premium Rakkyo: Restores stamina when eaten. / Can also be shipped.
+[295] Lotus Root: Restores stamina when eaten. / Can also be shipped.
+[296] Premium Lotus Root: Restores stamina when eaten. / Can also be shipped.
+[297] Wasabi: Restores stamina when eaten. / Can also be shipped.
+[298] Premium Wasabi: Restores stamina when eaten. / Can also be shipped.
+[299] Asparagus: Restores stamina when eaten. / Can also be shipped.
+[300] Premium Asparagus: Restores stamina when eaten. / Can also be shipped.
+[301] Broccoli: Restores stamina when eaten. / Can also be shipped.
+[302] Premium Broccoli: Restores stamina when eaten. / Can also be shipped.
+[303] Cauliflower: Restores stamina when eaten. / Can also be shipped.
+[304] Premium Cauliflower: Restores stamina when eaten. / Can also be shipped.
+[305] Parsley: Restores stamina when eaten. / Can also be shipped.
+[306] Premium Parsley: Restores stamina when eaten. / Can also be shipped.
+[307] Mitsuba: Restores stamina when eaten. / Can also be shipped.
+[308] Premium Mitsuba: Restores stamina when eaten. / Can also be shipped.
+[309] Lettuce: Restores stamina when eaten. / Can also be shipped.
+[310] Premium Lettuce: Restores stamina when eaten. / Can also be shipped.
+[311] Cabbage: Restores stamina when eaten. / Can also be shipped.
+[312] Premium Cabbage: Restores stamina when eaten. / Can also be shipped.
+[313] Napa Cabbage: Restores stamina when eaten. / Can also be shipped.
+[314] Premium Napa Cabbage: Restores stamina when eaten. / Can also be shipped.
+[315] Sangchu: Restores stamina when eaten. / Can also be shipped.
+[316] Premium Sangchu: Restores stamina when eaten. / Can also be shipped.
+[317] Molokhia: Restores stamina when eaten. / Can also be shipped.
+[318] Premium Molokhia: Restores stamina when eaten. / Can also be shipped.
+[319] Garlic Chives: Restores stamina when eaten. / Can also be shipped.
+[320] Premium Garlic Chives: Restores stamina when eaten. / Can also be shipped.
+[321] Spinach: Restores stamina when eaten. / Can also be shipped.
+[322] Premium Spinach: Restores stamina when eaten. / Can also be shipped.
+[323] Bok Choy: Restores stamina when eaten. / Can also be shipped.
+[324] Premium Bok Choy: Restores stamina when eaten. / Can also be shipped.
+[325] Komatsuna: Restores stamina when eaten. / Can also be shipped.
+[326] Premium Komatsuna: Restores stamina when eaten. / Can also be shipped.
+[327] Shungiku: Restores stamina when eaten. / Can also be shipped.
+[328] Premium Shungiku: Restores stamina when eaten. / Can also be shipped.
+[329] Celery: Restores stamina when eaten. / Can also be shipped.
+[330] Premium Celery: Restores stamina when eaten. / Can also be shipped.
+[331] Udo: Restores stamina when eaten. / Can also be shipped.
+[332] Premium Udo: Restores stamina when eaten. / Can also be shipped.
+[333] Radish Sprouts: Restores stamina when eaten. / Can also be shipped.
+[334] Premium Radish Sprouts: Restores stamina when eaten. / Can also be shipped.
+[335] Shiso: Restores stamina when eaten. / Can also be shipped.
+[336] Premium Shiso: Restores stamina when eaten. / Can also be shipped.
+[337] Mizuna: Restores stamina when eaten. / Can also be shipped.
+[338] Premium Mizuna: Restores stamina when eaten. / Can also be shipped.
+[339] Green Onion: Restores stamina when eaten. / Can also be shipped.
+[340] Premium Green Onion: Restores stamina when eaten. / Can also be shipped.
+[341] Butterbur: Restores stamina when eaten. / Can also be shipped.
+[342] Premium Butterbur: Restores stamina when eaten. / Can also be shipped.
+[343] Butterbur Bud: Restores stamina when eaten. / Can also be shipped.
+[344] Premium Butterbur Bud: Restores stamina when eaten. / Can also be shipped.
+[345] Strawberry: Restores stamina when eaten. / Can also be shipped.
+[346] Premium Strawberry: Restores stamina when eaten. / Can also be shipped.
+[347] Watermelon: Restores stamina when eaten. / Can also be shipped.
+[348] Premium Watermelon: Restores stamina when eaten. / Can also be shipped.
+[349] Pumpkin: Restores stamina when eaten. / Can also be shipped.
+[350] Premium Pumpkin: Restores stamina when eaten. / Can also be shipped.
+[351] Bitter Melon: Restores stamina when eaten. / Can also be shipped.
+[352] Premium Bitter Melon: Restores stamina when eaten. / Can also be shipped.
+[353] Melon: Restores stamina when eaten. / Can also be shipped.
+[354] Premium Melon: Restores stamina when eaten. / Can also be shipped.
+[355] Pineapple: Restores stamina when eaten. / Can also be shipped.
+[356] Premium Pineapple: Restores stamina when eaten. / Can also be shipped.
+[357] Paprika: Restores stamina when eaten. / Can also be shipped.
+[358] Premium Paprika: Restores stamina when eaten. / Can also be shipped.
+[359] Blueberry: Restores stamina when eaten. / Can also be shipped.
+[360] Premium Blueberry: Restores stamina when eaten. / Can also be shipped.
+[361] Cassis: Restores stamina when eaten. / Can also be shipped.
+[362] Premium Cassis: Restores stamina when eaten. / Can also be shipped.
+[363] Raspberry: Restores stamina when eaten. / Can also be shipped.
+[364] Premium Raspberry: Restores stamina when eaten. / Can also be shipped.
+[365] Edamame: Restores stamina when eaten. / Can also be shipped.
+[366] Premium Edamame: Restores stamina when eaten. / Can also be shipped.
+[367] Peas: Restores stamina when eaten. / Can also be shipped.
+[368] Premium Peas: Restores stamina when eaten. / Can also be shipped.
+[369] Green Beans: Restores stamina when eaten. / Can also be shipped.
+[370] Premium Green Beans: Restores stamina when eaten. / Can also be shipped.
+[371] Fava Beans: Restores stamina when eaten. / Can also be shipped.
+[372] Premium Fava Beans: Restores stamina when eaten. / Can also be shipped.
+[373] Zucchini: Restores stamina when eaten. / Can also be shipped.
+[374] Premium Zucchini: Restores stamina when eaten. / Can also be shipped.
+[375] Cherry Tomato: Restores stamina when eaten. / Can also be shipped.
+[376] Premium Cherry Tomato: Restores stamina when eaten. / Can also be shipped.
+[377] Tomato: Restores stamina when eaten. / Can also be shipped.
+[378] Premium Tomato: Restores stamina when eaten. / Can also be shipped.
+[379] Eggplant: Restores stamina when eaten. / Can also be shipped.
+[380] Premium Eggplant: Restores stamina when eaten. / Can also be shipped.
+[381] Cucumber: Restores stamina when eaten. / Can also be shipped.
+[382] Premium Cucumber: Restores stamina when eaten. / Can also be shipped.
+[383] Corn: Restores stamina when eaten. / Can also be shipped.
+[384] Premium Corn: Restores stamina when eaten. / Can also be shipped.
+[385] Green Pepper: Restores stamina when eaten. / Can also be shipped.
+[386] Premium Green Pepper: Restores stamina when eaten. / Can also be shipped.
+[387] Chili Pepper: Restores stamina when eaten. / Can also be shipped.
+[388] Premium Chili Pepper: Restores stamina when eaten. / Can also be shipped.
+[389] Okra: Restores stamina when eaten. / Can also be shipped.
+[390] Premium Okra: Restores stamina when eaten. / Can also be shipped.
+[391] Shishito Pepper: Restores stamina when eaten. / Can also be shipped.
+[392] Premium Shishito Pepper: Restores stamina when eaten. / Can also be shipped.
+[393] Mint: Restores stamina when eaten. / Can also be shipped.
+[394] Premium Mint: Restores stamina when eaten. / Can also be shipped.
+[395] Rosemary: Restores stamina when eaten. / Can also be shipped.
+[396] Premium Rosemary: Restores stamina when eaten. / Can also be shipped.
+[397] Chamomile: Restores stamina when eaten. / Can also be shipped.
+[398] Premium Chamomile: Restores stamina when eaten. / Can also be shipped.
+[399] Curry Herb: Restores stamina when eaten. / Can also be shipped.
+[400] Premium Curry Herb: Restores stamina when eaten. / Can also be shipped.
+[401] Sage: Restores stamina when eaten. / Can also be shipped.
+[402] Premium Sage: Restores stamina when eaten. / Can also be shipped.
+[403] Nutmeg: Restores stamina when eaten. / Can also be shipped.
+[404] Premium Nutmeg: Restores stamina when eaten. / Can also be shipped.
+[405] Oregano: Restores stamina when eaten. / Can also be shipped.
+[406] Premium Oregano: Restores stamina when eaten. / Can also be shipped.
+[407] Lemon Balm: Restores stamina when eaten. / Can also be shipped.
+[408] Premium Lemon Balm: Restores stamina when eaten. / Can also be shipped.
+[409] Basil: Restores stamina when eaten. / Can also be shipped.
+[410] Premium Basil: Restores stamina when eaten. / Can also be shipped.
+[411] Marjoram: Restores stamina when eaten. / Can also be shipped.
+[412] Premium Marjoram: Restores stamina when eaten. / Can also be shipped.
+[413] Senburi: Restores stamina when eaten. / Can also be shipped.
+[414] Premium Senburi: Restores stamina when eaten. / Can also be shipped.
+[415] Barley: Restores stamina when eaten. / Can also be shipped.
+[416] Premium Barley: Restores stamina when eaten. / Can also be shipped.
+[417] Ketsumeishi: Restores stamina when eaten. / Can also be shipped.
+[418] Premium Ketsumeishi: Restores stamina when eaten. / Can also be shipped.
+[419] Licorice: Restores stamina when eaten. / Can also be shipped.
+[420] Premium Licorice: Restores stamina when eaten. / Can also be shipped.
+[421] Gardenia: Restores stamina when eaten. / Can also be shipped.
+[422] Premium Gardenia: Restores stamina when eaten. / Can also be shipped.
+[423] Aloe: Restores stamina when eaten. / Can also be shipped.
+[424] Premium Aloe: Restores stamina when eaten. / Can also be shipped.
+[425] Turmeric: Restores stamina when eaten. / Can also be shipped.
+[426] Premium Turmeric: Restores stamina when eaten. / Can also be shipped.
+[427] Cinnamon: Restores stamina when eaten. / Can also be shipped.
+[428] Premium Cinnamon: Restores stamina when eaten. / Can also be shipped.
+[429] Peony: Restores stamina when eaten. / Can also be shipped.
+[430] Premium Peony: Restores stamina when eaten. / Can also be shipped.
+[431] Jujube: Restores stamina when eaten. / Can also be shipped.
+[432] Premium Jujube: Restores stamina when eaten. / Can also be shipped.
+[433] Charm Bell: A very pretty flower.
+[434] Premium Charm Bell: A very pretty flower.
+[435] Mist Moon: A very pretty flower.
+[436] Premium Mist Moon: A very pretty flower.
+[437] Magic Red: A very pretty flower.
+[438] Premium Magic Red: A very pretty flower.
+[439] Moon Drop: A very pretty flower.
+[440] Premium Moon Drop: A very pretty flower.
+[441] Goddess Drop: A very pretty flower.
+[442] Premium Goddess Drop: A very pretty flower.
+[443] Pink Cat: A very pretty flower.
+[444] Premium Pink Cat: A very pretty flower.
+[445] Toy Flower: A very pretty flower.
+[446] Premium Toy Flower: A very pretty flower.
+[447] Trick Blue: A very pretty flower.
+[448] Premium Trick Blue: A very pretty flower.
+[449] Fragrance Herb: A very pretty flower.
+[450] Premium Fragrance Herb: A very pretty flower.
+[451] Cool Cocktail: A very pretty flower.
+[452] Premium Cool Cocktail: A very pretty flower.
+[453] Purple Night: A very pretty flower.
+[454] Premium Purple Night: A very pretty flower.
+[455] Irogonomi: A very pretty flower.
+[456] Premium Irogonomi: A very pretty flower.
+[457] Glowing Flower: Lights up the inside of the mine.
+[458] Egg (S): Restores stamina when eaten. / Can also be shipped.
+[459] Egg (M): Restores stamina when eaten. / Can also be shipped.
+[460] Egg (L): Restores stamina when eaten. / Can also be shipped.
+[461] Golden Egg: Restores stamina when eaten. / Can also be shipped.
+[462] Milk (S): Restores stamina when eaten. / Can also be shipped.
+[463] Milk (M): Restores stamina when eaten. / Can also be shipped.
+[464] Milk (L): Restores stamina when eaten. / Can also be shipped.
+[465] Golden Milk: Restores stamina when eaten. / Can also be shipped.
+[466] Wool (S): Can be shipped.
+[467] Wool (M): Can be shipped.
+[468] Wool (L): Can be shipped.
+[469] Golden Wool: Can be shipped.
+[470] Strength Fruit: Raises Strength when eaten.
+[471] Speed Fruit: Raises Speed when eaten.
+[472] Stamina Fruit: Raises Stamina when eaten.
+[473] Kindness Fruit: Raises Kindness when eaten.
+[474] (Spare): (blank)
+[475] (Spare): (blank)
+[476] (Spare): (blank)
+[477] (Spare): (blank)
+[478] (Spare): (blank)
+[479] (Spare): (blank)
+[480] (Spare): (blank)
+[481] (Spare): (blank)
+[482] (Spare): (blank)
+[483] (Spare): (blank)
+[484] (Spare): (blank)
+[485] (Spare): (blank)
+[486] (Spare): (blank)
+[487] (Spare): (blank)
+[488] Chicken Feed: One day's worth of chicken feed.
+[489] Cow Feed: One day's worth of cow feed.
+[490] Sheep Feed: One day's worth of sheep feed.
+[491] Pig Feed: One day's worth of pig feed.
+[492] Herb: One day's worth of pig feed.
+[493] Acorn: One day's worth of pig feed.
+[494] Animal Medicine: Cures an animal's illness.
+[495] Chick: -
+[496] Calf: -
+[497] Lamb: -
+[498] Piglet: -
+[499] Chicken: -
+[500] Cow: -
+[501] Sheep: -
+[502] Pig: -
+[503] Black Grass: Grass found by digging in the mine. / Restores stamina when eaten.
+[504] White Grass: Grass found by digging in the mine. / Restores stamina when eaten.
+[505] Scrap Ore: Ore found by digging in the mine. / Almost worthless.
+[506] Iron: Ore found by digging in the mine. / Has no use, so it sells very cheap.
+[507] Copper: Ore found by digging in the mine. / Has no use, so it sells a little cheap.
+[508] Silver: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[509] Gold: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[510] Platinum: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[511] Mithril: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[512] Adamantite: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[513] Orichalcum: Ore found by digging in the mine. / Can be processed at the blacksmith.
+[514] Strong Metal: Ore found by digging in the mine. / Used at the blacksmith to upgrade tools.
+[515] Smooth Metal: Ore found by digging in the mine. / Used at the blacksmith to upgrade tools.
+[516] Amazing Metal: Ore found by digging in the mine. / Used at the blacksmith to upgrade tools.
+[517] Strength Stone: A power stone found by digging in the mine. / Grants a mysterious power.
+[518] Speed Stone: A power stone found by digging in the mine. / Grants a mysterious power.
+[519] Stamina Stone: A power stone found by digging in the mine. / Grants a mysterious power.
+[520] Kindness Stone: A power stone found by digging in the mine. / Grants a mysterious power.
+[521] Out-of-Place Artifact: A power stone found by digging in the mine. / Unlocks hidden potential.
+[522] Garnet: A gem found by digging in the mine. / Birthstone for January.
+[523] Amethyst: A gem found by digging in the mine. / Birthstone for February.
+[524] Aquamarine: A gem found by digging in the mine. / Birthstone for March.
+[525] Diamond: A gem found by digging in the mine. / Birthstone for April.
+[526] Emerald: A gem found by digging in the mine. / Birthstone for May.
+[527] Moonstone: A gem found by digging in the mine. / Birthstone for June.
+[528] Ruby: A gem found by digging in the mine. / Birthstone for July.
+[529] Sardonyx: A gem found by digging in the mine. / Birthstone for August.
+[530] Sapphire: A gem found by digging in the mine. / Birthstone for September.
+[531] Opal: A gem found by digging in the mine. / Birthstone for October.
+[532] Topaz: A gem found by digging in the mine. / Birthstone for November.
+[533] Lapis Lazuli: A gem found by digging in the mine. / Birthstone for December.
+[534] Pink Diamond: A gem found by digging in the mine. / A legendary gem, and very valuable.
+[548] Stylish Ring: Crafted from silver. / Perfect as a present.
+[549] Lovely Ring: Crafted from gold. / Perfect as a present.
+[550] Pretty Ring: Crafted from platinum. / Perfect as a present.
+[551] Bracelet: Crafted from mithril. / Perfect as a present.
+[552] Necklace: Crafted from mithril. / Perfect as a present.
+[553] Earrings: Crafted from mithril. / Perfect as a present.
+[554] Brooch: Crafted from mithril. / Perfect as a present.
+[555] Pendant: Crafted from mithril. / Perfect as a present.
+[556] Crown: Crafted from adamantite. / Works wonderfully as a present.
+[557] Tiara: Crafted from orichalcum. / Works wonderfully as a present.

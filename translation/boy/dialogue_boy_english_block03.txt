@@ -1,0 +1,82 @@
+=== BLOCK 03 (librarian, refined and polite girl named Sophia) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = her own name. Honorifics after the player name (san) are dropped.
+
+[01] Welcome to the library♪
+[02] Thank you very much!
+[03] Um, you don't have enough money...
+[04] If there's anything you'd like, just tell me!
+[05] We look forward to your next visit♪
+[06] I'm sorry, we're@out of stock right now.
+[07] (Spare) This is a placeholder message for@when this animal is bought.
+[08] (Spare) This is a placeholder message for@when this animal is sold.
+[09] (Spare) This is a placeholder message for@when selling this animal is canceled.
+[10] (Spare) This is a placeholder message for@when this barn is full.
+[11] (Spare) This is a placeholder message for@when selling this animal fails.
+[12] (Spare) This is a placeholder message for@when there is a duplicate-name animal error.
+[13] (Spare) This is a placeholder message for@when there is a no-name animal error.
+[14] Oh, that's right.@These are leftovers, but@would you like to take some?
+[15] [sentence ending: "...is what it is"]
+[16] [sentence ending: "...it is!"]
+[17] [sentence ending: "...I will!"]
+[18] [sentence ending: "...I will, you know"]
+[19] [sentence ending: "...shall I?"]
+[20] Pleased to meet you. I am@called $.  :At the library, by connecting to the web,@you can view explanations@of the game.
+[21] Thank you for your hard work.
+[22] %,@do you like books?@I love them♪
+[23] We have all sorts of materials here.@Please use them for reference.
+[24] If there's a book you're looking for,@please feel free to ask.
+[25] Hehehe... I'm@happy when I'm surrounded by books♪
+[26] Working outside every day,@you must get sunburned.
+[27] Lately I've been@reading books about ruins@and civilizations.
+[28] I think so, you know!@If it's a mine, we might be able to@dig up relics of an ancient civilization!
+[29] Spring is the season for picnics!@I'm looking forward to it♪
+[30] On a hot summer day, nothing beats@lazing in the library with@a book♪
+[31] %, did you know?  :Why, it's the reading season, autumn!!@All right! I'll read and read@and read!!
+[32] Ooh... it's cold...@On a cold day like this,@a leisurely read is just the thing♪
+[33] %,@thank you for your hard work♪@I'm cheering you on@from the shadows!
+[34] You may not think it to look at me, but@kimchi is a favorite of mine.@That spiciness is simply wonderful!
+[35] I shouldn't only read books.@Perhaps I should exercise...
+[36] %,@what do you think about reading@as a hobby?  :It's rather plain, isn't it...
+[37] Oink oink♪  Oink oink♪  :Ah, that was just now@an impression of a piggy.  :Oink oink♪
+[38] In spring, reading a book@while feeling the breeze@seems so pleasant.
+[39] Does everyone go to the sea@in summer...?@I can't swim, so@it's rather lonely for me.
+[40] Autumn is the season for reading!@%!@Let's read together!!
+[41] You have work in winter too, I see.@Please be careful not to catch a cold.
+[42] I was born in September.@My birthstone is sapphire♪
+[43] Books are the village's treasure.@Everyone takes good care of them.
+[44] Say, %.@What do you think of me?  :I respect you very much♪
+[45] If you have time,@please stop by the library again♪
+[46] It's cherry blossom season, isn't it.  :A date under the cherry trees@would be so lovely.
+[47] I'm not good with summer.@Perhaps the sunlight is too strong...
+[48] It has gotten quite cold, hasn't it...@Winter is drawing near...
+[49] It's chilly lately, so@please don't let your health slip.
+[50] If we could keep talking like this@forever, I'd be happy...♪
+[51] I was born in September.@My birthstone is sapphire♪
+[52] Thank you for always telling me@such fun stories♪@I always look forward to them♪
+[53] Actually, I'm@not good with animals, but@I wonder if I can get along with them...  :I should get used to them starting now...
+[54] Sometime, would you like to@try writing a novel together with me?@I think you have talent, %!
+[55] Destined people definitely exist!@And someday, for me too...!  :Maybe they're actually close by♪
+[56] Just by talking@with you, %,@I find myself thinking,@"I'll do my best tomorrow too!"
+[57] I was just thinking about you, %@and there you were@right in front of me!@What a surprise!  :Our hearts must have connected!!
+[58] Spring is the season of love...
+[59] I'm not good with summer, but@with you, %,@I'd like to play together!
+[60] Lately, as bridal training,@I've been learning to cook too♪@Please look forward to it♪  :Listen to me, getting ahead of myself...♪
+[61] Please don't overdo it.@Be careful not to catch a cold in winter.
+[62] (You gave Sophia a "Sapphire" and@proposed!)  :Yes!@Let's be together forever!  :%,@I'll love you forever and ever!  :Please make me happy!!
+[63] ...I'm sorry.@Let's stay friends a little longer...  :I still have work to do, so@I'll go back to the library.
+[64] Actually, I...@have a wedding I've always dreamed of.  :It's a village legend, but@at the wedding, if you offer@eight flowers and an eternally shining stone@at the church altar,@happiness will last forever, they say.  :Say, %,@would you make that come true for me?  :I should get back to work now.@%,@I love you♪
+[65] My dream is for the two of us to go@to the church and exchange rings.@Um... would you make it come true?  :I should get back to work now.@%,@I love you♪
+[66] I would be satisfied@just to report our marriage@to the village chief.  :If I'm with you, %,@I'd be happy with that...  :I should get back to work now.@%,@I love you♪
+[67] %,@if it's about marriage,@the pastor knows a great deal.  :The pastor is at the village chief's@house right now, you know.
+[68] %,@I've heard the news!@Congratulations on your marriage!
+[69] The wedding is finally here...@I'm so glad I met you,@%...  :Now, let us begin.
+[70] Thank you so much!@I'm very happy!
+[71] Thank you very much!@I'm so happy.
+[72] Thank you very much♪
+[73] Oh, thank you...
+[74] A date with me?@I'd be glad to accompany you♪
+[75] %,@today was fun♪@Well then, let's do our best tomorrow too♪
+[76] %,@today was fun♪@Let's go again.
+[77] Oh my, it's this late already...@Fun times pass@in an instant, don't they.  :Please invite me again♪
+[78] It's already time to part...@I wanted to date more...  :I'm very sad, but@I'll go home for today...
+[79] (end of block)

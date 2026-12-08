@@ -1,0 +1,55 @@
+=== BLOCK 12 (more chatter from the chief, Buzz, Kaya, Joy and the pastor, and their reactions to your marriage) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name. Honorifics are dropped. This block has no menu lines. Speakers are guessed from speech style, as in block 11.
+
+[01] Hey, haven't@the villagers@started to adore you?
+[02] Have you gotten close to everyone?@It's good to have lots of friends.
+[03] If you don't dote on the animals,@they get lonely...
+[04] Vinegared dishes are good for the body!@Thanks to them, I'm healthy!
+[05] You always work so hard.  :The ranch has really become second nature to you.
+[06] You have to look after your health!  :Work is important, but@your body is even more important!
+[07] Ah, to be young...!@The springtime of life!
+[08] You seem to be working hard lately.@Have you met someone who interests you?  :Ah, being young is wonderful.@It reminds me of my own youth.
+[09] Aren't you thinking about marriage?  :Surely there's someone who catches your eye?@It wouldn't hurt if I introduced you!@Ahahaha!
+[10] If there's someone you like,@you'd better get close to her soon,@or someone will snatch her away!
+[11] Take me to the ranch sometime!@I'm worried I'll get bitten, though...  :If one chomps me, I might cry.
+[12] Giving someone cooking is fine, but@if you hand them a dish they dislike,@it's a bit awkward, isn't it.  :I'm a good kid, so@I don't have any dislikes!!  :...Actually I do,@I was just putting on a brave face♪
+[13] Is taking care of animals hard?  :Animals are family too, so@raise them with care!  :Good things might come of it♪
+[14] Can I come visit your ranch sometime?  :I want it as a reference for my plant research!
+[15] Is there anyone you like?  :I'd like to try romance too!  :It's embarrassing, but...♪
+[16] Thanks for always telling fun stories!  :I'm having fun!
+[17] Using ingredients harvested on the farm,@I want to make all kinds of dishes!  :I think I'll research making@dishes nobody has seen before!  :When they're done, you'll be the one to eat them!
+[18] Let's go to the library together sometime!  :I have a book I recommend!@It's called "Mole's Youth Diary".  :Now you want to read it, don't you!?@Keep it a secret from Buzz!
+[19] My knowledge can't keep up with you anymore!@Now it's my turn to learn from you!
+[20] You handle any kind of work now!  :Having a young man like this in the village@is reassuring!
+[21] I have nothing left@to teach you.@How reliable you are!
+[22] If you combine various ingredients,@you can make wonderful dishes.
+[23] Have you grown all eight flowers?
+[24] Are you getting high-quality eggs and milk?  :Quality is what really matters!
+[25] When you're in trouble, I'll help with anything!@If there's anything I can do,@I'll cooperate, so leave it to me!
+[26] If you have time,@I'd love for you to come visit here every day.  :Chatting here@is my greatest joy!@Ho ho ho!
+[27] Running such a big ranch@all by yourself@is really something!  :I couldn't imitate that...
+[28] Are you growing flowers?@Those flowers@are hard to grow...
+[29] Is the reason I can't grow flowers@that I lack Kindness...?
+[30] You always work hard!@Working is a good thing!@I have to work hard too!
+[31] Where does that energy to work@come from!?  :You're the hardest worker in the village!@Ahaha!
+[32] Are you thinking about marriage down the road?  :...Of course not, right!@Ranch work keeps you so busy,@there's no time for romance!
+[33] I'm bad at@giving romance advice@about girls you like or are curious about...
+[34] Come any time you're tired.@After chatting with everyone,@your fatigue will fly away!
+[35] You've really become a fine person.@Would you like a marriage meeting with my grandchild?
+[36] You've really become a fine person.@I can't afford to lose to you!
+[37] Eat a lot,@work a lot.@When you're young you can do anything!
+[38] I'm always looking forward to@your delicious produce!@Freshly picked vegetables are the best!
+[39] The chief and Buzz.@And knowledgeable Joy.@They're all good people.  :Everyone in this village is like family!
+[40] Marriage is wonderful...@In my younger days I...  :...Oh! No, no...@Anyway, what matters is@to cherish your partner.
+[41] Do you remember@when we first met?  :You thought I was a cheeky kid, didn't you!?@I just wanted to@feel like a senior of the village.
+[42] You're the hardest worker in the village!@I can't lose either!@I have to work hard on my research!
+[43] It feels like you've been here forever!@I miss the days when you were new to the village!
+[44] Teach me how to grow flowers sometime!@I looked it up myself,@but I still don't get it...  :So teach me gently!
+[45] Hey hey!@Do peaches really float down rivers?  :You know more about plants than I do, right?
+[46] Let's talk more!@Don't go home yet!@I'd be lonely...
+[47] I'm researching romance between men and women.@I'm taking on the eternal theme!  :Oh! Oh God!
+[48] I've heard the rumors.@So it's finally@been decided you'll marry?  :With such happy news,@the village's yearly events will be suspended for a while!@You two must be busy with wedding preparations.@Ho ho ho!
+[49] Hey, %.@I hear the wedding is near at last!  :Still, I can't believe@you're getting married.@Well, let's keep working hard!
+[50] Hey! I hear you're getting married!?@The whole village is talking about it!  :You found your destined partner♪@Build a happy home together!
+[51] I hear you're marrying that person...  :It doesn't matter to me who you marry,@but...@It's good that you found someone.  :But... pay attention to me sometimes too.@I'd be lonely...
+[52] (end of block)

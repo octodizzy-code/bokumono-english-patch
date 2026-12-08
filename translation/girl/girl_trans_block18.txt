@@ -1,0 +1,18 @@
+[02] Tch... making a mistake@means I'm still green.
+[03] You don't have to do this,@it'll be fine.  :If we're this close together,@people will think we're on good terms.  :I'm not embarrassed or anything,@so don't get the wrong idea...
+[04] Hey hey!!@%!  :Joy came to my shop earlier@and asked me all kinds of questions@about romance!  :I wonder what Joy wants with me?
+[06] What!?@Me!?  :Oh...@it was for a girl in the village.@You surprised me!  :So he asked me@for reference, I guess...  :I don't even remember@what I answered...
+[07] Yeah!@If he asked me,@someone who knows a lot about romance,@that's quite likely!  :I'll ask him next time he comes by@what he's researching it for!
+[08] Oh, %!  :I changed to new curtains@to change the shop's atmosphere!@What do you think?
+[10] You think so too, %?  :I really like this pattern too♪  :I'm glad@I got to hear your opinion, %!
+[11] I really like this design,@so I swapped them in!  :I'm glad@you didn't call it a weird color, %!@Ahaha!
+[12] Hello,@%!  :Buzz bought a pig@a little while ago.@He says he'll raise it in front of his house.
+[14] That's right!!@Pigs are cute!  :But I like@all animals!
+[15] That's right!!@Cows are cute!  :But I like@all animals!
+[16] Hello,@%!  :Out of the blue, but here's a quiz!@How many books@does this library have in total♪
+[17] ^500 books&1200 books
+[18] Aww, too bad!  :The correct answer is 1,200 books.@But there's no way you could know.@Sorry for the mean question♪
+[19] W-wow... that's exactly right!@How did you know!?@As expected of you♪
+[20] Welcome.@Have you been going to the mine lately?
+[22] It's dangerous deep in the mine,@so be careful.  :It'd be a problem@if something happened...
+[23] That's fine, then.@I was a little worried...

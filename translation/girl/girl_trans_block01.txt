@@ -1,0 +1,68 @@
+[01] Welcome!
+[02] Thank you very much!!
+[03] Oh? You don't have enough money...
+[04] Is there anything else you'd like?
+[05] Thank you!@Please come again!
+[14] Oh, that's right.@These are leftovers, but@would you like to take some?
+[16] [sentence ending: "...it is!"]
+[17] [sentence ending: "...I will!"]
+[19] [sentence ending: "...shall I?"]
+[20] Oh!@You're a first-time customer, right!?  :I'm $!@I hope we can become friends!
+[21] Your smile is always so cute!@Good luck at work!!
+[22] A pickaxe is a tool@for digging up ore♪
+[23] Have you bought the large rucksack yet?  :It holds lots of tools,@so it's really handy!!
+[24] Thank you for always@coming to shop here♪
+[25] %,@you're always so energetic!  :I'm envious!
+[26] Work hard and fill@your farm with crops.
+[27] Please do your best running the ranch!
+[28] Thanks for always@coming to shop here♪
+[29] The spring breeze is@so refreshing♪  :I'd like to go for a walk with a cute girl♪
+[30] Ugh, it's hot...@I'm not good with summer.  :Let's just quit work@and go play somewhere...
+[31] It's gotten chilly lately...  :I don't like that winter's coming soon...
+[32] Farm work in winter must be hard!@Don't catch a cold in the cold!!
+[33] %,@you work hard every day!  :Maybe I should@follow your example...
+[34] I may not look it, but@I take care of my health!  :You too, %,@don't let your health slip!!
+[35] If you're ever in trouble,@I'll listen to you♪
+[36] Let's all do our best@together as villagers!
+[37] Once in a while, why not finish work early@and go out with me♪
+[38] Spring makes you want to go out, doesn't it!@Invite me sometime!!
+[39] Plowing a field@takes a lot of stamina!@I'm not good at farm work...
+[40] Speaking of autumn appetites,@you want delicious food, right!@Shall we eat together?
+[41] In winter the snow sparkles@and it's so beautiful!
+[42] A brush can be upgraded@with smooth metal!
+[43] I was born in November♪@My birthstone is topaz.@It suits me, right!
+[44] If you go to the mine without a torch,@it's dark and really dangerous!
+[45] If you upgrade the tools sold here,@they get a lot handier!
+[46] It's gradually getting warmer outside!@I feel like going for a walk!
+[47] Have you checked@the summer events yet?
+[48] Dishes made with autumn ingredients@are so delicious, aren't they!
+[49] %,@let's build a snowman outside@next time♪  :A cute snowman would be nice!!
+[50] Your mother, %,@seems so kind!@I'm envious...
+[51] I'd like to see your@flower garden sometime!  :I've been wondering@whether to grow flowers too...
+[52] I'd like you to come@talk with me more♪  :Then I could work harder too!!
+[53] You know a lot about@all sorts of things, %...@I bet you work harder than anyone!
+[54] %,@thanks for your hard work today too!  :I was waiting@for you to come shopping!
+[55] Your stories, %,@always make me laugh!!
+[56] When you come shopping, %,@we can't stop talking♪
+[57] I was born in November♪@My birthstone is topaz.@It suits me, right!
+[58] It's getting warm outside!@Don't you feel like going out?
+[59] Eating outside on a sunny day@sounds like fun!  :But I don't have anyone@to eat with...
+[60] It's autumn already...@Don't you get@lonely without a sweetheart, %?  :I get lonely@being by myself...
+[61] In cold winter, I want to eat warm food@and relax at home!
+[62] (You gave Viola a "Topaz" and@proposed!)  :Yes!@I'll be in your care from now on.  :I'm so moved!  :%,@I love you!@I'll make you happy for sure!
+[63] Oh! Um...@Let's stay friends.@I'm sorry.  :I'm busy with work,@so I should get back to the shop...
+[64] I'd like the wedding@you've always dreamed of, %!  :At the wedding, if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :I hope our dream comes true...  :Oh, I should get back@to work now.  :%,@I love you♪
+[65] I'd be satisfied just going to the church,@the two of us, and exchanging rings!  :If I'm with you, %,@that's enough to make me happy!  :Well then,@I should get back to work now.  :%,@I love you♪
+[66] I'd be satisfied if I could just@report our marriage to the village chief!  :If I'm with you, %,@that makes me happy.  :Well then,@I have to get back to work.  :%,@I love you♪
+[67] %,@I think the pastor knows@a lot about weddings!  :I'm looking forward to our wedding♪
+[68] %,@I hear you're getting married!@You'd better be happy♪
+[69] The wedding is finally here!  :I'm so glad@I met you, %!  :Now, let's begin@our wedding!
+[70] Huh!?@Is it really okay to take it?@I'm so happy!@Thank you!
+[71] I'm so happy!@Thank you!
+[72] Thank you!@I'll take it, then.
+[73] This is for me!?@Hmm, what do I do...
+[74] Right!!@Let's go right now♪
+[75] Thanks for today!@It was fun♪
+[76] Thanks for today!@It was fun♪
+[77] Thank you for inviting me today.@I wanted to be with you longer...  :I'm going home today, see you♪
+[78] Today was fun...@I wish we could be together forever...  :I'm going home today, see you♪

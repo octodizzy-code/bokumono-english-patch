@@ -1,0 +1,42 @@
+=== BLOCK 14 (end of year events, Winter Thanksgiving chocolate scene, snow day, menu labels, attack notices) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name. Honorifics are dropped. Speakers guessed from style. Lines 24 to 32 are menu labels that repeat the ones in block 13, so keep them identical to that block's wording. Lines 33 and 34 are fragments that follow an animal's name, in the same way as the fragments in block 8.
+
+[01] Hey, %.@If you prayed for a good harvest this year,@there's nothing to worry about next year♪
+[02] Good morning,@%! Today is the Winter Thanksgiving Festival.  :You might get chocolate@from a girl you're close to.  :(Ding-dong)  :Oh, is that a visitor...?
+[03] Good morning, %!  :I made chocolate!@I'm not confident about the taste, but will you eat it?
+[04] Um... good morning!  :Actually... I...@made chocolate.  :Um... if... it's not a bother...  :%,@would you like some...?
+[05] Oh, there you are.@Sorry to come so early, were you up?  :Hey, I made chocolate.@Since I'm the one who made it,@of course you'll eat it, right?
+[06] Good morning.@I'm sorry to come so early.  :Actually, I@made handmade chocolate.@Would you be willing@to eat it?
+[07] ...Morning.@Sorry for coming so early.  :I made chocolate yesterday@and had some left over.@It would be a waste to throw it out,@so I brought it to you.  :Ah, don't get the wrong idea.@It was really just leftovers.@...So, are you going to eat it?
+[08] Here you go♪@If it doesn't taste good,@you don't have to force yourself to eat it!  :Well then,@have a good day at work today too!
+[09] Th-thank you...!@Um... next time we meet...@please tell me what you thought...  :W-well then,@please do your best at work today too...!
+[10] Great!@I made lots,@so eat plenty!  :Well, I'll head home now.@Do your best at work today too!
+[11] I'm so happy!  :...Oh, I forgot to mention one thing.@I was in a hurry and didn't taste it,@so please be careful♪  :Well then, excuse me♪
+[12] ...I see.@Well, here.  :Ah, really,@don't get the wrong idea.@The wrapping and ribbon are sloppy too.  :Well, I'd better get back.@I have work to do.
+[13] O-oh...@...Too bad! It can't be helped!@Sorry for coming so early!  :Do your best at work today too.
+[14] I-I'm sorry...!@It's a bother, isn't it...  :Excuse me...
+[15] Eeh!?@You'll never, ever get@my handmade chocolate again, you know!?  :I see... that's kind of sad...@I'll go home now.
+[16] I-I see...@It can't be helped...  :Then, excuse me...
+[17] ...Fine, I don't care.@I was going to throw it out anyway.  :Sorry for coming so early.
+[18] %,@welcome to the year-end gathering!@The year is almost over.
+[19] This year is ending, isn't it.@I'm looking forward to the new year.
+[20] The year ends today.@I want summer to come again soon!
+[21] Thank you for your hard work this year.@Do your best next year too.
+[22] This year was fun.@Let's talk about all kinds of things next year too!
+[23] It's snowing heavily today, so you can't go outside.  :I'm worried about how things look out there...
+[24] Join now
+[25] Don't join now
+[26] Chief
+[27] Buzz
+[28] Kaya
+[29] Joy
+[30] Quit
+[31] Accept
+[32] Decline
+[33]  was@attacked by a bear!   // FRAGMENT: follows an animal's name
+[34]  was@attacked by stray dogs!   // FRAGMENT: follows an animal's name
+[35] (end of block)
+
+NOTES
+- Lines 03 to 07 are the five girls offering you chocolate: Monica, Prim, Partie, Sophia and Myura, in that order. Lines 08 to 12 are their replies if you accept, and 13 to 17 if you decline.
+- Myura's line 07 and 12 are the classic "don't get the wrong idea" tsundere lines. I kept that tone.

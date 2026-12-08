@@ -1,0 +1,31 @@
+=== BLOCK 18 (more small events with choice menus; follows on from block 17) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers. Honorifics are dropped. Speakers are guessed: 01 to 03 Myura (the burned hand scene continues from the last line of block 17), 04 to 07 Monica or Partie, 08 to 11 Prim, 12 to 15 Partie, 16 to 19 Sophia, 20 to 23 Myura.
+
+[01] ^Wait a little&Cool it down for her
+[02] ...Thanks for waiting.@So... what brings you today?
+[03] ...Ah! Hey!  :...Thanks.
+[04] Hello, %!  :A while ago, Joy came by and@asked me about romance.@Is Joy in love too!?
+[05] ^Maybe he fell in love&Romance research
+[06] I knew it! He's totally in love!  :I'll interrogate him next time...@Heheh...
+[07] That's it! Romance research!@Yes, that's quite likely!@That research maniac...
+[08] Oh... %.  :Um... I changed the curtains@to change the shop's atmosphere.@...What do you think?
+[09] ^Lovely design!&Such a pretty color!
+[10] You think so...!  :I thought this design@looked really lovely too...@I'm glad I could hear@your thoughts, %...!
+[11] That's right...!  :I like this color too,@so I swapped them...!  :I'm glad I could hear@your thoughts, %...!
+[12] Hello, %!  :A while ago,@Buzz bought a pig.@He says he's going to raise it in front of his house.
+[13] ^A pig is good&A cow would have been better
+[14] That's right! Pigs are cute!  :But I like@all animals!
+[15] That's right! Cows are cute!  :But I like@all animals!
+[16] Hello,@%.  :Out of the blue, but here's a quiz!@How many books@does this library have in total♪
+[17] ^500 books&1,200 books
+[18] Ah, too bad.  :The correct answer is 1,200 books.@But there's no way you could know.@I'm sorry for the mean question♪
+[19] W-wow... that's exactly right!@How did you know!?@As expected of you♪
+[20] Welcome.@You, have you been going to the mine lately?
+[21] ^Yes!&No, not really
+[22] Hmm...@It's dangerous deep in the mine,@so be careful.
+[23] I see.@Well, never mind.
+[24] (end of block)
+
+NOTES
+- Line 01 continues the scene from the end of block 17 (line 80, where Myura burns her hand). "Cool it down for her" is my rendering of 冷やしてあげる, meaning you help cool the burn.
+- Line 17 is a quiz where the second answer (1,200 books) is correct, so I kept the numbers exactly as they are.

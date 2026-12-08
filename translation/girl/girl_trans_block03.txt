@@ -1,0 +1,62 @@
+[01] Welcome to the library!
+[05] Please come again♪
+[14] Oh, that's right.@Please take this, if you like...
+[20] N-nice to meet you...  :I'm $.@Pleased to meet you.
+[21] Working every day must be hard.
+[22] Please come to the library again♪
+[23] We have all sorts of materials@in the library,@so please use them for reference!
+[24] If there's a book you're looking for,@I'll find it for you!@Please feel free to ask♪
+[25] %,@please read lots of books!  :We have so many@recommended books♪
+[26] Your work, %, must be hard...  :Being outside every day,@you must get sunburned.
+[27] %, do you like books?  :Books about ruins and civilizations@are fun♪
+[28] Maybe I'll read a book on raising animals@and study up too!  :You know so much about it, %!
+[29] Now that it's spring,@a picnic is a must, right!  :Maybe I'll go on my own♪
+[30] On a hot summer day,@the best thing is to stay out of the sun@and relax in the library with a book.
+[31] You came to the library@because it's the reading season, right?  :Please read lots of books@while you're here!
+[32] On a cold day like this,@I don't want to go outside at all.  :My body would freeze!
+[33] %,@if there's anything I can help with,@please tell me!  :Let's do our best by helping each other.
+[34] I like really@spicy kimchi...
+[35] I should stop just reading books@and get some exercise too...
+[36] What do you think of@reading as a hobby, %?  :It's rather plain, isn't it...
+[37] I like romance novels.@I wish I could have a love like that someday...
+[38] Reading a book@while feeling the spring breeze@feels nice too.
+[39] Today I'm thinking of@tidying up the library's books!  :Books need to be dried in the shade too,@or they'd be pitiful.
+[40] Let's read books together sometime!
+[41] Ranch work in winter is hard...  :It's cold outside,@so please be careful@not to catch a cold...
+[42] If you get tired,@please be sure to rest.
+[43] I was born in October.@By the way, my birthstone is opal...!
+[44] I'm cheering you on,@%,@so please do your best at work!
+[45] If you have time,@please stop by@the library any time!
+[46] It's cherry blossom season.  :A date under the cherry trees...@that would be like a scene from a novel!
+[47] My least favorite season,@summer, has come again this year...  :I'm the only one who dislikes it,@and for you, %,@it's a busy time!  :Maybe I should go out@and enjoy summer a little too?
+[48] It's reading season!@How about reading in the library?
+[49] Even in winter you, %,@look busy.  :Please don't let your health slip@and do your best...
+[50] I'd like to keep talking like this@forever...
+[51] You, %,@working at the ranch@are so wonderful...  :Somehow...@I feel like I might fall for you...
+[52] Whenever you come to the library, %,@you always tell me funny stories,  :so next time,@I'll tell you@a moving story!
+[53] I was born in October.@By the way, my birthstone is opal...!
+[54] I'd like you to think up@a novel with me sometime.  :I bet you,@%,@would come up with good ideas...
+[55] Destined people definitely exist, right?  :Someday a destined person@might appear for me too...  :Maybe they're actually nearby...
+[56] Just talking with you, %,@gives me energy!  :It makes me think@I can do my best tomorrow too.
+[57] When I was thinking@"I wonder if you'll come, %..."@you actually came, so I was surprised!  :Maybe our hearts are connected...
+[58] When you have someone you like,@you can get through even@hard times, it's strange, isn't it.
+[59] It's fully summer now!  :If it's with you, %,@I'd like to be outside together@even in the heat♪
+[60] I'd like to cook with autumn ingredients@and eat together@with you, %♪
+[61] Even on a cold day like this,@you, %,@are working so hard!  :If you push yourself too hard,@you'll collapse...
+[62] (You gave Cocotte an "Opal" and@proposed!)  :Really!?@I'm so happy!@I love you,@%!  :I'll definitely make you happy!!
+[63] S-sorry...@I'd like to stay friends@with you, %...  :I'll get back to work...
+[64] I'd like the wedding@you've always dreamed of, %!  :At the wedding, if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :I hope our dream comes true...  :Well then,@I should get back to work!  :%,@I love you♪
+[65] I'd be satisfied just going to the church,@the two of us, and exchanging rings!  :If I'm with you, %,@that's enough to make me happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[66] I'd be satisfied if I could just@report our marriage@to the village chief!  :If I'm with you, %,@that's enough to make me happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[67] %,@I think the pastor knows@a lot about weddings!  :I'm looking forward to our wedding♪
+[68] %,@I heard a rumor@that you got married.  :Congratulations!
+[69] The wedding is finally here!  :I'm so glad@I met you, %!  :Now, let's begin our wedding!
+[70] Wow!@Thank you!  :I'm so happy!!
+[71] Thank you very much!@I'm so happy!
+[72] Thank you very much!!
+[73] O-oh, thank you very much...
+[74] A-a date...?@I'll go!
+[75] Today was fun...@Please... invite me again!
+[76] Today was fun...@Please... invite me again!
+[77] It's already this late.@I'm very sorry to say goodbye,@but I'll go home for today.
+[78] It's time to part.@I wish we could be together forever...  :I don't want to go home, but@I'll bear it and go.

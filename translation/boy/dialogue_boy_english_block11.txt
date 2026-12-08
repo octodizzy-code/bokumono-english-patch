@@ -1,0 +1,84 @@
+=== BLOCK 11 (menus, then advice from the village chief, Buzz, Kaya and Joy) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers (^ starts a menu, & separates its options). Honorifics are dropped. Speakers are guessed from speech style: the chief is an old man ("I'll tell you, you see"), Buzz is gruff, Kaya is a woman, Joy is a boy who calls himself "boku". In blocks 11 to 13 the options in the first menu lines are the villagers you can talk to, so keep the order of names the same.
+
+[01] ^Talk&Bulletin Board
+[02] ^Chief&Buzz&Kaya&Joy
+[03] ^Chief&Buzz&Kaya&Joy&Pastor
+[04] I'm the chief of this village!  :From now on,@we'll be spending a lot of time together.@Pleased to meet you!
+[05] Hey, I'm Buzz!  :I hear you run a ranch?@Let's both do our best!
+[06] Hello, my name is Kaya.  :The chief and I have known each other since we were kids.@Make lots of good friends, okay!
+[07] Hi, my name is Joy.  :Hmm, it seems you're@new to the village.  :I'll teach you@all kinds of things.
+[08] If you upgrade your tools,@the stamina they use up@in daily work is reduced.
+[09] When you're in trouble,@listen carefully to what people say.
+[10] To use upgraded tools,@you need 30 Strength.@It makes your work far more efficient.
+[11] When your Speed goes up,@you work faster.@Your first goal is 30 Speed.
+[12] If you work until your stamina runs out,@your Stamina stat@goes up more easily.
+[13] Build a fine ranch, you hear.@I'm looking forward to seeing what kind of ranch it becomes.
+[14] When your stamina runs low,@eat what you've harvested.@It restores stamina.  :Rather than eating it as is,@having it cooked@might work better.
+[15] Hey! Gotten used to running a ranch?@Hurry up and become like me!!@I'm counting on you!!
+[16] Have you been to the mine and such?@The ore you get there@is best processed at the blacksmith.  :It makes a good gift,@and it fetches a higher shipping price.
+[17] In the mine, the deeper you go,@the more valuable the items@you can dig up.
+[18] When you're tired, don't push yourself, take a nap!
+[19] In the mine, you can dig up@metals that upgrade your tools.  :Did you know?
+[20] If you take care of animals,@your Kindness stat@goes up.
+[21] If you come to the chief's house,@you can meet everyone any time!
+[22] Shall I tell you something useful,@beginner?  :Rather than shipping produce as it is,@putting in a little effort to cook it@lets you ship it for more.
+[23] Are you cooking?@Cooking your produce@increases how much it restores.
+[24] Plants have@what we call a season.  :In season,@they grow really, really well.
+[25] Have you been checking the village bulletin board?@Checking it often is important.
+[26] This village has many fun events.@Please take part actively!
+[27] When you're tired, sleep properly,@or your body won't hold up@if you don't recover from the fatigue.
+[28] Shall I tell you something good.  :Flower seeds@only grow in the flower garden.
+[29] Let me tell you something good,@beginner.  :Ore dug up in the mine@sells for a lot more if the blacksmith@processes it.
+[30] Tools get better@when upgraded at the blacksmith.  :In particular, if you max out the watering can,@it waters a 3 by 3 area at once.@Amazing, right?
+[31] The Kindness stat goes up@when you pet animals@or brush them.  :If your Kindness isn't high,@you can't grow flowers,@so be careful.
+[32] If there's something you don't understand,@ask me!  :As you can see, I know a lot!@Ahaha!
+[33] The Strength stat@goes up the more you use tools.  :You need a certain amount of strength to use@upgraded tools,@so it's really important.
+[34] The Speed stat@goes up the more you use tools.  :As your Speed rises, your work speed@keeps getting faster.
+[35] The Stamina stat@goes up when you work@to your stamina limit.  :As your Stamina rises,@your energy lasts longer.
+[36] As expected, the basics are to grow@things in season for the time of year!
+[37] To make money fast,@going to the mine might be quickest.
+[38] The mine at the edge of the village@is said to have very rare stones.  :They seem to be called power stones...@Rumor has it, just owning one@gives you a mysterious power...
+[39] Everyone in this village@gets along well!  :Talking to people often@is a shortcut to making friends.@Ho ho ho!
+[40] Do you know?@There are twelve kinds of gems in all.  :Among the villagers,@they're also called birthstones.  :If you ask the girl you like for her birthday@and give her her birthstone as a present,@wouldn't your proposal be a great success?
+[41] So,@are you checking the village bulletin board properly?
+[42] When going to the mine,@the trick is to bring@stamina recovery items.  :Be careful not to@collapse from exhaustion.
+[43] Without a milker,@you can't get milk from cows.@Did you know?
+[44] I go to the mine a lot too!@After all, if you go deep,@you find lots of ore@that turns into money!
+[45] If you give someone their favorite food as a gift,@you'll get even closer than you are now!
+[46] This is top secret, but@I'll tell you as a special favor.  :In the mine,@gems sometimes turn up from around@below floor 50.
+[47] If you're aiming to fully conquer the mine,@upgrading your pickaxe is a must.
+[48] Animals@get happy when you brush them.
+[49] Depending on the ingredients,@you can make rare dishes!
+[50] Do you have animal medicine?  :Animals get sick easily.@So you're ready whenever they do,@keep animal medicine on hand.
+[51] If you get your watering can upgraded,@farm work gets much easier.@I recommend it!
+[52] When you sow seeds on the farm,@if you don't plan it out,@harvesting and work become inefficient@and it's a hassle.
+[53] When growing plants,@do you give them fertilizer?  :Give it to them and they grow well!
+[54] Take ore like silver, gold and platinum@to the blacksmith@and they'll make accessories for you.  :Perfect for presents, wouldn't you say?
+[55] Do you have sheep shears?  :You absolutely need them@if you keep sheep.
+[56] Do you have room in your rucksack?  :The bigger the rucksack, the handier it is.
+[57] You always work so hard!@I'm impressed!@You're so cool♪
+[58] I hear that deep in the mine,@the color of the rocks changes...  :I can't go,@because I'm scared of the dark.@If a ghost showed up, I'd cry.
+[59] Dishes made with lots of ingredients@sell for more@when you ship them!
+[60] Ranch work@sounds really hard!  :I thought I knew a lot,@but experience beats knowledge after all!
+[61] I'll tell you something good.@I hear there are stones in the mine@that raise Strength and Speed.  :I know a lot, don't I♪
+[62] I admire running a ranch!  :Saying something like this@is kind of embarrassing...
+[63] Do you use fertilizer on your farm?  :Experts do use it, of course!
+[64] You've really gotten used@to ranch work!
+[65] How is the ranch work?@Don't let your guard down@just because you've gotten used to it!
+[66] You already seem@like a member of the village!
+[67] My health secret@is drinking herbal medicine tea!@Ho ho ho!
+[68] Have you gotten close to the animals?@They're like family too!  :Raise them with love!
+[69] I suppose you're richer@than I am by now?  :A ranch owner really is different!@Ho ho ho!
+[70] It would be amazing if you grew every seed.  :...Hm!?@Could it be you mean to try!?
+[71] Are you upgrading your tools?@Well, a question like that@is unnecessary for you!
+[72] You always tell me interesting stories.@Ho ho ho!
+[73] Are you saving money?@Don't waste it, okay?  :Though I@waste it myself.
+[74] Found anyone who catches your eye?@Me too,@I'm starting to want a wife!
+[75] Working hard is fine, but@don't overdo it!  :You have to take care of your body!
+[76] A ranch owner's body is his capital!  :Train your body properly!
+[77] Mountains are a man's romance!@Are you going to the mine properly?
+[78] Are you honing your abilities?  :Hard workers are popular.@I'm working hard too, but...
+[79] Enjoy your youth while you're young!@You'll regret it when you're old!
+[80] Hey, is winter okay for you?@I wear this same outfit all year round!@It's really cold.
+[81] (end of block)

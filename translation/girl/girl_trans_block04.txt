@@ -1,0 +1,69 @@
+[01] Welcome.
+[02] Anything else?
+[03] You don't have enough money.
+[04] You don't need anything?
+[05] See you.
+[06]  ore isn't enough.
+[07] Sorry.@We're out of stock.
+[15] Take it if you want.
+[17] [sentence ending: "...I will!"]
+[18] [sentence ending: "...I will, you know"]
+[20] Me?  :I'm $.
+[21] Need something?
+[22] Want something upgraded?
+[23] I'm working.
+[24] I'm busy.@Come back later.
+[25] Do you need something from me?@If you do, I'll hear you out.
+[26] Is running a ranch hard?
+[27] I'm not good at talking to people.@Could you leave me alone?
+[28] Blacksmith training is harsh.
+[29] Don't get carried away@just because it's spring.
+[30] It's hot.
+[31] I'm only interested in blacksmithing.
+[32] It's a bit cold.
+[33] You're interested in me?  :I'll keep you company when I'm free.
+[34] Even if I drink a Vigor Drink,@I don't feel any vigor...
+[35] That piques my interest.
+[36] Sorry for being unfriendly.@I was born this way.@I'm not in a bad mood.
+[37] Interesting.  :I rarely laugh like this.
+[38] I'm bored, so@I can talk for a bit.
+[39] Summer?  :It has nothing to do with me.
+[40] It's gotten to a comfortable temperature.
+[41] It's hot inside a forge all year round,@so winter makes no difference to me.
+[42] Don't overdo it.@Take care of your body a little.
+[43] Take good care of the tools I forged.
+[44] If I'm free, I don't mind keeping you company.
+[45] Do you know sardonyx?@That's my birthstone.
+[46] Spring...  :It's a good season.
+[47] Do your best at work.@I'll do mine too.
+[48] Huh? I talk more than before...?@Maybe so.  :I wonder why...
+[49] Winter is hard@for a ranch...@Don't give up.
+[50] I'm going to master blacksmithing.  :If you're going to do something,@%,@don't do it halfway. I'm  :rooting for you.
+[51] A girl working hard@is beautiful to see.
+[52] Do you know sardonyx?@That's my birthstone.
+[53] I laugh a lot lately, you say?@Y-you're imagining it!
+[54] I find myself smiling before I know it.  :Well, fine.
+[55] If you're in trouble, talk to me.@I'll help you.
+[56] I'd like to meet@your mother, %.  :She seems kind.
+[57] How about becoming a blacksmith@too, %?  :If you're up for it, I'll teach you.
+[58] Spring feels good.@I've never felt like this before...
+[59] I want to leave the forge@and take a walk.
+[60] What is this?@This lonely feeling...
+[61] It's cold outside, but lately@my heart is warm...@Strange, isn't it...
+[62] (You gave Chrome a "Sardonyx" and@proposed!)  :If it's you, %,@being together might be okay.  :Because I really like you.
+[63] Sorry.@It's not about liking or disliking.  :It's just...@I can't think of it that way.@Back to work.
+[64] I'd like the wedding@you've always dreamed of, %!  :At the wedding, if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :I hope our dream comes true...  :Well then,@I should get back to work!  :%,@I love you.
+[65] I'd be satisfied just going to the church,@the two of us, and exchanging rings!  :If I'm with you, %,@that's enough to be happy!  :Well then,@I should get back to work!  :%,@I love you.
+[66] I'd be satisfied if I could just@report our marriage@to the village chief!  :If I'm with you, %,@that's enough to be happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[67] %,@I think the pastor knows@a lot about weddings.  :I'm looking forward to our wedding.
+[68] %,@it seems your marriage has been decided.@I heard the rumor.  :Be happy.
+[69] The wedding is finally here.  :I'm really glad@I met you, %.  :Now, let's begin our wedding!
+[70] Thanks.@I might be a little happy.
+[71] I'll accept it.
+[72] Thanks.@Leave it over there.
+[73] Ugh......
+[74] Yeah, sure.
+[75] Well, this is about right.
+[76] It's already this late.@I'm going back to work.
+[77] It's this late already.@It killed some time.  :See you.
+[78] Time really goes fast.  :I've come to want@to be with you longer.  :I don't want to go,@but I'll head home today.

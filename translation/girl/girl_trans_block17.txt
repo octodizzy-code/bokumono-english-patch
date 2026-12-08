@@ -1,0 +1,65 @@
+[01] Oh, %!  :I had a package here a moment ago,@have you seen it?  :It's an important package of mine,@and if I lose it,@I'm in big trouble...  :Man, this is bad...
+[02] ^It's right here!&A package? I haven't seen one...
+[03] Oh, that's it!!@That's my package for sure!@I thought I'd lost it!  :Phew...@You really saved me!@Thanks,@%!
+[04] Whoa!@The package behind you, %,@is mine!  :Huh?... Wait a minute?@I put it over there earlier@because it was in the way of my work!  :Man, I'm such a dope!@Sorry, sorry!
+[05] Hey, %!@You look busy with work lately,@is the ranch going well?@If you need it, I'll help any time!
+[07] As expected of you, %!@You do well@at everything!
+[08] Of course!@I'll cheer for a cute girl like you!!  :Oh, by the way,@I made an omelet,@so eat it and do your best!
+[09] (You received an Omelet)
+[10] Hey hey!!@%,@do you like animals?  :I love animals!@That's why work is super fun!  :Give the animals@lots of love, okay!
+[11] Um...@%,@what kind of books do you like?  :Oh, I asked...@my heart is pounding...
+[13] %,@you really love animals, don't you!  :Cherishing animals@is a good thing, isn't it♪
+[14] %,@you like sweets, don't you!  :Oh! That's right!@If you like,@please take some cheesecake♪
+[15] (You received Cheesecake)
+[16] Hey, please take good care@of the tools I worked hard to forge.  :If you, %,@use them,@I'd be happy too...
+[17] Hey!!@%,@what kind of food do you like?  :I want to improve@my cooking,@so I'd like to hear for reference!
+[19] I see!!@Next time I can make it,@taste-test it for me!  :I'll make really delicious food♪@Leave it to me!
+[20] Oh! Gratin is delicious!@Well, I eat@pretty much anything...  :All right!@I'll do my best@and try making it!  :If it turns out well,@taste it for me!@I'll make really delicious food♪
+[21] You always look like work is hard, %!  :I like working,@so seeing you, %,@I respect you!  :You're cute and good at work,@there's nothing to complain about!
+[23] The way you work hard every day@is cool!  :If you have any trouble,@feel free to rely on me♪
+[24] That's not true!@Working outside on rainy days too@must be hard!  :I'll keep cheering for you,@so do your best!
+[25] Hello,@%!  :By the way, Kaya said@you, %,@are funny and a really good kid!  :You're the village's favorite, %!!
+[27] Kaya is funny, isn't she!@She came to the shop the other day@and was so funny I laughed!!  :I wonder if Kaya@will come shopping again.
+[28] %,@you tell funny stories well!  :Next time, I'd like to talk@with Kaya and you, %,@the three of us!  :I wonder if Kaya@will come shopping again.
+[29] Hello...@%.  :I'm thinking of writing@a book myself,@but I can't come up with@a good theme...  :Do you have any really interesting themes?
+[31] That sounds interesting!@The stars in the night sky are beautiful!  :Thank you for the good theme!
+[32] That's quite a familiar theme!@Your stories, %,@would be a good reference too!@Will you help me then?  :Thank you for advising me today♪
+[33] Lately you've been@talking to me.@Is it fun talking with me...?
+[35] I see.@Not that it matters to me.
+[36] You're a strange one...@I doubt it's any fun.
+[37] Oh, %!  :I was just@having a drawing contest with Joy!
+[38] %,@whose drawing do you@think is better,@mine or Randy's?
+[39] ^Randy!&Both are good!
+[40] Seriously!?@I'm so happy!  :I thought@I had a talent for drawing!  :Well then,@I'd better get back to work!
+[41] I knew it, you think so too!@We're both good at drawing!@Well then,@I'd better get back to work!
+[43] So I was worrying about@which color of flowers to give.  :I think yellow flowers are good,@but Buzz seems to prefer red.  :After all,@let's decide by your@good taste, %!
+[45] Then it's decided,@yellow flowers!@If you chose it, %, it can't be wrong♪  :I'll get back to work now!
+[47] Hey, look look!!@%!  :I bought new shoes yesterday,@what do you think?
+[48] ^They look great on you!&Those are really cool shoes!
+[49] Really!?@I'm so happy♪@Hearing it from you, %,@makes me shy!  :Well then,@I'd better get back to work!
+[50] You think so too, %!?@These are really cool!  :Well then,@I'd better get back to work!
+[52] Huh?@Where did I put that book?@I forgot...
+[53] ^I'll look for it!&Let's all look for it!
+[54] Oh, here it is!@I'm so glad it was found!  :%,@thank you for@helping me look!
+[55] Huh?@That's the book I was looking for over there!@I'm so glad it was found!  :%,@thank you for@helping me look!
+[56] You always look busy at work.@If you're in trouble, tell me.
+[57] ^Thank you&I'll listen to your worries too!
+[58] We're fellow villagers.@Of course.
+[59] I'm fine...@I'll solve it myself when it comes up.
+[60] Yo!!@%!  :The other day I was so hungry@I walked around the forest@looking for something tasty lying around.  :Then I found this,@is it some kind of map?
+[62] A prank!?@No way, that can't be!  :Joy was grinning and said@"That map is real,"@didn't he?  :I bet he's after this map...
+[63] I see! That makes sense!  :So if I dig at the marked spot on this map,@tons of tasty food will come out!  :All right!@As soon as work is done today,@I'll go eat!  :I bet it's all-you-can-eat!@I'm so excited!!
+[64] Hello, %!  :I'm thinking of giving the shop@a big cleaning now!  :Do you like cleaning, %?
+[66] I knew it, it's a hassle!  :Honestly,@I feel like going out to play@somewhere with you, %!
+[67] Cleaning feels good!  :Oh!@Please decorate your house@with this ornament, if you like!
+[68] (You received Mithril)
+[69] Hey, %!@I'm taking pudding or@shortcake to the village chief,@but which should I bring?
+[71] That's right!@I'll give you, %,@pudding too!@I have plenty!
+[72] That's right!@I'll give you, %,@shortcake too!@I have plenty!
+[73] (You received Pudding)
+[74] (You received Strawberry Shortcake)
+[75] Hello...@%.  :I wrote a novel,@and I'd like you to read it!  :Could you read it and@tell me what you think?
+[77] Really!?@I'm glad you enjoyed it!@It gave me confidence!
+[78] Really!?@I'm so happy!@Oh, if you like, please eat this!
+[79] (You received Strawberry Yogurt)
+[80] Welcome.  :Um, sorry, but@I just burned my hand.@Can you wait a moment?

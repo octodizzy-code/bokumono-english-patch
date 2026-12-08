@@ -1,0 +1,44 @@
+[01] Hey hey!@Listen up!  :Monica is@super fun!  :%, let's be@friends with Monica too!!
+[02] Hi! %!  :Don't you think Prim is@gentle, but really charming?  :I feel like she might steal my heart!
+[03] Hey hey!@Partie is@so cheerful♪  :I think Partie and I@might click!
+[04] Hello. %  :Sophia loves books,@so we get along well when we talk.  :Next time, how about reading together@with us, %?
+[05] Heh... %  :Myura might be@surprisingly easy to get along with.  :I'm drawn to her@calm manner.  :You should learn@a bit from her, %.
+[06] Oh, a customer!  :That was fun today!@Let's talk about lots of things again, just us!
+[07] ...Oh?  :It seems a customer has arrived...  :Thank you for everything today...  :Viola has so many topics,@and I really enjoyed myself...  :Please tell me more fun stories♪
+[08] Oh, a customer?  :Just when we were having fun,@the conversation gets interrupted@and it's a letdown!  :I'll come again♪!
+[09] A customer?  :Today was fun♪@Well then,@let's meet again tomorrow too♪
+[10] ...Someone came.  :...I'm going home.  :...Not that I wanted@to see you or anything.  :I might come again.  :...See you.
+[11] %,@will you give me advice?  :Me, I...@don't really get dates, but  :I want to go somewhere@exciting!  :Monica...@invited me on a date♪
+[12] %...@I'd like to hear@a girl's opinion...  :Prim invited me@on a date, but...  :Do you know any good places?@Somewhere unexpected would be nice♪  :Dating a girl is@fun no matter how many times♪  :I love girls♪
+[13] %♪@Hey! Hey!  :A date with Partie!  :A date...!  :I got invited on a date...!  :What a lucky guy I am!  :...So, about my question,@do you know any good date spots?  :I'm super excited♪
+[14] %,@I'd like to ask you something...  :Um...  :That...  :Actually...  :Sophia invited me@on a date...  :I've never dated before,@and I don't know what kind of place@would make a girl happy...  :I can't even sleep,@my chest...
+[15] %,@got a minute?  :I'm going on a date@with Myura.  :Um... that... thing...  :What kind of places@do girls like?
+[16] Oh♪@%!  :I just got back from a date with Monica!  :Girls are fun!@I had a blast too!  :Cheerful girls@are fun to be with!  :Oops, I've gotta work hard too@or Mom will get mad!
+[17] Oh, %  :I just got back@from my date♪  :Prim has this gentle feel@that I can't resist!  :Well then, back to work♪
+[18] Oh♪@%♪  :I went on a date@with Partie♪  :I let Partie lead the whole time,@so uncool... Sigh...  :Maybe I'm the type@who gets henpecked...  :Oh!@I have to get back to work!
+[19] %,@hello...  :I just got back from my date...  :Man... I got so nervous!  :But Sophia...@was so kind...  :...Ah!  :I spaced out for a second!  :...How embarrassing!@Please forget you saw that...!  :I-I have to get back to work...!
+[20] I went on a date@with Myura.  :We both don't talk much...@I couldn't even say anything clever.  :But it felt kind of fresh.  :Well, back to work.
+[21] Oh, %!@Are you friends with Randy at the market?  :I went on a date@with Randy the other day♪  :He's full of energy@and a little clumsy,  :so I can't take my eyes off him♪  :It was so much fun♪  :%,@you seem busy lately,  :but taking a break once in a while is important!
+[22] Hello, %  :Um... do you know Viola,@who works at the general store...?  :I'm, as you can see,@kind of dull,  :so I was worried@whether he enjoyed himself...  :Oh... s-sorry!@It wasn't a story you're interested in, %...
+[23] Hello, %!  :The other day I went on a date@with Emilio, who works at the animal shop!  :That boy is clumsy and a showoff,@so I can't take my eyes off him!  :...Well, that's the cute part, though♪  :You too, %,@don't just work,  :play once in a while!
+[24] Oh... hello, %  :Do you know Cocotte,@who works at the library?  :He was a very delicate and lovely person.  :We were both too shy,@and couldn't talk much...  :But when he was talking about books,@he was so wonderful...  :I couldn't help staring...!  :Even though your work@must be hard, %,  :it's good to have a friend@you get along with.
+[25] Hello......  :Chrome at the blacksmith...  :He seems somewhat like me.@He's probably awkward.  :......It's nothing to do with you.
+[26] %!  :We met at the market the other day!@Do you go to the market often?  :I often go@to talk with Randy!  :You're so busy with the ranch@you don't have time for that...  :Good luck with your work!
+[27] Oh, %...  :Working again today...?@That's tough...  :M-me??  :I'm...  :going to the general store now...@to talk with Viola...  :...Well then, I'm in a hurry,@so excuse me...!
+[28] Hello!  :Are you heading to the animal shop?  :I have business at the animal shop too!  :...Though not with the animals,@I'm going to see Emilio♪  :If you only work,@you won't get a sweetheart!  :Well, good luck with work!
+[29] Hello, %.@Are you heading to the library?  :What a coincidence.@I'm heading to the library too.  :To talk about books@with Cocotte...  :A friend who shares your tastes@is important.  :You'd have fun too, %,@if you made a friend like that♪
+[30] ......Hello.  :Are you heading to the blacksmith?  :I'm going to the blacksmith too.  :Chrome is a craftsman type,@a boring man.  :But his smithing skill is so-so.  :You should take time for hobbies@instead of only working.
+[31] Hello!  :I invited Randy@on a date!  :Aren't I bold♪@Where will he take me?  :%, don't just work@all the time,@relax a little!
+[32] Hello,@%.  :I worked up the courage@to invite Viola on a date...  :I'm not used to men,@so I thought Viola might be fun...  :%,@you must be busy with the ranch.
+[33] %@hello!  :I invited Emilio@on a date!  :He's unreliable,@but he somehow catches my eye!  :Sorry for having fun@while you're working, %!
+[34] Hello,@%.  :I promised to go on a date@with Cocotte at the library next.  :We have so much to talk about,@so I'm really looking forward to it♪  :You, %,@don't read books, do you?  :What a pity...
+[35] Hello......  :I tried inviting Chrome on a date.  :Can a guy with nothing but work on his mind@entertain me?  :Well, I'm not expecting anything.  :You have work, right.@I'll enjoy it for you too.
+[36] Oh,@%.  :I went on a date with Randy!@It was so much fun!  :He's so full of energy!@His bottomless energy overwhelmed me!  :I want to go play@with him a lot more♪
+[37] Hello...!  :I went on a date@with Viola...  :He's such a gentleman,@I might fall for him...  :I want to get closer@to him from now on...
+[38] Hi! %!  :Listen up!  :Emilio is@such a klutz!  :He fell into the pond in the park,@tripped while playing around...  :I couldn't take my eyes off him!  :He needs me♪  :I'll do my best@to get closer to him!!
+[39] Oh, %.@Hello.  :I went on a date.  :Cocotte is intelligent and delicate...@like someone out of a story...  :I want to get@closer and closer to him from now on♪
+[40] ...%, huh.  :By the way, I went on a date@with Chrome.  :For someone who's usually cool,@he was surprisingly flustered.  :He has a cute side after all...  :I got a little interested...  :Maybe I'll@get a bit closer to him...
+[41] Welcome back♪@%.  :What!?@At $'s shop,@you talked about another girl?  :That's a problem.@She might become@your rival in love!  :To keep from losing to the other girl,@you have to get closer to him!
+[42] Welcome back♪@%.  :Were you getting friendly@with another girl at $'s shop?  :Going to see him at the shop,@she must be serious too.  :If you don't win back $'s@heart quickly,@your love will really be over!
+[43] Welcome back♪@%.  :It seems your rival asked $@out on a date.  :Don't let him go on that date,@whatever you do!  :You have to work hard@to win him over quickly!
+[44] Welcome back♪@%.  :It seems your rival went@on a date with $.  :I'm sorry to say,@it seems he's lost interest in you.  :Don't give up,@work hard to win@his heart again!

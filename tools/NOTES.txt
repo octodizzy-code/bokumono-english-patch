@@ -1,0 +1,4 @@
+Girl script limits found by testing (res_message_girl offsets table):
+ A) start of block 9 must be <= ~37,886 bytes (original 34,678)
+ B) start(block21) - start(block11) must be <= ~61,706 bytes (original 59,724)
+Working build: girl_asm.build_girl(og, 3, range(11,21)) -> b9 37568, b21-b11 61582. Spare ("予備") lines shrunk to "-".

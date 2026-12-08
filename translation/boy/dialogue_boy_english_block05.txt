@@ -1,0 +1,35 @@
+=== BLOCK 05 (male shopkeeper, gruff and friendly; seems to be the animal dealer) ===
+Codes kept as in the original: @ = line break. No player-name codes in this block.
+
+HOW THE ENDINGS WORK (my reading of the data)
+Lines [15] to [19] are sentence endings. The hint lines [20] to [28] end in a marker like |0 to |4, which most likely means "append ending number N here" (|0 = the first ending, [15], and so on). The Japanese endings are tacked onto verb stems, so the English hints below are written to work the same way: the marker stays at the end of each fragment and the English ending text from [15]-[19] gets added to it. Check how this behaves in the game, because it is an inference from the file, not something I could confirm.
+
+[01] Welcome.@Go on, take a look around.
+[02] Thanks!@Anything else?
+[03] You don't have enough money!?
+[04] You don't want it?
+[05] Come back anytime!
+[06] Sorry,@I'm out of stock...
+[07] I'll send it to the barn for you.
+[08] Then I'll keep it here for you.
+[09] Just tell me whenever,@I don't mind, okay?
+[10] You can't keep any more@than that, right...?
+[11] You don't even have any animals!?
+[12] Hey now,@you've got an animal with the same name!
+[13] Give it a proper name, will you!@Poor thing, isn't it?
+[14] Hey, these are leftovers, but@if you want them, take them!
+[15] [ending 0: ", you know!"]
+[16] [ending 1: ", you know?"]
+[17] [ending 2: ", I tell you!"]
+[18] [ending 3: ", I tell you!"]
+[19] [ending 4: "?", used after "Did you know that"]
+[20] Melons are@hard to grow|0
+[21] Cucumbers don't do well@in the cold season|0
+[22] You can get premium milk from cows@you've treated with lots of love|1@Did you know that|4
+[23] With a good watering can,@you can water a wide area|2
+[24] You can grow onions@all year round|2
+[25] They say there's@such a thing as a golden egg|0
+[26] If you equip a sickle,@you can cut weeds|3@Did you know that|4
+[27] If you equip an axe,@you can chop down annoying trees|0@With a high-grade axe, you can chop them in one go|2
+[28] A blue feather is@needed for proposing|0@Did you know that|4
+[29] (end of block)

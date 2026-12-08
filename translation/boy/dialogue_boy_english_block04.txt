@@ -1,0 +1,82 @@
+=== BLOCK 04 (blacksmith, blunt and tsundere girl named Myura) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = her own name. The honorific after the player name (kun) is dropped. The romanization of her name (ミュラ) is a guess.
+
+[01] ...Welcome.
+[02] Is there more?
+[03] ...You don't have enough money, though?
+[04] ...So you're backing out.
+[05] ...Come again, I guess.
+[06]  ore isn't enough.   (note: the original is a fragment, the game prints the ore name before it)
+[07] I'm sorry, we're@out of stock right now.
+[08] (Spare) This is a placeholder message for@when this animal is bought.
+[09] (Spare) This is a placeholder message for@when this animal is sold.
+[10] (Spare) This is a placeholder message for@when selling this animal is canceled.
+[11] (Spare) This is a placeholder message for@when this barn is full.
+[12] (Spare) This is a placeholder message for@when selling this animal fails.
+[13] (Spare) This is a placeholder message for@when there is a duplicate-name animal error.
+[14] (Spare) This is a placeholder message for@when there is a no-name animal error.
+[15] Oh, that's right.@These are leftovers, but@would you like to take some?
+[16] [sentence ending: "...is what it is"]
+[17] [sentence ending: "...it is!"]
+[18] [sentence ending: "...I will!"]
+[19] [sentence ending: "...I will, you know"]
+[20] ...I'm $.
+[21] ...What do you want?
+[22] ...Skip the idle chatter.@Hand over the tool you want upgraded.
+[23] ...I'm working.
+[24] ...What? You're noisy.
+[25] ...Who are you?@Do you really have that much free time?
+[26] ...What's so fun about talking@to someone like me?@You're a strange person.
+[27] ...I'll pass@on pointless chatter...
+[28] ...Phew.@I can't keep up with you.
+[29] ...Don't get carried away@just because it's spring.
+[30] ...So what if it's summer?@If you're that hot,@go hug a block of ice.
+[31] ...You came again?@You really are an odd one...
+[32] ...It's winter.
+[33] ...Are you interested in me?@Weird...
+[34] ...Someone like me,@even if I drink a Vigor Drink,@feels nothing...   (note: "Vigor Drink" is my guess for the item name みなぎるドリンク)
+[35] ...Heh, you're interesting.@Not that it matters.
+[36] ...Sorry for always being so unfriendly.@Give up on it,@that's just my personality.
+[37] ...Hehe.  :...Ah.@I'm not laughing, mind you.
+[38] ...It's already spring.
+[39] ...Summer, huh.  :The forge is hot, so@it's practically summer all year round.
+[40] ...Autumn is lonely.  :Heh...@I'm always like that.
+[41] ...I don't dislike winter.
+[42] ...Hey, when are you coming next?
+[43] ...Take good care of your tools.@If you break them, I'll be angry.
+[44] ...Hey.  :...If you're free,@...come hang out.
+[45] ...Is what you are to me@what people normally call a friend?  :I don't have any friends, so@I don't know...
+[46] ...It's spring,@I want to go outside.
+[47] It's already summer...@Do you like summer, %?  :Me... I wonder...
+[48] ...It's autumn...@The mountains are already turning color...
+[49] ...Hey, is the mine cold in winter?  :...No, it's just@that it seems cold...
+[50] ...You know, I have a dream.@I'm going to improve my blacksmithing skills@and become the world's best master craftsman.  :You're the only one@I tell this to, %, okay?
+[51] ...I've been thinking for a while that@you, %, when you're working...@look a little cool.  :Ah... don't get the wrong idea.@It doesn't mean anything weird.
+[52] ...When you don't come@to the shop, %,@I somehow worry about it.  :...Even though you get in the way of my work.
+[53] ...You know, %,@you've gotten...@more wonderful than when we first met.
+[54] ...Hehe.  :I laugh when I'm with you...@Laughing is so silly.
+[55] Hey... how do I put it...@If there's anything I can do,@just say so.@I'll do anything for you.  :I'll charge you, though.
+[56] I wonder if your mother, %,@dislikes cheeky kids...@...No, just wondering...
+[57] Hey, %,@why don't you become@a blacksmith too?  :...I'm obviously joking!
+[58] Until now, I wasn't@interested in seasons...@Spring feels nice, huh.
+[59] Hey...@I feel like taking a walk to clear my head.
+[60] ...I want to take a walk.
+[61] Hey... snow is@cold and feels nice, huh...
+[62] (You gave Myura a "Ruby" and@proposed!)  :If it's you, %,@I guess I could be together with you.  :Because I really love you.
+[63] ...Sorry.@I don't dislike you,@%...  :But I'm not ready for that yet.@I'm going back to work.
+[64] I have a wedding I've always dreamed of.  :They say that at the wedding,@if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :%,@won't you make it come true...?  :Well then,@I should get back to work.  :%,@I love you.
+[65] I'd be happy just going to the church@with only the two of us and exchanging rings.  :Well then,@I should get back to work.  :%,@I love you.
+[66] I'd be satisfied if I could just@report our marriage@to the village chief.  :If I'm with you, %,@that's enough to be happy.  :Well then,@I should get back to work.  :%,@I love you.
+[67] %,@I think the pastor knows@a lot about weddings.  :I'm looking forward to our wedding.
+[68] %,@I heard you're getting married...@It's the talk of the village.  :Be happy,@%!
+[69] The wedding is finally here...@I'm really glad I met you, %.  :Now, let's start our wedding♪
+[70] ...Thanks, I'll take it.
+[71] ...Thanks.
+[72] ...I'll keep it.
+[73] ...What's this...
+[74] Hmm...@a date with me, huh...@You really are an odd one...  :...Fine.@I'll close the shop.
+[75] Well then, I'll get back to work.
+[76] Well then, I'll get back to work.
+[77] It's already this late...@It went by so fast...  :Invite me again...@I'm going back to work.
+[78] ...Wonderful times@pass in an instant...  :I don't want to, but I'll go home today...
+[79] (end of block)

@@ -1,0 +1,90 @@
+=== BLOCK 17 (small interactive events with the girls and villagers, with choice menus and gift items) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers (^ starts the choices, & separates them). Honorifics are dropped. Each event is a short scene: a girl speaks, you pick a choice, and she answers. Speakers are guessed from style and content, so I list who I think is talking in the group notes at the end. Lines that say "(You received ...)" are item-gift messages.
+
+[01] Oh, %!  :I wanted to move@this luggage,@but it's too heavy to carry...@What should I do...
+[02] ^Leave it to me!&Oh, all right...
+[03] Thanks, %!@You're so kind♪
+[04] Thanks!@Strong guys are so cool!
+[05] %,@work looks hard every day.@Is it going well?
+[06] ^It's going well!&It's difficult!
+[07] Hehehe...@I'm relieved♪
+[08] Hehehe...@Please keep doing your best♪  :Um... I...@made an omelet...!@Please eat it and do your best...!
+[09] (You received an Omelet)
+[10] Hey, %, do you like animals?@I love animals!  :That's why I'm having so much fun at work!  :You, %, give your animals@lots of love too!
+[11] %,@what kind of books do you like?
+[12] ^Animal books&Sweets books
+[13] %,@you really do like animals, don't you!
+[14] %,@you like sweets, don't you!  :Oh, I have some cheesecake,@please have some if you like♪
+[15] (You received Cheesecake)
+[16] Hey,@what's fun about coming here all the time?  :You don't have that much@business at a blacksmith's.  :I don't mind it, though.
+[17] %, what kind of food@do you like?  :I want to improve my cooking!@I'd like to hear for reference!
+[18] ^I like omelets!&I like gratin!
+[19] Oh, is that so!@Once I can make it,@taste-test it for me♪
+[20] Gratin is delicious, isn't it!@I'll do my best to make it!@Taste it if I make it well!
+[21] Um...@work is always hard, isn't it...  :I...@respect you, %...!
+[22] ^You're embarrassing me&It's not hard!
+[23] The way you work hard@every day without rest...@um, how should I say...@...I think it's cool...!
+[24] That's not so!@Working outside even on rainy days@must be really hard!  :...Oh, I'm sorry...!@I got excited.
+[25] Hello, %!@By the way, Kaya said@you're funny, %,@and a really good kid!
+[26] ^Kaya is the funny one&Really? I'm glad!
+[27] That's right!  :Kaya is funny, isn't she.@She tells stories so well!
+[28] Really, really!@You're funny, %!@I wish Kaya would come shopping again.
+[29] Hello,@%.  :I'm thinking of@writing a book myself,@but I can't come up with a good theme.@Do you know any interesting themes?
+[30] ^About stars in the night sky&About how animals grow
+[31] That sounds interesting!@The stars in the night sky are beautiful!@Thank you for the good theme!
+[32] That's quite a familiar theme!@Your stories, %,@would be a useful reference too!@Will you help me when the time comes?  :Thank you for advising me today♪
+[33] Hey, lately you've@always been talking to me, haven't you?@Is it fun talking with me?
+[34] ^That's a secret!&Of course it's fun!
+[35] Hmph...@Not that it matters to me.
+[36] Hmph... you're a strange one.@There's no way it's fun.
+[37] Oh, %!@Just now I was@having a drawing contest with Joy!
+[38] Hey! %!@Whose drawing do you think is better,@mine or Monica's?
+[39] ^Monica!&Both are good!
+[40] Really! I'm so happy!@Maybe I have a talent for drawing!@Hehe♪  :Well then, I'd better get back to work!
+[41] It really was a close contest!@We're both good at drawing!@Ahaha♪  :Well then, I'd better get back to work.
+[42] %,@today is the chief's birthday,@so I'm going to give him flowers.
+[43] So right now...@I was worrying about what color of flowers@to give...  :Um... I think yellow flowers are good,@but Buzz seems to prefer red...@%,@which do you like better?
+[44] ^Yellow flowers&Red flowers
+[45] Then it's decided, yellow flowers!  :I hope the chief@is pleased...
+[46] All right, red flowers it is!@Then I'll go over to the chief's@place!@Thanks for everything!
+[47] Hey, %!@I bought new shoes.@What do you think? Do they suit me?
+[48] ^They look great on you!&Those are really cute shoes!
+[49] Really!? I'm so happy♪@Well, I'd better get back to work!
+[50] You think so too, %!?@They're so cute, aren't they!  :Well then,@I'd better get back to work!
+[51] Hello, %.@I came to look for a book I wanted to read,@but I can't seem to find it...
+[52] Oh...?@Where did I put that book...
+[53] ^I'll look for it!&Let's all look for it!
+[54] Oh, here it is!@I'm so glad it was found.  :%,@thank you for@looking with me♪
+[55] Oh, here it is!@I'm so glad it was found.  :Thank you, everyone♪
+[56] ...Ugh!@There's a bug on the workbench...  :W-what do I do...
+[57] ^It's okay!&Leave it to me!
+[58] Oh, it ran away.  :What... so it was fine.
+[59] O-oh, thanks...  :Hey! Don't get the wrong idea!@I'm not thanking you or anything!
+[60] Hey! %!  :I found this in the forest yesterday!!@Is it some kind of map???
+[61] ^A prank, maybe?&It's a treasure map!
+[62] Ahaha! Right!@It's surely a prank...
+[63] Hey! You think so too, right!?@But there's probably no way, is there.
+[64] Oh... %,@hello.  :I'm doing a big cleaning of the shop right now...@%,@do you like cleaning?
+[65] ^I hate it&I love it
+[66] Hehehe...@boys are like that.
+[67] That's right, it's fun.  :Oh, please take this...
+[68] (You received Mithril)
+[69] Hey, %!  :I'm about to take pudding or@cake to the chief,@which do you think is better?
+[70] ^Pudding&Cake
+[71] I thought so!  :Oh, I'll give you some@pudding too, %!@I have plenty!
+[72] I thought so!  :Oh, I'll give you some@cake too, %!@I have plenty!
+[73] (You received Pudding)
+[74] (You received Strawberry Shortcake)
+[75] Hello,@%.  :I tried writing@a novel.  :Would you read it and@tell me what you think?
+[76] ^It was great fun!&It was very moving!
+[77] Really!?  :I'm so happy!
+[78] Really!?  :I'm so happy!@Oh, if you like, please have this!
+[79] (You received Strawberry Yogurt)
+[80] Welcome.  :Um, sorry, but@I just burned my hand.@Can you wait a bit?
+[81] (end of block)
+
+NOTES
+- My guess at the speakers, by line: 01 to 04 Monica; 05 to 09 Prim; 10 Partie; 11 to 15 Sophia; 16 Myura; 17 to 20 Monica or Partie (it could be either); 21 to 24 Prim; 25 to 28 Monica; 29 to 32 Sophia; 33 to 36 Myura; 37 to 41 Monica and Joy (37 Monica, 38 Joy); 42 to 46 Joy (42), Prim (43, 45) and Buzz (46); 47 to 50 Partie; 51 the chief and 52 to 55 Sophia; 56 to 59 Myura; 60 to 63 Joy or Monica; 64 to 68 Prim; 69 to 74 Partie; 75 to 79 Sophia; 80 Myura.
+- Several scenes have a good and a bad choice. For example, line 59 is Myura thanking you and then immediately denying it, which I kept as in the original.
+- Items you can receive: Omelet (09), Cheesecake (15), Mithril (68), Pudding (73), Strawberry Shortcake (74) and Strawberry Yogurt (79). All of these match the item list in block 7.
+- Line 12's second option is literally "sweets books". It is a joke choice that leads to the cheesecake.

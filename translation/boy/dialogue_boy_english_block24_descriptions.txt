@@ -1,0 +1,568 @@
+=== BLOCK 24 (item descriptions, entries 000 to 558; the number matches the item number in block 7) ===
+This block is the description text shown for each item, in the same order as the item name table in block 7, so entry N here describes item N there. Keep the numbering and number of entries unchanged. "(Spare)" marks the unused slots. Code kept as in the original: @ = line break.
+
+Notes
+- Entries 044 to 143 are the cooked dishes. Most of them share the same stamina description in the original, so they are identical here too.
+- Entries 144 to 247 describe which seasons each seed grows in and which season it is "in season" (the bonus season). The seasons are written out in full, in the same order as the original.
+- The tool descriptions mention Strength 30 and Strength 60, which matches the chief's advice in block 11.
+- English runs longer than the Japanese, so check the item detail window for cut-off text. The longest are the Hammer and Axe entries (007 to 012) and the Watering Can entries (013 to 015).
+
+[000] None
+[001] Tills the soil.@Uses a lot of stamina.
+[002] Uses less stamina.@Usable at Strength 30 or higher.
+[003] Uses very little stamina.@Usable at Strength 60 or higher.
+[004] Cuts down weeds.@Uses a lot of stamina.
+[005] Uses less stamina.@Usable at Strength 30 or higher.
+[006] Uses very little stamina.@Usable at Strength 60 or higher.
+[007] Breaks stones. Can't break@large stones or boulders. Uses a lot of stamina.
+[008] Breaks stones, large stones (2 swings)@and boulders (5 swings). Needs Strength 30; low stamina use.
+[009] Breaks stones, large stones and@boulders (3 swings). Needs Strength 60; very low stamina use.
+[010] Breaks logs. Can't break stumps.@Uses a lot of stamina.
+[011] Breaks logs and stumps (2 swings).@Needs Strength 30; low stamina use.
+[012] Breaks logs and stumps.@Needs Strength 60; very low stamina use.
+[013] Waters crops. Range is only the tile in front.@Uses a lot of stamina.
+[014] Waters crops. Range is 3 tiles in a row.@Needs Strength 30; low stamina use.
+[015] Waters crops. Range is 3 by 3 tiles.@Needs Strength 60; very low stamina use.
+[016] Digs in the mine.@Uses a lot of stamina.
+[017] Uses less stamina.@Usable at Strength 30 or higher.
+[018] Uses very little stamina.@Usable at Strength 60 or higher.
+[019] Brushes animals.@Uses a lot of stamina.
+[020] Brushes animals.@Uses less stamina.
+[021] Shears wool from sheep.
+[022] Lights up the inside of the mine.
+[023] Holds more items@than the starting rucksack.
+[024] Holds more items@than the medium rucksack.
+[025] Holds more items@than the large rucksack.
+[026] Milks cows.
+[027] (Spare)
+[028] (Spare)
+[029] (Spare)
+[030] (Spare)
+[031] (Spare)
+[032] (Spare)
+[033] (Spare)
+[034] (Spare)
+[035] (Spare)
+[036] (Spare)
+[037] (Spare)
+[038] (Spare)
+[039] (Spare)
+[040] (Spare)
+[041] (Spare)
+[042] (Spare)
+[043] (Spare)
+[044] Restores stamina when eaten.
+[045] Restores stamina when eaten.
+[046] Restores stamina when eaten.
+[047] Restores stamina when eaten.
+[048] Restores stamina when eaten.
+[049] Restores stamina when eaten.
+[050] Restores stamina when eaten.
+[051] Restores stamina when eaten.
+[052] Restores stamina when eaten.
+[053] Restores stamina when eaten.
+[054] Restores stamina when eaten.
+[055] Restores stamina when eaten.
+[056] Restores stamina when eaten.
+[057] Restores stamina when eaten.
+[058] Restores stamina when eaten.
+[059] Restores stamina when eaten.
+[060] Restores stamina when eaten.
+[061] Restores stamina when eaten.
+[062] Restores stamina when eaten.
+[063] Restores stamina when eaten.
+[064] Restores stamina when eaten.
+[065] Restores stamina when eaten.
+[066] Restores stamina when eaten.
+[067] Restores stamina when eaten.
+[068] Restores stamina when eaten.
+[069] Restores stamina when eaten.
+[070] Restores stamina when eaten.
+[071] Restores stamina when eaten.
+[072] Restores stamina when eaten.
+[073] Restores stamina when eaten.
+[074] Restores stamina when eaten.
+[075] Restores stamina when eaten.
+[076] Restores stamina when eaten.
+[077] Restores stamina when eaten.
+[078] Restores stamina when eaten.
+[079] Restores stamina when eaten.
+[080] Restores stamina when eaten.
+[081] Restores stamina when eaten.
+[082] Restores stamina when eaten.
+[083] Restores stamina when eaten.
+[084] Restores stamina when eaten.
+[085] Restores stamina when eaten.
+[086] Restores stamina when eaten.
+[087] Restores stamina when eaten.
+[088] Restores stamina when eaten.
+[089] Restores stamina when eaten.
+[090] Restores stamina when eaten.
+[091] Restores stamina when eaten.
+[092] Restores stamina when eaten.
+[093] Restores stamina when eaten.
+[094] Restores stamina when eaten.
+[095] Restores stamina when eaten.
+[096] Restores stamina when eaten.
+[097] Restores stamina when eaten.
+[098] Restores stamina when eaten.
+[099] Restores stamina when eaten.
+[100] Restores stamina when eaten.
+[101] Restores stamina when eaten.
+[102] Restores stamina when eaten.
+[103] Restores stamina when eaten.
+[104] Restores stamina when eaten.
+[105] Restores stamina when eaten.
+[106] Restores stamina when eaten.
+[107] Restores stamina when eaten.
+[108] Restores stamina when eaten.
+[109] Restores stamina when eaten.
+[110] Restores stamina when eaten.
+[111] Restores stamina when eaten.
+[112] Restores stamina when eaten.
+[113] Restores stamina when eaten.
+[114] Restores stamina when eaten.
+[115] Restores stamina when eaten.
+[116] Restores stamina when eaten.
+[117] Restores stamina when eaten.
+[118] Restores stamina when eaten.
+[119] Restores stamina when eaten.
+[120] Restores stamina when eaten.
+[121] Restores stamina when eaten.
+[122] Restores stamina when eaten.
+[123] Restores stamina when eaten.
+[124] Restores stamina when eaten.
+[125] Restores stamina when eaten.
+[126] Restores stamina when eaten.
+[127] Restores stamina when eaten.
+[128] Restores stamina when eaten.
+[129] Restores stamina when eaten.
+[130] Restores stamina when eaten.
+[131] Restores stamina when eaten.
+[132] Restores stamina when eaten.
+[133] Restores stamina when eaten.
+[134] Restores stamina when eaten.
+[135] Restores stamina when eaten.
+[136] Restores stamina when eaten.
+[137] Restores stamina when eaten.
+[138] Restores stamina when eaten.
+[139] Restores stamina when eaten.
+[140] Restores stamina when eaten.
+[141] Restores stamina when eaten.
+[142] Restores stamina when eaten.
+[143] Restores stamina when eaten.
+[144] Grows in: Spring Summer Autumn Winter@In season: Summer
+[145] Grows in: Spring Summer@In season: Summer
+[146] Grows in: Spring Summer Autumn Winter@In season: Autumn
+[147] Grows in: Spring Summer Autumn Winter@In season: Spring Summer
+[148] Grows in: Spring Summer Autumn Winter@In season: Spring Winter
+[149] Grows in: Spring Summer Autumn Winter@In season: Autumn Winter
+[150] Grows in: Spring Summer Autumn Winter@In season: Spring Summer
+[151] Grows in: Spring@In season: Spring
+[152] Grows in: Spring Summer Autumn Winter@In season: Spring Summer Autumn Winter
+[153] Grows in: Spring Summer Autumn Winter@In season: Spring
+[154] Grows in: Summer Autumn@In season: Summer Autumn
+[155] Grows in: Autumn Winter@In season: Autumn
+[156] Grows in: Autumn Winter@In season: Winter
+[157] Grows in: Autumn@In season: None
+[158] Grows in: Autumn Winter@In season: Winter
+[159] Grows in: Summer Autumn@In season: Autumn
+[160] Grows in: Winter@In season: Winter
+[161] Grows in: Spring Summer@In season: Summer
+[162] Grows in: Autumn Winter@In season: Winter
+[163] Grows in: Spring Summer Autumn Winter@In season: None
+[164] Grows in: Spring Summer Autumn Winter@In season: None
+[165] Grows in: Spring Winter@In season: Winter
+[166] Grows in: Spring Winter@In season: Winter
+[167] Grows in: Spring Summer Autumn Winter@In season: None
+[168] Grows in: Spring@In season: Spring
+[169] Grows in: Summer Autumn@In season: Summer Autumn
+[170] Grows in: Spring Summer Autumn Winter@In season: Spring
+[171] Grows in: Spring Summer Autumn Winter@In season: Winter
+[172] Grows in: Autumn Winter@In season: Winter
+[173] Grows in: Summer Autumn@In season: Summer
+[174] Grows in: Spring Summer Autumn Winter@In season: Spring
+[175] Grows in: Spring Winter@In season: Spring Winter
+[176] Grows in: Spring Summer Autumn Winter@In season: Spring Summer
+[177] Grows in: Spring Autumn Winter@In season: Winter
+[178] Grows in: Spring Summer Autumn Winter@In season: Winter
+[179] Grows in: Autumn Winter@In season: Autumn Winter
+[180] Grows in: Spring Winter@In season: Spring Winter
+[181] Grows in: Summer Autumn@In season: Summer Autumn
+[182] Grows in: Summer@In season: Summer
+[183] Grows in: Spring@In season: Spring
+[184] Grows in: Spring Summer Autumn Winter@In season: Spring Summer Autumn Winter
+[185] Grows in: Spring Summer@In season: Spring
+[186] Grows in: Spring@In season: Spring
+[187] Grows in: Spring@In season: Spring
+[188] Grows in: Summer@In season: Summer
+[189] Grows in: Summer Autumn@In season: Summer
+[190] Grows in: Summer@In season: Summer
+[191] Grows in: Spring Summer Autumn Winter@In season: Summer
+[192] Grows in: Summer@In season: Summer
+[193] Grows in: Spring Summer Autumn@In season: Summer
+[194] Grows in: Spring Summer Autumn Winter@In season: Summer
+[195] Grows in: Spring Summer Autumn Winter@In season: Summer
+[196] Grows in: Spring Summer Autumn Winter@In season: Summer
+[197] Grows in: Spring Summer@In season: Summer
+[198] Grows in: Spring Winter@In season: Spring
+[199] Grows in: Spring Summer@In season: Summer
+[200] Grows in: Spring Winter@In season: Spring
+[201] Grows in: Spring Summer@In season: Summer
+[202] Grows in: Spring Summer@In season: Summer
+[203] Grows in: Spring Summer Autumn Winter@In season: Summer
+[204] Grows in: Summer Autumn@In season: Summer Autumn
+[205] Grows in: Spring Summer@In season: Summer
+[206] Grows in: Spring Summer Autumn@In season: Summer
+[207] Grows in: Spring Summer Autumn@In season: Summer
+[208] Grows in: Summer Autumn@In season: Summer Autumn
+[209] Grows in: Spring Summer Autumn@In season: Summer
+[210] Grows in: Spring Summer Autumn@In season: Summer
+[211] Grows in: Spring Summer Autumn Winter@In season: Summer
+[212] Grows in: Spring Summer Autumn Winter@In season: None
+[213] Grows in: Spring Summer Autumn Winter@In season: Winter
+[214] Grows in: Spring Summer Autumn Winter@In season: None
+[215] Grows in: Spring Summer Autumn Winter@In season: Summer
+[216] Grows in: Spring Summer Autumn Winter@In season: Summer
+[217] Grows in: Spring Summer Autumn Winter@In season: Summer
+[218] Grows in: Spring Summer Autumn Winter@In season: Summer
+[219] Grows in: Spring Summer Autumn Winter@In season: None
+[220] Grows in: Spring Summer Autumn Winter@In season: Summer
+[221] Grows in: Spring Summer Autumn Winter@In season: Autumn
+[222] Grows in: Spring Summer Autumn Winter@In season: Spring Summer
+[223] Grows in: Spring Summer Autumn Winter@In season: Autumn
+[224] Grows in: Spring Summer Autumn Winter@In season: None
+[225] Grows in: Spring Summer Autumn Winter@In season: Autumn
+[226] Grows in: Spring Summer Autumn@In season: Summer
+[227] Grows in: Spring Summer Autumn@In season: Autumn
+[228] Grows in: Spring Summer Autumn Winter@In season: None
+[229] Grows in: Spring Summer Autumn Winter@In season: Spring
+[230] Grows in: Spring Summer Autumn Winter@In season: Summer
+[231] Grows in: Spring Summer Autumn Winter@In season: None
+[232] Grows in: Spring Summer Autumn Winter@In season: None
+[233] Grows in: Spring Summer Autumn Winter@In season: None
+[234] Grows in: Spring Summer Autumn Winter@In season: None
+[235] Grows in: Spring Summer Autumn Winter@In season: None
+[236] Grows in: Spring Summer Autumn Winter@In season: None
+[237] Grows in: Spring Summer Autumn Winter@In season: None
+[238] Grows in: Spring Summer Autumn Winter@In season: None
+[239] Grows in: Spring Summer Autumn Winter@In season: None
+[240] Grows in: Spring Summer Autumn Winter@In season: None
+[241] Grows in: Spring Summer Autumn Winter@In season: None
+[242] Grows in: Spring Summer Autumn Winter@In season: None
+[243] Grows in: Spring Summer Autumn Winter@In season: None
+[244] Grows in: Spring Summer Autumn Winter@In season: None
+[245] Grows in: Spring Summer Autumn Winter@In season: None
+[246] Grows in: Spring Summer Autumn Winter@In season: None
+[247] Grows in: Spring Summer Autumn Winter@In season: None
+[248] Speeds up plant growth.@Lasts 25 days. Moderate effect.
+[249] Speeds up plant growth.@Lasts 10 days. Excellent effect.
+[250] Speeds up plant growth.@Lasts 10 days. Moderate effect.
+[251] (blank)
+[252] (blank)
+[253] (blank)
+[254] (blank)
+[255] (blank)
+[256] (blank)
+[257] (blank)
+[258] (blank)
+[259] Restores stamina when eaten.@Can also be shipped.
+[260] Restores stamina when eaten.@Can also be shipped.
+[261] Restores stamina when eaten.@Can also be shipped.
+[262] Restores stamina when eaten.@Can also be shipped.
+[263] Restores stamina when eaten.@Can also be shipped.
+[264] Restores stamina when eaten.@Can also be shipped.
+[265] Restores stamina when eaten.@Can also be shipped.
+[266] Restores stamina when eaten.@Can also be shipped.
+[267] Restores stamina when eaten.@Can also be shipped.
+[268] Restores stamina when eaten.@Can also be shipped.
+[269] Restores stamina when eaten.@Can also be shipped.
+[270] Restores stamina when eaten.@Can also be shipped.
+[271] Restores stamina when eaten.@Can also be shipped.
+[272] Restores stamina when eaten.@Can also be shipped.
+[273] Restores stamina when eaten.@Can also be shipped.
+[274] Restores stamina when eaten.@Can also be shipped.
+[275] Restores stamina when eaten.@Can also be shipped.
+[276] Restores stamina when eaten.@Can also be shipped.
+[277] Restores stamina when eaten.@Can also be shipped.
+[278] Restores stamina when eaten.@Can also be shipped.
+[279] Restores stamina when eaten.@Can also be shipped.
+[280] Restores stamina when eaten.@Can also be shipped.
+[281] Restores stamina when eaten.@Can also be shipped.
+[282] Restores stamina when eaten.@Can also be shipped.
+[283] Restores stamina when eaten.@Can also be shipped.
+[284] Restores stamina when eaten.@Can also be shipped.
+[285] Restores stamina when eaten.@Can also be shipped.
+[286] Restores stamina when eaten.@Can also be shipped.
+[287] Restores stamina when eaten.@Can also be shipped.
+[288] Restores stamina when eaten.@Can also be shipped.
+[289] Restores stamina when eaten.@Can also be shipped.
+[290] Restores stamina when eaten.@Can also be shipped.
+[291] Restores stamina when eaten.@Can also be shipped.
+[292] Restores stamina when eaten.@Can also be shipped.
+[293] Restores stamina when eaten.@Can also be shipped.
+[294] Restores stamina when eaten.@Can also be shipped.
+[295] Restores stamina when eaten.@Can also be shipped.
+[296] Restores stamina when eaten.@Can also be shipped.
+[297] Restores stamina when eaten.@Can also be shipped.
+[298] Restores stamina when eaten.@Can also be shipped.
+[299] Restores stamina when eaten.@Can also be shipped.
+[300] Restores stamina when eaten.@Can also be shipped.
+[301] Restores stamina when eaten.@Can also be shipped.
+[302] Restores stamina when eaten.@Can also be shipped.
+[303] Restores stamina when eaten.@Can also be shipped.
+[304] Restores stamina when eaten.@Can also be shipped.
+[305] Restores stamina when eaten.@Can also be shipped.
+[306] Restores stamina when eaten.@Can also be shipped.
+[307] Restores stamina when eaten.@Can also be shipped.
+[308] Restores stamina when eaten.@Can also be shipped.
+[309] Restores stamina when eaten.@Can also be shipped.
+[310] Restores stamina when eaten.@Can also be shipped.
+[311] Restores stamina when eaten.@Can also be shipped.
+[312] Restores stamina when eaten.@Can also be shipped.
+[313] Restores stamina when eaten.@Can also be shipped.
+[314] Restores stamina when eaten.@Can also be shipped.
+[315] Restores stamina when eaten.@Can also be shipped.
+[316] Restores stamina when eaten.@Can also be shipped.
+[317] Restores stamina when eaten.@Can also be shipped.
+[318] Restores stamina when eaten.@Can also be shipped.
+[319] Restores stamina when eaten.@Can also be shipped.
+[320] Restores stamina when eaten.@Can also be shipped.
+[321] Restores stamina when eaten.@Can also be shipped.
+[322] Restores stamina when eaten.@Can also be shipped.
+[323] Restores stamina when eaten.@Can also be shipped.
+[324] Restores stamina when eaten.@Can also be shipped.
+[325] Restores stamina when eaten.@Can also be shipped.
+[326] Restores stamina when eaten.@Can also be shipped.
+[327] Restores stamina when eaten.@Can also be shipped.
+[328] Restores stamina when eaten.@Can also be shipped.
+[329] Restores stamina when eaten.@Can also be shipped.
+[330] Restores stamina when eaten.@Can also be shipped.
+[331] Restores stamina when eaten.@Can also be shipped.
+[332] Restores stamina when eaten.@Can also be shipped.
+[333] Restores stamina when eaten.@Can also be shipped.
+[334] Restores stamina when eaten.@Can also be shipped.
+[335] Restores stamina when eaten.@Can also be shipped.
+[336] Restores stamina when eaten.@Can also be shipped.
+[337] Restores stamina when eaten.@Can also be shipped.
+[338] Restores stamina when eaten.@Can also be shipped.
+[339] Restores stamina when eaten.@Can also be shipped.
+[340] Restores stamina when eaten.@Can also be shipped.
+[341] Restores stamina when eaten.@Can also be shipped.
+[342] Restores stamina when eaten.@Can also be shipped.
+[343] Restores stamina when eaten.@Can also be shipped.
+[344] Restores stamina when eaten.@Can also be shipped.
+[345] Restores stamina when eaten.@Can also be shipped.
+[346] Restores stamina when eaten.@Can also be shipped.
+[347] Restores stamina when eaten.@Can also be shipped.
+[348] Restores stamina when eaten.@Can also be shipped.
+[349] Restores stamina when eaten.@Can also be shipped.
+[350] Restores stamina when eaten.@Can also be shipped.
+[351] Restores stamina when eaten.@Can also be shipped.
+[352] Restores stamina when eaten.@Can also be shipped.
+[353] Restores stamina when eaten.@Can also be shipped.
+[354] Restores stamina when eaten.@Can also be shipped.
+[355] Restores stamina when eaten.@Can also be shipped.
+[356] Restores stamina when eaten.@Can also be shipped.
+[357] Restores stamina when eaten.@Can also be shipped.
+[358] Restores stamina when eaten.@Can also be shipped.
+[359] Restores stamina when eaten.@Can also be shipped.
+[360] Restores stamina when eaten.@Can also be shipped.
+[361] Restores stamina when eaten.@Can also be shipped.
+[362] Restores stamina when eaten.@Can also be shipped.
+[363] Restores stamina when eaten.@Can also be shipped.
+[364] Restores stamina when eaten.@Can also be shipped.
+[365] Restores stamina when eaten.@Can also be shipped.
+[366] Restores stamina when eaten.@Can also be shipped.
+[367] Restores stamina when eaten.@Can also be shipped.
+[368] Restores stamina when eaten.@Can also be shipped.
+[369] Restores stamina when eaten.@Can also be shipped.
+[370] Restores stamina when eaten.@Can also be shipped.
+[371] Restores stamina when eaten.@Can also be shipped.
+[372] Restores stamina when eaten.@Can also be shipped.
+[373] Restores stamina when eaten.@Can also be shipped.
+[374] Restores stamina when eaten.@Can also be shipped.
+[375] Restores stamina when eaten.@Can also be shipped.
+[376] Restores stamina when eaten.@Can also be shipped.
+[377] Restores stamina when eaten.@Can also be shipped.
+[378] Restores stamina when eaten.@Can also be shipped.
+[379] Restores stamina when eaten.@Can also be shipped.
+[380] Restores stamina when eaten.@Can also be shipped.
+[381] Restores stamina when eaten.@Can also be shipped.
+[382] Restores stamina when eaten.@Can also be shipped.
+[383] Restores stamina when eaten.@Can also be shipped.
+[384] Restores stamina when eaten.@Can also be shipped.
+[385] Restores stamina when eaten.@Can also be shipped.
+[386] Restores stamina when eaten.@Can also be shipped.
+[387] Restores stamina when eaten.@Can also be shipped.
+[388] Restores stamina when eaten.@Can also be shipped.
+[389] Restores stamina when eaten.@Can also be shipped.
+[390] Restores stamina when eaten.@Can also be shipped.
+[391] Restores stamina when eaten.@Can also be shipped.
+[392] Restores stamina when eaten.@Can also be shipped.
+[393] Restores stamina when eaten.@Can also be shipped.
+[394] Restores stamina when eaten.@Can also be shipped.
+[395] Restores stamina when eaten.@Can also be shipped.
+[396] Restores stamina when eaten.@Can also be shipped.
+[397] Restores stamina when eaten.@Can also be shipped.
+[398] Restores stamina when eaten.@Can also be shipped.
+[399] Restores stamina when eaten.@Can also be shipped.
+[400] Restores stamina when eaten.@Can also be shipped.
+[401] Restores stamina when eaten.@Can also be shipped.
+[402] Restores stamina when eaten.@Can also be shipped.
+[403] Restores stamina when eaten.@Can also be shipped.
+[404] Restores stamina when eaten.@Can also be shipped.
+[405] Restores stamina when eaten.@Can also be shipped.
+[406] Restores stamina when eaten.@Can also be shipped.
+[407] Restores stamina when eaten.@Can also be shipped.
+[408] Restores stamina when eaten.@Can also be shipped.
+[409] Restores stamina when eaten.@Can also be shipped.
+[410] Restores stamina when eaten.@Can also be shipped.
+[411] Restores stamina when eaten.@Can also be shipped.
+[412] Restores stamina when eaten.@Can also be shipped.
+[413] Restores stamina when eaten.@Can also be shipped.
+[414] Restores stamina when eaten.@Can also be shipped.
+[415] Restores stamina when eaten.@Can also be shipped.
+[416] Restores stamina when eaten.@Can also be shipped.
+[417] Restores stamina when eaten.@Can also be shipped.
+[418] Restores stamina when eaten.@Can also be shipped.
+[419] Restores stamina when eaten.@Can also be shipped.
+[420] Restores stamina when eaten.@Can also be shipped.
+[421] Restores stamina when eaten.@Can also be shipped.
+[422] Restores stamina when eaten.@Can also be shipped.
+[423] Restores stamina when eaten.@Can also be shipped.
+[424] Restores stamina when eaten.@Can also be shipped.
+[425] Restores stamina when eaten.@Can also be shipped.
+[426] Restores stamina when eaten.@Can also be shipped.
+[427] Restores stamina when eaten.@Can also be shipped.
+[428] Restores stamina when eaten.@Can also be shipped.
+[429] Restores stamina when eaten.@Can also be shipped.
+[430] Restores stamina when eaten.@Can also be shipped.
+[431] Restores stamina when eaten.@Can also be shipped.
+[432] Restores stamina when eaten.@Can also be shipped.
+[433] A very pretty flower.
+[434] A very pretty flower.
+[435] A very pretty flower.
+[436] A very pretty flower.
+[437] A very pretty flower.
+[438] A very pretty flower.
+[439] A very pretty flower.
+[440] A very pretty flower.
+[441] A very pretty flower.
+[442] A very pretty flower.
+[443] A very pretty flower.
+[444] A very pretty flower.
+[445] A very pretty flower.
+[446] A very pretty flower.
+[447] A very pretty flower.
+[448] A very pretty flower.
+[449] A very pretty flower.
+[450] A very pretty flower.
+[451] A very pretty flower.
+[452] A very pretty flower.
+[453] A very pretty flower.
+[454] A very pretty flower.
+[455] A very pretty flower.
+[456] A very pretty flower.
+[457] Lights up the inside of the mine.
+[458] Restores stamina when eaten.@Can also be shipped.
+[459] Restores stamina when eaten.@Can also be shipped.
+[460] Restores stamina when eaten.@Can also be shipped.
+[461] Restores stamina when eaten.@Can also be shipped.
+[462] Restores stamina when eaten.@Can also be shipped.
+[463] Restores stamina when eaten.@Can also be shipped.
+[464] Restores stamina when eaten.@Can also be shipped.
+[465] Restores stamina when eaten.@Can also be shipped.
+[466] Can be shipped.
+[467] Can be shipped.
+[468] Can be shipped.
+[469] Can be shipped.
+[470] Raises Strength when eaten.
+[471] Raises Speed when eaten.
+[472] Raises Stamina when eaten.
+[473] Raises Kindness when eaten.
+[474] (blank)
+[475] (blank)
+[476] (blank)
+[477] (blank)
+[478] (blank)
+[479] (blank)
+[480] (blank)
+[481] (blank)
+[482] (blank)
+[483] (blank)
+[484] (blank)
+[485] (blank)
+[486] (blank)
+[487] (blank)
+[488] One day's worth of chicken feed.
+[489] One day's worth of cow feed.
+[490] One day's worth of sheep feed.
+[491] One day's worth of pig feed.
+[492] One day's worth of pig feed.
+[493] One day's worth of pig feed.
+[494] Cures an animal's illness.
+[495] -
+[496] -
+[497] -
+[498] -
+[499] -
+[500] -
+[501] -
+[502] -
+[503] Grass found by digging in the mine.@Restores stamina when eaten.
+[504] Grass found by digging in the mine.@Restores stamina when eaten.
+[505] Ore found by digging in the mine.@Almost worthless.
+[506] Ore found by digging in the mine.@Has no use, so it sells very cheap.
+[507] Ore found by digging in the mine.@Has no use, so it sells a little cheap.
+[508] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[509] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[510] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[511] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[512] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[513] Ore found by digging in the mine.@Can be processed at the blacksmith.
+[514] Ore found by digging in the mine.@Used at the blacksmith to upgrade tools.
+[515] Ore found by digging in the mine.@Used at the blacksmith to upgrade tools.
+[516] Ore found by digging in the mine.@Used at the blacksmith to upgrade tools.
+[517] A power stone found by digging in the mine.@Grants a mysterious power.
+[518] A power stone found by digging in the mine.@Grants a mysterious power.
+[519] A power stone found by digging in the mine.@Grants a mysterious power.
+[520] A power stone found by digging in the mine.@Grants a mysterious power.
+[521] A power stone found by digging in the mine.@Unlocks hidden potential.
+[522] A gem found by digging in the mine.@Birthstone for January.
+[523] A gem found by digging in the mine.@Birthstone for February.
+[524] A gem found by digging in the mine.@Birthstone for March.
+[525] A gem found by digging in the mine.@Birthstone for April.
+[526] A gem found by digging in the mine.@Birthstone for May.
+[527] A gem found by digging in the mine.@Birthstone for June.
+[528] A gem found by digging in the mine.@Birthstone for July.
+[529] A gem found by digging in the mine.@Birthstone for August.
+[530] A gem found by digging in the mine.@Birthstone for September.
+[531] A gem found by digging in the mine.@Birthstone for October.
+[532] A gem found by digging in the mine.@Birthstone for November.
+[533] A gem found by digging in the mine.@Birthstone for December.
+[534] A gem found by digging in the mine.@A legendary gem, and very valuable.
+[535] (Spare)
+[536] (Spare)
+[537] (Spare)
+[538] (Spare)
+[539] (Spare)
+[540] (Spare)
+[541] (Spare)
+[542] (Spare)
+[543] (Spare)
+[544] (Spare)
+[545] (Spare)
+[546] (Spare)
+[547] (Spare)
+[548] Crafted from silver.@Perfect as a present.
+[549] Crafted from gold.@Perfect as a present.
+[550] Crafted from platinum.@Perfect as a present.
+[551] Crafted from mithril.@Perfect as a present.
+[552] Crafted from mithril.@Perfect as a present.
+[553] Crafted from mithril.@Perfect as a present.
+[554] Crafted from mithril.@Perfect as a present.
+[555] Crafted from mithril.@Perfect as a present.
+[556] Crafted from adamantite.@Works wonderfully as a present.
+[557] Crafted from orichalcum.@Works wonderfully as a present.
+[558] (end of block)

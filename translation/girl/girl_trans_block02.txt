@@ -1,0 +1,69 @@
+[02] Thanks for your purchase!
+[03] Um, you don't have enough money?
+[04] If there's something you want, just say so!
+[05] Take care♪
+[07] Give it lots of love!
+[08] Okay, I'll keep it for you.
+[10] Oh? There's no room,@so you can't keep any more.
+[12] Oh?@There's already an animal with that name?@Please give it a different one.
+[13] Give it a cute name, okay!
+[15] You don't have any pigs that can be put up for sale?
+[20] Huh, me?@My name's $!@Introducing myself is kind of embarrassing.
+[21] Work is fun!@You have to enjoy everything you do!
+[22] If you don't take a break now and then,@you won't last long at work.
+[23] A ranch with no animals@is lonely, isn't it.  :With pigs and cows around,@it's lively and fun♪
+[24] You have to give animals@lots of love and affection.
+[25] Taking care of the ranch@every day must be hard, right?@Do your best.
+[26] You know, if you dote on animals,@they grow attached to people!@They're so cute♪
+[27] Animals eat every day, so@make sure you feed them every day, okay?
+[28] I'll tell you something useful!@A pig's brand changes@depending on its feed.
+[29] Don't you think the spring wind@feels nice!
+[30] It's hot today!@The animals are thirsty too, poor things.
+[31] Autumn leaves are so pretty, aren't they!  :The whole mountain turns red,@nature's power is amazing.
+[32] Pure white snow is so pretty♪@I don't dislike winter.
+[33] Animals are happy@when you brush them with a high-quality brush!
+[34] It's good to feed acorns@to pigs!
+[35] Cassis jam goes with everything,@so it's handy!
+[36] Did you know that the quality of@milk and eggs changes@depending on how you raise the animals?  :So give them lots of love!
+[37] If you feed pigs herbs,@they grow into fine pigs!
+[38] When spring comes it's warm outside@and the animals are overjoyed!
+[39] Managing animals isn't easy!@But I like it, so it's fine♪
+[40] You can make cheese and butter@from milk.@They're essential for cooking!
+[41] Eggs and milk@can be an important source of income!
+[42] %,@thanks for your hard work as always!@I should follow your example.
+[43] If you have any trouble with animals,@come talk to me!
+[44] I was born in June!@My birthstone is moonstone!@Cool, right♪
+[45] If you raise chickens with care,@they lay golden eggs!@Did you know?
+[46] On a day like this,@a walk outside would feel great♪
+[47] Don't you get worn out@by the summer heat, %?@The animals are worn out by it.
+[48] There are lots of fallen leaves in front of the shop,@so I'm thinking of sweeping them up.  :Winter really feels close now...
+[49] You look busy in winter too!@Thanks for all your hard work in the cold♪
+[50] I was born in June!@My birthstone is moonstone!@Cool, right♪
+[51] What kind of food@do you like, %?  :I'm not good at cooking,@but maybe I'll try making something!
+[52] I often see you,@%,@working hard!
+[53] You know a lot about@all sorts of things, %.@I should study more too!
+[54] I was just wondering@whether you'd come shopping, %!  :I was surprised@when you really came!
+[55] Just talking with you, %,@gives me energy!  :It makes me think@I can do my best tomorrow too.
+[56] I wonder how long it's been@since the day you first came@to the shop, %...?  :It went by in a flash, didn't it.
+[57] You look like you like@kids, %!  :Huh, why do I say that!?  :Now you're making me blush.
+[58] Work is important, but@love is important too.  :Being with someone you like@is happiness...
+[59] In summer, I really want@to go somewhere.  :Staying cooped up at home@would be a waste.
+[60] Good luck with the autumn harvest!  :But don't push yourself@when you're tired!!
+[61] In cold winter,@I want someone beside me...  :Because it's warmer that way!
+[62] (You gave Emilio a "Moonstone" and@proposed!)  :Yeah!@I'm so happy!  :Let's be together forever,@%!
+[63] Sorry...@I still have work, so I'm going back.@Thanks for today.
+[64] I'd like the wedding@you've always dreamed of, %!  :At the wedding, if you offer@eight flowers and a diamond@at the church altar,@happiness will last forever.  :I hope our dream comes true...  :Well then,@I should get back to work!  :%,@I love you♪
+[65] I'd be satisfied just going to the church,@the two of us, and exchanging rings!  :If I'm with you, %,@that's enough to make me happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[66] I'd be satisfied if I could just@report our marriage@to the village chief!  :If I'm with you, %,@that's enough to make me happy!  :Well then,@I should get back to work!  :%,@I love you♪
+[67] %,@I think the pastor@knows a lot about weddings!  :I'm looking forward to our wedding♪
+[68] %,@I heard the rumor!  :I hear you're getting married!
+[69] The wedding is finally here!  :I'm so glad@I met you, %!  :Now, let's begin our wedding!
+[70] I'm so happy!@I love this!@Thanks♪
+[71] Thanks, I'm so happy!
+[72] Thanks!
+[73] ...Oh, thanks.
+[74] Right, let's go!
+[75] Today was fun!@Thanks for inviting me♪
+[76] Thanks for today.@Thanks for inviting me♪
+[77] Thanks for inviting me today.@I wanted to be with you longer.  :Well, I'm going home for today.
+[78] Thanks for inviting me today.@I don't want to part yet...  :But I'll bear it and go home.

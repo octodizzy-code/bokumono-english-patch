@@ -1,0 +1,84 @@
+=== BLOCK 13 (festival and event dialogue: New Year, cherry blossoms, Spring Thanksgiving, Flower Festival, summer festival, barbecue, typhoon day, autumn music festival, harvest festival) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers (^ starts a menu, & separates its options). Honorifics are dropped. Speakers are guessed from style: the chief is an old man, Buzz is gruff, Kaya is a woman, Joy is a boy, and the five girls (Monica, Prim, Partie, Sophia, Myura) answer date invitations in their own voices.
+
+[01] ^Chief&Buzz&Kaya&Joy&Quit
+[02] ^Join now&Don't join now
+[03] ^Accept&Decline
+[04] Happy New Year!@Enjoy the New Year's party!
+[05] %,@I look forward to another year with you.  :Do your best@and become a fine ranch owner.@I'm rooting for you.@Ho ho ho♪
+[06] Let's both work hard this year too!@I won't lose to you, %!
+[07] Happy New Year.@Let's all get along this year too.
+[08] %,@please take care of me again this year!@You always look so cool@when you're working!  :Keep up the good work!
+[09] Today is cherry blossom viewing.@Spring has come, and it's gotten@quite warm outside.
+[10] The beautiful cherry blossoms are out again this year.@Everyone in the village is delighted!
+[11] Cherry blossoms are really beautiful.@I want to become tough@like these cherry trees!
+[12] Every year I look forward to@the cherry blossoms blooming.@I'm grateful they bloomed again this year.
+[13] Why are cherry blossoms@so beautiful...  :Don't you think so too,@%?
+[14] Good morning,@%! Today is the Spring Thanksgiving Festival.  :It's a special day when you give cookies@to girls you like or@girls who always help you.  :Mama prepared some cookies,@so go hand them out♪
+[15] Oh, cookies!@Are they for me?  :Thank you, %!
+[16] This is... for me!?  :Thank you so much...@Um... I'm really happy...
+[17] Oh, this is for me?  :They look so delicious!  :Thanks,@%!
+[18] This is for me...?  :Thank you very much♪@I'll enjoy them♪
+[19] ...?@You're giving me cookies?  :...Hmm.@They look delicious.@Thanks, I'll take them.
+[20] Today is the Flower Festival, held@once every two years!  :Did you bring flowers,@%?
+[21] Oh, you've brought beautiful flowers.  :Look at everyone's flowers too@and enjoy yourself!
+[22] You don't have any flowers right now, do you?  :The Flower Festival is@still going on,@so come again if you have time.
+[23] I love flowers.  :I'd like to see all the flowers in the world!@Ho ho ho!
+[24] Hey, how is it?@Pretty, isn't it, my pride and joy of a flower?  :Your flowers are@pretty too, %!
+[25] Look, see@these beautiful flowers...  :They're like me in my youth.
+[26] The life force of flowers is amazing!  :After all, they stay@in such beautiful bloom@for so long.
+[27] Hello, %.@There's a summer festival in the square.@Won't you join?  :It's fine if you@invite a friend first.
+[28] I see. Let's all@have a lively time today!
+[29] I see. Come by@again if you have time!
+[30] A hot summer has come again this year!@There's delicious food too,@so eat plenty.
+[31] Hey, %!@I've had too much to drink,@and I'm wobbly!
+[32] Festivals are great.@Chatting with everyone is fun.
+[33] Oh, %!  :I can't drink alcohol yet,@so I'm having vegetable juice.@It's good for you too!
+[34] Really!? You're inviting me?  :Hey, %,@let's go quickly♪
+[35] Eh... to the summer festival, with me?  :It sounds kind of fun.@Please take care of me.
+[36] Huh, you want to go with me?  :Well, a summer festival sounds fun...@Okay, let's go! I'm looking forward to it!
+[37] The summer festival...?  :...I don't often go to@festivals...  :But it sounds interesting!@Shall we go♪
+[38] To the summer festival with me?  :I still have work left,@but I don't really mind.  :...If we're going, hurry up.
+[39] Oh, %.@Did you bring a girlfriend?  :Enjoy yourselves together!
+[40] Today was really fun!@Thanks for inviting me!
+[41] Um...  :Thank you for today...  :Um...@If it's not a bother...@please invite me again...
+[42] Today was fun!@Thanks for inviting me!  :Well then, see you!
+[43] %,@festivals are very fun.  :Thank you for@inviting me today♪
+[44] Phew... a summer festival...  :Well, it was kind of fun, I guess.@Well then, see you...
+[45] Speaking of summer events,@it's a barbecue!  :Everyone is waiting in the square.@You'll enjoy it, of course?
+[46] All right!@Let's all have a lively time today!
+[47] I see. If you have time,@come by again.
+[48] A barbecue with everyone together@is truly the best.@Ho ho ho!
+[49] Eat plenty!@Don't be shy!
+[50] Oh, %,@you came too?@Eat heartily!
+[51] A barbecue with everyone@is so much fun!@I could do it every day!
+[52] Ah!@Is today the barbecue party?  :Let's go quickly!@It looks like so much fun!
+[53] A barbecue with everyone in the village...?  :Um... is it okay for me to come?@How should I put it... um...  :I'm... happy!
+[54] Oh, a barbecue party, huh.@Sounds like fun!  :Actually, I was hungry!@Come on, hurry up!
+[55] To a barbecue party with me?  :I'm honored by the invitation♪@Now, %!@Let's hurry♪
+[56] Hmm...@so you came to invite me@to the barbecue party?  :Honestly... say so sooner.@Okay, let's hurry.
+[57] Oh, %.@Did you bring a girlfriend?  :Enjoy yourselves together!
+[58] Phew!@The barbecue was so good,@I ate so much!  :Of course@you'll invite me again!@Thanks for today!
+[59] Um...@The barbecue was delicious.@I had a lot of fun...  :Um...@If it's not a bother...@please invite me again...
+[60] The barbecue was fun.@It was so delicious too!  :%,@invite me again!@Thanks for today!
+[61] Meals like this@are nice now and then.  :%,@did you enjoy it with me?@Please invite me again♪
+[62] Well, the barbecue@was good.@I'm full too.  :I'll at least say thanks@for the invitation.@...Well, see you.
+[63] There's a typhoon today, so you can't go outside.@I'm worried about the farm and the flower garden...
+[64] Today we're holding the annual@autumn music festival.  :Everyone has already gathered.@Come now, %,@let's enjoy it together.
+[65] All right, it's decided!@Now, listen to the performance from the front!
+[66] I see. If you have time,@come by again!
+[67] Everyone played wonderfully.@Let's enjoy it again next year too!
+[68] You came at just the right time.@We're holding the harvest festival now.  :We thought we'd all have hot pot.  :We asked everyone to bring@autumn ingredients.
+[69] Oh...?@You've brought delicious-looking ingredients.  :Now, let's all eat.
+[70] You don't have any right now, do you?  :The hot pot hasn't started yet,@so come back if you have time.
+[71] I like autumn ingredients@the best.@It's the season when food tastes great.
+[72] The vegetables from your farm, %,@are the most delicious!@Vegetables full of love taste different!
+[73] Hot pot parties are fun.@I'm thankful for the autumn ingredients.
+[74] Hey, %!@Why are autumn ingredients so@delicious?  :Maybe it's the difference in temperature between the seasons...
+[75] Today, everyone is praying@for a good harvest.  :We offer crops to the gods@and wish for a good harvest next year.
+[76] Hm... it seems you've brought some.@Now, make your offering@and pray for a good harvest.
+[77] You don't have any right now, do you?@Everyone hasn't gathered yet,@so come again if you have time.
+[78] Now we can look forward to a good harvest next year!@Ho ho ho!
+[79] %,@did you make an offering?@I'm expecting a good harvest next year too!
+[80] With you, %,@a good harvest is certain.@Your daily effort is on another level.
+[81] (end of block)

@@ -1,0 +1,82 @@
+=== BLOCK 00 (shopkeeper, female) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, $ = her own name. The honorific after the player name (kun) is dropped.
+
+[01] Welcome!@Please take your time and have a look around♪
+[02] Thank you very much!@Would you like anything else?
+[03] ...Hm?@You don't have enough money.
+[04] Is there anything else I can get you?
+[05] Please come again!
+[06] I'm sorry, we're@out of stock right now.
+[07] (Spare) This is a placeholder message for@when this animal is bought.
+[08] (Spare) This is a placeholder message for@when this animal is sold.
+[09] (Spare) This is a placeholder message for@when selling this animal is canceled.
+[10] (Spare) This is a placeholder message for@when this barn is full.
+[11] (Spare) This is a placeholder message for@when selling this animal fails.
+[12] (Spare) This is a placeholder message for@when there is a duplicate-name animal error.
+[13] (Spare) This is a placeholder message for@when there is a no-name animal error.
+[14] Oh, that's right.@These are leftovers, but@would you like to take some?
+[15] [sentence ending: "...is what it is"]
+[16] [sentence ending: "...it is!"]
+[17] [sentence ending: "...I will!"]
+[18] [sentence ending: "...I will, you know"]
+[19] [sentence ending: "...shall I?"]
+[20] Oh! Nice to meet you!@My name is $!  :And you're %, right.@Nice to meet you!
+[21] Thank you for all your hard work every day!
+[22] Have you gotten used to village life?
+[23] Hey, I'll tell you something useful!@Crops grow much better if you use fertilizer!
+[24] Vegetables, fruit, flowers,@please take good care of them all!
+[25] Hey hey! %!@Let me tell you something useful!  :Crops are roughly divided into@six types, root vegetables, leafy greens,@fruiting vegetables, herbs, medicinal herbs, and flowers!
+[26] %,@you're working hard again today!@Don't push yourself too much!
+[27] If you upgrade to the amazing watering can,@you can water a wide area!@It's super handy!
+[28] Upgrading your tools level makes@farm work easier!  :Oh, and tool levels can be@raised at the blacksmith!
+[29] Phew, spring breezes@feel so nice♪
+[30] It's summer, huh.@It's really hot again today...
+[31] It's finally getting cooler!
+[32] Brr, it's cold...@It's so cold today, isn't it...
+[33] Hey, %!@Do you like kids?  :I just love them!
+[34] You know, I really love@Eight Treasure Stir-fry.
+[35] %'s flower garden...@I'd like to see it sometime!  :Looking at flowers@makes me so happy.
+[36] I go for walks a lot, and@sometimes I see you@working, %!
+[37] When you're tired,@look at me and cheer up!@...Hm? You thought it wouldn't work, didn't you!
+[38] It's spring already.@Spring makes me want to go out♪
+[39] Hey, are you growing summer vegetables?@They're so delicious!
+[40] When you think of autumn appetites,@you want delicious food, don't you!
+[41] Some crops grow well even in winter,@so keep working hard on the farm in winter too!
+[42] Hey hey! I was born in January!@My birthstone is garnet!@That sparkle suits me perfectly!
+[43] Is anything troubling you?@For you, %,@I'll listen to anything!
+[44] Hey, %.@Do you think I'm cute?  :Ah! You don't have to say it,@I already know the answer! I am cute!
+[45] I'd love to see@your farm, %!  :Show me someday, okay♪
+[46] You really put your heart into the farm in spring!
+[47] Ugh, so hot again today...@I'm bad with heat,@so I lose all motivation...
+[48] I wonder why... Autumn makes you@feel kind of lonely, doesn't it...
+[49] The year is almost over.@I wish spring would hurry up...
+[50] Listen! You, %,@have to come every day!  :Why, you ask???@Because I'm waiting for you, of course!
+[51] Honestly! You're late!@If you don't come soon,@I get lonely!
+[52] Aww...@I want to talk more...@Maybe I'll just close the shop...
+[53] When will you come next?@I get lonely, so come every day!
+[54] Hey hey! I was born in January!@My birthstone is garnet!@That sparkle suits me perfectly!
+[55] I'd like to have a nice long talk.@Your stories, %,@are so fun!
+[56] I'd like to keep talking, but@you have to get back to work...?  :Hmm, what a shame...@But it can't be helped!
+[57] Hehehe♪@This is fun♪
+[58] It's spring♪@It's gotten warm outside, so@I'd love to go out♪  :Ah, if you're busy, that's okay!
+[59] I want to set off fireworks! Fireworks!@Summer means fireworks, right?@I think it'd be so much fun!
+[60] Being alone in this season is lonely...@I wish someone would play with me.
+[61] Winter is cold, but@when you're with someone you like,@the cold just flies away, right!  :Don't you think so?
+[62] (You gave Monica a "Garnet" and@proposed!)  :Really!?@I'm so happy!!  :I love you, %!@Please make me happy♪
+[63] Ah... I'm sorry...@Um... it's a bit too soon, or...@I'm not ready yet...!  :Ah, I'm busy with work!@I should get back to the shop now!
+[64] You know, there's a wedding@I've always dreamed of!  :It's a village legend, but@at the wedding, if you offer@eight flowers and an eternally shining stone@at the church altar,@happiness will last forever!  :I hope you'll make that come true, %...  :I have to get back to work now!@I love you, %♪
+[65] My dream is for the two of us to go@to the church and exchange rings!@I hope you'll make it come true,@%...  :I have to get back to work now!@I love you, %♪
+[66] I'd be happy just to report@our marriage to the village chief!  :As long as I'm with you, %,@I'm happy!  :I have to get back to work now!@I love you, %♪
+[67] %,@I think the pastor knows@a lot about marriage!
+[68] %,@I heard you're getting married!@Congratulations!
+[69] The wedding is finally here...!@I'm so glad I met you, %!  :Hey! Let's get started already!!
+[70] Is this for me!?@I'm so happy! Thank you!
+[71] Yay! Thank you!@I'll gladly take it!
+[72] Yay! Thank you♪
+[73] ...Huh, for me?  :...Th-thank you...
+[74] Yay! Let's go right now!
+[75] Today was fun♪@Thank you for inviting me♪
+[76] Today was fun♪@Let's go on another date♪
+[77] I wanted to keep going on our date.@Let's go on another date!
+[78] Already time to say goodbye...@I wish we could be together@forever...
+[79] (end of block)

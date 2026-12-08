@@ -1,0 +1,35 @@
+[02] ^Join now&Don't join now
+[03] ^Accept&Decline
+[08] %,@please take care of me this year too!  :You always look so cool@when you're working!  :Keep up the good work!
+[14] Good morning,@%!@Today is the Spring Thanksgiving Festival.  :It's a special day when you give chocolate@to a boy you like or@a boy who always helps you.  :Mama prepared some chocolate,@so go hand it out♪
+[15] Oh, that chocolate@looks super tasty!@Is that for me?  :Thanks, %!@I'll enjoy it, you bet!
+[16] You're giving me chocolate?  :As expected, a kind and cute girl@is the best!@I'm really happy,@%!
+[17] Whoa, that chocolate@looks super tasty!@It's almost too good@for me to eat!  :I'm so incredibly happy♪
+[18] Chocolate for someone like me!?  :You, %,@are so kind♪
+[19] Hm? Making chocolate for me@shows you've got a cute side.  :Heh... I'll gladly accept it.
+[27] Hello,@%.@There's a summer festival in the square.@Won't you join us?  :It's fine@if you invite a friend first.
+[33] Oh!@%!  :I can't drink alcohol yet,@so I'm having vegetable juice.@It's good for you too!
+[34] Really!?@You're inviting me?@I'm super happy!  :All right! I'll have fun today!
+[35] I see! The summer festival is today!  :With you, %,@the other boys will@be jealous♪@Now, let's go together♪
+[36] I wanted to go to the festival too!@It sounds super fun♪  :I'm looking forward to the festival@with you, %!
+[37] I'm not good in crowds,@so I don't usually go to festivals...  :But with you, %,@maybe I'll go♪
+[38] I still have work left,@but I'll go.  :With you, %,@I don't mind going.
+[39] Oh, %.@Did you bring a boyfriend?  :Enjoy yourselves together!
+[40] Today was super fun!@Invite me again!!
+[41] I'm glad I could make@good memories with you, %♪  :I'd be happy if you invited me again!
+[42] Going to the festival@with you, %,@was super fun!  :Then let's go again@next year too♪
+[43] Festivals are so much fun!  :It's fun because@I'm with you, %♪@Thanks for inviting me today!
+[44] A summer festival isn't bad at all.@It was fun being with you.  :%,@thanks for inviting me!@Well, I'm heading home.
+[52] Of all the village events,@I look forward to the@barbecue the most!  :%,@let's hurry!@The food will run out!
+[53] If a cute girl like you, %,@invites me,@I'll gladly go!  :Oh, want to go holding hands?  :Ahaha!@Just kidding!
+[54] Seriously!?@That sounds great!@A barbecue party!  :%,@let's have lots of fun!@Actually, I was hungry!@Ahaha!!
+[55] Eh, with you, %?@With me...?  :N-no!@It's not that I don't want to go!  :I'm nervous...@But I'm really happy...
+[56] Is today the barbecue party?@I didn't know.  :You want to go,@don't you, %?@I wanted to go too.  :...What's wrong?@Spacing out.@Come on, hurry up.
+[57] Oh, %.@Did you bring a boyfriend?  :Enjoy yourselves together!
+[58] Burp...@Oh, sorry...  :I ate my favorite barbecue@to the limit...  :%,@aren't you stuffed too?@I can't eat anymore...  :Invite me again@if anything comes up♪@It was fun!
+[59] The barbecue was delicious,@and talking with you, %,@was really fun!  :If anything comes up again,@be sure to invite me!@Well then, see you!
+[60] Did you eat a lot, %?  :I ate way too much!@It was so delicious!  :%,@invite me again next year!@Thanks for today!!
+[61] Today was really fun!@I don't have many experiences@like this...  :I wonder if you,@%, had fun with someone like me...  :Oh... um...@I'd be happy if you invited me@to play again...
+[62] Today it was fun@playing together.  :Let's play again@when we have time...@Well...
+[65] All right, it's decided!@Now, listen to the performance@from the front row!
+[68] You came at just the right time.@We're holding the harvest festival now.  :I thought we'd all have hot pot.  :We asked everyone to bring@autumn ingredients.

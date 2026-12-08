@@ -1,0 +1,81 @@
+=== BLOCK 20 (date scenes: Partie 01 to 10, Sophia 11 to 40, Myura 41 to 70; follows on from block 19) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers. Honorifics are dropped. Line 01 answers the question Partie asks at the end of block 19.
+
+[01] ^Leave it to me!&Let's wait and see
+[02] Really!?@You're surprisingly reliable!  :Thanks for listening to me!
+[03] Y-yes, right!@Maybe I'll watch a bit longer...  :Thanks for listening to me!
+[04] Ahh, that was fun♪@Invite me again!@Well, see you tomorrow!
+[05] I was waiting for that invitation!@Let's hurry and close the shop♪
+[06] Hey hey, %,@you came to the shop today@wanting to see me again, didn't you?  :And even while working on the ranch,@weren't you thinking "I wonder what Partie@is doing"?
+[07] ^I wanted to see you!&I wanted to be with you!
+[08] I get it! I get that feeling!@With a cute girl like this in the shop,@anyone would think so!  :Wait, did you really think that?
+[09] Wha! Hey!@If you say that,@I get embarrassed!  :Actually, I was the one thinking that!
+[10] Ahh, it's this late already.@I wanted to talk more.  :Oh, right, %!@Hurry up and say you like me!@I've been waiting this whole time!@Honestly!
+[11] A date with me?@I'd be glad to accompany you♪
+[12] I saw a book called "The Power of Nature",@and nature is important, isn't it.
+[13] ^Let's value nature!&You're a studious one!
+[14] That's right.@It's indispensable to human life.
+[15] Not at all.@I simply love books♪
+[16] %,@today was fun♪@Let's do our best tomorrow too♪
+[17] Yes, I'm in your care♪@The library is closed today anyway!
+[18] You know, %.@I've started a diary!  :Lately,@has anything@interesting happened to you, %?
+[19] ^A story about Joy&A story about Kaya
+[20] Oh, do you see Joy often?@Joy is a walking encyclopedia,@so he probably knows all sorts of things♪
+[21] Oh, a story about Kaya?@Kaya is always full of energy,@and such a fun person♪
+[22] %,@today was fun♪@Let's do our best tomorrow too♪
+[23] Yes, I'm in your care♪@The library is closed today anyway!
+[24] Um... may I ask a question?  :%,@besides the ranch,@what are you interested in?
+[25] ^I like cooking&I like the mine
+[26] You like cooking,@how wonderful!@I respect people@who can cook!
+[27] Oh, the mine?@It's like a treasure hunt, isn't it!@It must be interesting!
+[28] %,@today was fun♪@Let's do our best tomorrow too♪
+[29] Yes, I'm in your care♪@The library is closed today anyway!
+[30] I brought some recommended books@I wanted you to read, %.  :There are two,@which do you prefer?
+[31] ^Ultimate Hero Legend&A Romance Tale, Suddenly...
+[32] %!@You have a good eye!@The hero is so wonderful!
+[33] %!@Good taste!@This one is very moving!@I can't stop crying!@Sniffle...
+[34] %,@today was fun♪@Let's do our best tomorrow too♪
+[35] I've been waiting!@Come, let's hurry!@I'm looking forward to it♪
+[36] I don't go out much, but@with you, %,@going out is so fun!  :When I'm with you,@I lose track of time...
+[37] ^I'm glad I asked&I'm having fun too
+[38] Maybe because I always only read books,@going outside is so refreshing.@Reading under the sky is lovely too♪
+[39] I'm very glad@you say that.  :I'd be happy if I could@keep listening to your stories, %,@forever...
+[40] %,@today was fun♪@Will you invite me again?  :...Um... I...  :I can't help but like you!@...Excuse me!
+[41] Hmph...@a date with me, huh...@You're quite an odd one...  :...Fine.@I'll close the shop.
+[42] So, what will you talk to me about?@No pointless stories, please?
+[43] ^Brag&Ask about blacksmithing
+[44] ...Are you stupid?
+[45] ...Even if I told you,@you wouldn't understand.
+[46] This is a date...?@...How boring.  :Well, I'm going back to work.
+[47] Hmph...@a date with me, huh...@I'm boring, you know?  :...Oh well.@I'll close the shop.
+[48] So, what will you talk to me about?@No weird stories, please?
+[49] ^Talk about Joy&Ask what she thinks of me
+[50] ...Huh, is that so.
+[51] ...I don't really understand.
+[52] Well, it killed some time.@I'm going back to work.
+[53] ............  :...Fine.
+[54] ...So, what is it?@I'll hear you out for now.
+[55] ^Talk about the ranch&Ask about blacksmithing
+[56] Huh... ranch work is hard, isn't it.@Not that it matters to me.
+[57] Blacksmithing is all about skill.@Well, you wouldn't understand.
+[58] Well, I got to kill some time.@...Dates aren't so bad.
+[59] ............  :...I'll go.
+[60] ...What will you tell me?@It's at least a little interesting, right?
+[61] ^Ask what she thinks of me&Ask about ore
+[62] ...Right... I'm a little interested.
+[63] ...Ore? I'm a blacksmith, you know?@I know everything about it.
+[64] ...Hey... thanks for today.@Don't get the wrong idea, okay?@I'm not actually grateful.
+[65] ............  :...Yes.
+[66] ...Talking is fine, but@just being with you@seems to make me happy.
+[67] ^I'm happy too!&I want to hear you talk!
+[68] I'm bad at talking to people.@It's not that it's boring, okay.  :...It's really fun.@...And I'm happy too...
+[69] My story?  :...Sorry, I'm bad at that.@Really sorry.
+[70] ...It's this late already...@It was fun, thanks.  :I wanted to be with you longer...@Bye...
+[71] You can now propose!!
+[72] (end of block)
+
+NOTES
+- Lines 41 to 46, 47 to 52 and 53 to 59 are three different Myura date scenes, each starting with her grudging acceptance, and 60 to 70 is a fourth that ends in her warming up. The first three end the date with her going back to work, which fits her guarded character.
+- Line 53 and 59 and 65 are Myura's short silences followed by a reluctant "yes", as "............" then ":...Fine." I kept the dots.
+- Line 71 is the system message that appears when affection is high enough to propose.
+- Sophia's choices in line 31, "Ultimate Hero Legend" and "A Romance Tale, Suddenly...", are guesses at the book titles from the Japanese 「とびっきり英雄伝説」 and 「恋愛物語は突然に…」.

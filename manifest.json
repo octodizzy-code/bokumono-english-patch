@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "files": [
+  {
+   "path": "bokumono_LifeAndLove_Data/Managed/Assembly-CSharp.dll",
+   "type": "raw",
+   "orig_sha256": "de9bd4de3a2fef4c0d1389cb87108160aaee7a0ac3591e680801048e47724b28",
+   "new_sha256": "c68e03b398d4aad507d1a6543a05f947a4394cb6e1fc0ada9589fc8f045d92af",
+   "patch": "patches/Assembly-CSharp.dll.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/achiveui-guide_assets_all_6b2bb3f8ebba1eef4fc0241b4b2e91a3.bundle",
+   "type": "bundle",
+   "orig_sha256": "c3f00e0ecd8463d2b8b1d3c355c8a90eb42daa4690ad49531b720dd2d1056316",
+   "orig_data_sha256": "612586900d2517a23e96f91ae5039d5498b10e0201e97e82e550b81d66e25d29",
+   "new_data_sha256": "a341615e213bf5d3b3a4198173ec8e1a2b29f2fcffa0554a78b403cfb9da2c39",
+   "new_data_crc32": 4096435171,
+   "nodes": [
+    [
+     0,
+     9526008,
+     4,
+     "CAB-77e7cb9f606f833056d91f4d48db5e1e"
+    ],
+    [
+     9526008,
+     9404160,
+     0,
+     "CAB-77e7cb9f606f833056d91f4d48db5e1e.resS"
+    ]
+   ],
+   "patch": "patches/achiveui-guide_assets_all_6b2bb3f8ebba1eef4fc0241b4b2e91a3.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/achiveui-title_assets_all_d24a2e88a2a49a64305f83784aff072f.bundle",
+   "type": "bundle",
+   "orig_sha256": "fffe132c3b13d68669e256c2f3477df3feafc8aceaf69f6d9bdc8c251265f543",
+   "orig_data_sha256": "06a1f0d1308ee98b719549a2ae9a494a7dd6a7ed053e402c0930127bf7626709",
+   "new_data_sha256": "9b8c9bb7314eabefc5b698f93c85f8433b7d2e193ff2437102c3358c517f93fc",
+   "new_data_crc32": 866058966,
+   "nodes": [
+    [
+     0,
+     280800,
+     4,
+     "CAB-cec93d9cac751802eb6287fc05eb6cb3"
+    ],
+    [
+     280800,
+     6455984,
+     0,
+     "CAB-cec93d9cac751802eb6287fc05eb6cb3.resS"
+    ]
+   ],
+   "patch": "patches/achiveui-title_assets_all_d24a2e88a2a49a64305f83784aff072f.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/achiveui_assets_all_68ce15be6291b4205098c4406ac62ceb.bundle",
+   "type": "bundle",
+   "orig_sha256": "6b680ee42f8785fde9866b8bfcdb070e2f58d0c56cdcdd53c0d8265f6f06d55b",
+   "orig_data_sha256": "c44b12675741ae4734ee1131ecb9fef7311ba92232bd9e70bef69b20a116bedb",
+   "new_data_sha256": "2f0127818eda82f99bee3d8d5b43aec3523f5d03ec0731074ba5cf0afa394ff7",
+   "new_data_crc32": 3155161873,
+   "nodes": [
+    [
+     0,
+     8880,
+     4,
+     "CAB-bd65221b3103d80165be58d80a083911"
+    ]
+   ],
+   "patch": "patches/achiveui_assets_all_68ce15be6291b4205098c4406ac62ceb.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/data_assets_all_33631d4eeaae82928a0cd6f535a01876.bundle",
+   "type": "bundle",
+   "orig_sha256": "f82e8429ae512758774d52abc8fc9fc7557e681512ada726d2a3a4226a6e391f",
+   "orig_data_sha256": "f5bbb5addcf5a745c327df6563c38cfdb6f06c8e6e4fefbb0a3d7263d8a0536e",
+   "new_data_sha256": "da7098f29174c0fe810d57a993d64f61b91d85a21457f3aa4953e6cd973f275c",
+   "new_data_crc32": 3677112551,
+   "nodes": [
+    [
+     0,
+     3896,
+     4,
+     "CAB-30767c4090cf56136259bebb319b93fe"
+    ]
+   ],
+   "patch": "patches/data_assets_all_33631d4eeaae82928a0cd6f535a01876.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/image_assets_all_083cec2b483c121d70fa69f60c430f12.bundle",
+   "type": "bundle",
+   "orig_sha256": "80968d9ca7e3687d004b666b262318be75ccd25e70730f2cab50875d44e3f1f7",
+   "orig_data_sha256": "ed2f9b93138b7ac6a731b69a5b08776933e6dd0cc360d6b1772e8d5ef30ec70f",
+   "new_data_sha256": "ad44fbc9342e524411b77ae0dbd862d3b005d66352bca0bb0c0c6bfe82da264c",
+   "new_data_crc32": 2520156850,
+   "nodes": [
+    [
+     0,
+     431960,
+     4,
+     "CAB-a17659525bd310d565331d6c3fdb34d7"
+    ],
+    [
+     431960,
+     4011920,
+     0,
+     "CAB-a17659525bd310d565331d6c3fdb34d7.resS"
+    ]
+   ],
+   "patch": "patches/image_assets_all_083cec2b483c121d70fa69f60c430f12.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/prefab-characterinput.prefab_assets_all_d486ee44ee3154ab03a57ea753e904f2.bundle",
+   "type": "bundle",
+   "orig_sha256": "5a48f4b6c11235a38db8ff13ec60a2ecf4771291a251e8327d936f57469cd602",
+   "orig_data_sha256": "39fbf1b94b1aec97e1363708a684e758f34dc7768311a9e8974c2d447dd36a41",
+   "new_data_sha256": "688972552ce60e1e5f75fc23641beb38de02a46c43304579e68c70e9db914604",
+   "new_data_crc32": 1905184378,
+   "nodes": [
+    [
+     0,
+     75056,
+     4,
+     "CAB-c3e37f1b0d8d7c2e8579e8301205028c"
+    ],
+    [
+     75056,
+     5472,
+     0,
+     "CAB-c3e37f1b0d8d7c2e8579e8301205028c.resS"
+    ]
+   ],
+   "patch": "patches/prefab-characterinput.prefab_assets_all_d486ee44ee3154ab03a57ea753e904f2.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/prefab-setting.prefab_assets_all_102a463b56b84937732e586e24944c92.bundle",
+   "type": "bundle",
+   "orig_sha256": "e03b062933b09aa380e4bd8b1902a71e5abc891504e4b815e61eedb23836d562",
+   "orig_data_sha256": "385fe260d2ec960254d9a5e31452769ae3674f2e52048bc92dc6938dbb2aaf70",
+   "new_data_sha256": "8e1890d4282effb24d60b58d686e81fb5b5ebd7883d43ff95a1c86ee78658b01",
+   "new_data_crc32": 3871324500,
+   "nodes": [
+    [
+     0,
+     93408,
+     4,
+     "CAB-4a07826c977752574a4bbcbaa3e13896"
+    ]
+   ],
+   "patch": "patches/prefab-setting.prefab_assets_all_102a463b56b84937732e586e24944c92.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/prefab-title.prefab_assets_all_d2b0ca384bc8ca2525cb0ae1c5f28220.bundle",
+   "type": "bundle",
+   "orig_sha256": "f8c21592df09a929532d2c9226b203da04d198776e2227c1d4877862eae3a9dc",
+   "orig_data_sha256": "95e1771124c7010f2cd93bada5756bec915354dc275376b3bed2aa207e5d737d",
+   "new_data_sha256": "4034c1e8dbaaf5c4e59aeb257cab1ff6e6c04242ac3c4df510cb1d8cd4f68652",
+   "new_data_crc32": 3026069681,
+   "nodes": [
+    [
+     0,
+     63248,
+     4,
+     "CAB-48645469b62006ebea77ad6331498175"
+    ]
+   ],
+   "patch": "patches/prefab-title.prefab_assets_all_d2b0ca384bc8ca2525cb0ae1c5f28220.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/prefab-window.prefab_assets_all_aa74e202c06a50c82ec72648bd59b217.bundle",
+   "type": "bundle",
+   "orig_sha256": "8214c6d3a163450fb481208feb51c66e7793f4cf5b381ef3aa2c98d8c376ab5b",
+   "orig_data_sha256": "a4ba82460d9ee2ff802e3aa5131a8f161614a6069659e1db89aa1ab741232deb",
+   "new_data_sha256": "29f80733c72cdcb2c2195ff60e847a1d04aa00caff852a1590e0a1b208da83d2",
+   "new_data_crc32": 2700391335,
+   "nodes": [
+    [
+     0,
+     58312,
+     4,
+     "CAB-15ebb53ac09640eaddd8f454bb20b92d"
+    ]
+   ],
+   "patch": "patches/prefab-window.prefab_assets_all_aa74e202c06a50c82ec72648bd59b217.bundle.bsdiff"
+  },
+  {
+   "path": "bokumono_LifeAndLove_Data/StreamingAssets/aa/StandaloneWindows64/scratchpad_assets_all_0cfb0a3beebca203a877966a196363c2.bundle",
+   "type": "bundle",
+   "orig_sha256": "adf76c70bb8cfbeed6d0f985e6e3fc84c438a9363acdb1b9498b91e46898a703",
+   "orig_data_sha256": "cad8f758f9d4e836e2e4ac495386004739f0a4a87cd1b3874841e98b100f2790",
+   "new_data_sha256": "b4b9c3df37d1d6aa3d7e4a59dffe0ead90ab65d9254cace8ae9d3afa5f31e59d",
+   "new_data_crc32": 2375068849,
+   "nodes": [
+    [
+     0,
+     1445144,
+     4,
+     "CAB-97233fa48e12d6fccd32da6384c57400"
+    ]
+   ],
+   "patch": "patches/scratchpad_assets_all_0cfb0a3beebca203a877966a196363c2.bundle.bsdiff"
+  }
+ ]
+}

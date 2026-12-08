@@ -1,0 +1,91 @@
+=== BLOCK 19 (date scenes: Monica 01 to 30, Prim 31 to 60, Partie 61 to 80) ===
+Codes kept as in the original: @ = line break, : = text page break, % = player name, ^ and & = menu markers. Honorifics are dropped. Each girl has several short date scenes, and each scene is a run of lines: she accepts, you pick a choice, she answers, and she says goodbye. Several goodbye lines repeat on purpose (for example lines 06, 12, 18 and 24 are the same for Monica), and I kept them identical. Partie's scene at line 80 continues into block 20.
+
+[01] Really!? I'm so happy you invited me, %!@Then let's go right now!
+[02] A walk, just the two of us, feels so fresh!@It feels really nice♪
+[03] ^I'm glad I asked!&Dates are embarrassing!
+[04] You're the only one@who invites me, %,@so I'm really happy♪
+[05] Yeah... a little...@But it's really fun! Hehe♪
+[06] Thank you for inviting me today!@Let's do our best tomorrow too!
+[07] That's right!@The shop is closing time anyway,@so let's go on that date♪
+[08] Ranch work@looks really hard.@I watch you every day♪
+[09] ^I still have plenty of energy!&I like my work!
+[10] Do you really? Don't overdo it!
+[11] That's right!@If you like the work, you can do your best!
+[12] Thank you for inviting me today!@Let's do our best tomorrow too!
+[13] A date right now?@It's about break time, so I'm fine!@Come on! Let's go!
+[14] Hey, %,@what type of girl do you like?@Everyone has an ideal, right?
+[15] ^A funny girl!&A homey girl!
+[16] Oh! I see!@Someone fun to be with is good, right!@You're funny too, %♪
+[17] Oh, I see!@A girl who's good at cooking, huh...@You'd want to eat delicious food, wouldn't you♪
+[18] Thank you for inviting me today!@Let's do our best tomorrow too!
+[19] Yay! I'm going on a date!@I'd been wanting to go on a date!@Is this telepathy!
+[20] Hey, %,@are you friends with@Buzz and Joy too?
+[21] ^We're all friends!&We're friends with both of them!
+[22] Everyone being friends is nice!@I want to become friends@with you even more, %...  :Oh! Never mind that!
+[23] That's right!@You look like you get along!
+[24] Oh, it's this late already...@Thank you for inviting me today!@Let's do our best tomorrow too!
+[25] Yes yes! I want to go!@Dates with you, %,@are my favorite♪
+[26] Hey, %, even though@ranch work is so busy,@you invited me on a date.@Was that okay?
+[27] ^It's fine!&Seeing you gives me strength!
+[28] I see! Good!@I was worried it was a bother!@When I look at you, %,@I feel like "I'll do my best!"@too♪
+[29] Eh... if you, %...@say that, I'm happy...  :Oh, you know! I can@do my best at work too@because I met you, %!
+[30] Oh! It's this late already...@I wanted to stay together longer...  :Today was really fun!@Thank you for inviting me!@%! I love you!
+[31] ...Y-yes!@Please take care of me...!
+[32] Um... walking@feels nice, doesn't it...!
+[33] ^The wind feels nice&The scenery is pretty too
+[34] ...Y-yes!@It feels nice...!
+[35] ...Y-yes!@The scenery of this village... I love it...!
+[36] ...Um!  :Today was fun...!@Thank you for@inviting me...!
+[37] ...Y-yes!@It's just break time,@so please take care of me...!
+[38] Yesterday, work was busy,@so I worked all night...@Staying up all night isn't good, is it...
+[39] ^Don't overdo it!&Take care of your health!
+[40] ...Yes, I'm somehow okay...@Thank you for worrying.
+[41] Thank you for worrying.@%, don't overdo it either,@and take care of your health.
+[42] ...Um!  :Today was fun...!@Thank you for@inviting me...!
+[43] A-a date...!@Um... I wanted to go too, so@please take care of me...!
+[44] ...Um, %,@are you friends with@the girls in the village...?@...Oh, no, that is...@how should I put it...
+[45] ^We all get along!&We're all friends!
+[46] %, you're funny,@so that's how you can get close to people...@I'm jealous...
+[47] Having lots of friends@means you're trusted that much.@I'm jealous...
+[48] ...Um!  :Today was fun...!@Thank you for@inviting me...!
+[49] ...Y-yes!@The shop is done for the day,@so please take care of me...!
+[50] ...Your mother, %...@seems very kind...@I see her often.
+[51] ^Do you think so?&Actually she's scary!
+[52] She is...!@And she's good at cooking too,@she's famous in the village...!
+[53] Eh! Is that so...!@She looks beautiful and kind,@so it's unexpected♪
+[54] ...Um!  :Today was fun...!@Thank you for@inviting me...!
+[55] Yes...! I'll definitely go...!  :I-I...!@I was waiting for a date invitation...!
+[56] I love walking.@When I'm sad or worried,@a walk cheers me up...!  :%,@do you like walks?
+[57] ^Good for a change of pace!&It's fun because we're together!
+[58] That's right...!@Walking is the thing for a change of pace...!
+[59] ...Eh!?@W-what...!  :...I'm... happy...@If it's me... I'm... um... even every day...  :I'm getting kind of embarrassed...!
+[60] ...Oh, it's this late already...!@How should I say it... happy times@pass so quickly...  :Thank you for inviting me today!  :...I... um...@%,@I love you...!
+[61] Huh, a date with me?@Sure, I'll get ready now!
+[62] Hey, %,@do you go to the village chief's house much?  :I go sometimes too!
+[63] ^I go often&I go when I'm free
+[64] Oh, you go often.@Everyone's always there!@The talk is fun and it gets lively!
+[65] I see, you look busy.@When I'm tired,@I go to get energy from everyone!
+[66] Ahh, that was fun♪@Invite me again!@Well, see you tomorrow!
+[67] Yeah... sure!@I want some fresh air anyway,@so I'll close the shop for a bit!
+[68] Hey, %,@do you like animals?
+[69] ^Of course!&Not at all!
+[70] I knew it! They're cute!@Pet them lots, okay!@The animals will be happy♪
+[71] Eh!? Are you serious!?@That's so strange, really strange.@Then I'll@make you like them!@Be prepared!
+[72] Ahh, that was fun♪@Invite me again!@Well, see you tomorrow!
+[73] Sure!@I was just in the mood for a walk!@I'll close the shop for a bit!
+[74] %, what's@the most fun thing@about ranch work?
+[75] ^Feeding the animals!&Digging in the mine!!
+[76] I knew it!@Feeding the animals@is the most fun for me too!
+[77] Huh...? The mine...?  :That's not ranch work, is it?@You silly ahaha!
+[78] Ahh, that was fun♪@Invite me again!@Well, see you tomorrow!
+[79] Oh! I want to go on a date!@I'll take a break from the shop for a bit!
+[80] Hey, %.@I have something troubling me right now...@Of course you'll listen, right?  :You see, our chickens@stopped laying eggs.@I wonder what's wrong...
+[81] (end of block)
+
+NOTES
+- The first twelve scenes (lines 01 to 30) are Monica's, 31 to 60 are Prim's, and 61 to 80 are Partie's. Each scene starts with the girl accepting the invitation.
+- In Prim's scenes (31 to 60), each date ends with the same thanks line (36, 42, 48, 54). That is how the original is written, not a copy error.
+- Line 22 ends mid-thought when Monica realizes she said too much, then quickly covers it up.
+- Line 71 is Partie's playful threat to make you like animals. Choosing "Not at all!" at line 69 leads to it.
+- Line 77 is the joke route: digging in the mine is not ranch work.
