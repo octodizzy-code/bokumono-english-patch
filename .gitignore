@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+english_patch_backup/
+# never commit game files
+*.bundle
+Assembly-CSharp.dll
+catalog.json
